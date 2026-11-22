@@ -1,4 +1,32 @@
-# Jiyu’s Word Garden — 가족 로그인·서버 저장 추가본
+# Jiyu’s Word Garden
+
+Made by mommy. 지금은 **GitHub Pages(화면) + Supabase(가족 공용 학습 기록)** 로 운영합니다.
+
+- 주소: https://kdkyu86.github.io/jiyu-word-garden/
+- `main`에 올리면 `dist/`가 자동 배포됩니다.
+- 로그인은 없습니다. 기기마다 **비밀 가족 링크**를 한 번 열면 기록이 이어집니다. 링크를 열지 않은 기기는 기기 안에만 저장합니다.
+- 기록은 항상 기기에 먼저 저장하고, 인터넷이 되면 Supabase와 맞춥니다.
+- 새 단어 카드는 3회, 학습을 마친 적이 있는 단어는 1회 보여줍니다.
+
+## 동기화 구성
+
+- `supabase/setup.sql`: 표, 읽기/저장 함수, 점검 함수. SQL Editor에서 실행하면 마지막에 가족 링크가 나옵니다. 다시 실행해도 같은 링크가 나오고 기록은 유지됩니다.
+- `supabase/new-link.sql`: 링크가 새어 나갔을 때 새 링크로 바꿉니다. 이전 링크는 막히고 기록은 유지됩니다.
+- `dist/cloud-config.js`: 공개용 Project URL과 Publishable key.
+- `dist/cloud-sync.js`: 연결, 저장, 이어하기, 충돌 처리.
+- `.github/workflows/keep-awake.yml`: 무료 프로젝트가 멈추지 않도록 이틀마다 점검.
+- **가족 링크, secret / service_role key, 비밀번호, 백업 JSON은 저장소에 절대 올리지 않습니다.**
+- 브라우저는 표에 직접 접근할 수 없고, 가족 코드를 확인하는 함수로만 읽고 저장합니다. 저장 함수는 자료를 완전히 삭제하지 않습니다.
+- 같은 항목은 나중에 바뀐 쪽을 사용합니다. 단어와 완료 기록은 동기화로 삭제되지 않습니다.
+- JS/CSS를 고치면 `dist/index.html`의 `?v=` 값을 바꿔 주세요.
+
+테스트: `node tests/learning.test.mjs`, `node tests/cloud.test.mjs`
+
+---
+
+아래는 이전 Flask 서버 배포본 설명이며 현재 GitHub Pages 운영에는 쓰지 않습니다. Flask로 실행하면 보안 헤더 때문에 Supabase 동기화는 동작하지 않습니다.
+
+## (이전) Jiyu’s Word Garden — 가족 로그인·서버 저장 추가본
 
 Made by mommy.
 

@@ -34,3 +34,5 @@
 @keyframes motion-fling-right{0%,100%{transform:rotate(0)}25%,70%{transform:rotate(-115deg)}}
 .family-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.family-status{font-size:13px;color:#347464;max-width:220px}.family-status.pending{color:#95612f}.family-controls .smallbtn{font-size:13px;min-height:35px;padding:7px 10px}.topbar{gap:12px;flex-wrap:wrap}.sync-loading{max-width:640px;margin:15vh auto;padding:35px;text-align:center}.sync-loading .row{justify-content:center}.family-controls a{text-decoration:none}
 @media(max-width:760px){.family-controls{width:100%;justify-content:space-between}.family-status{max-width:230px;font-size:13px}.topbar{margin-bottom:18px}}
+.cloud-pill{white-space:nowrap}.cloud-pill.ok{background:#eaf5ec;color:#2f6f54}.cloud-pill.offline,.cloud-pill.relink,.cloud-pill.setup,.cloud-pill.error{background:#fdf1e3;color:#8a5a22}#cloudmodal .row{gap:10px}
+.main{min-width:0}

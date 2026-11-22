@@ -21,6 +21,12 @@ const Learning = {
     }
     return sets;
   },
+  // Of two records of the same word, the one with more learning in it.
+  further(a,b) {
+    const x=this.progress(a),y=this.progress(b);
+    const order=(x.lastPractice||'').localeCompare(y.lastPractice||'')||x.practices-y.practices||x.views-y.views||x.attempts-y.attempts;
+    return order<0?b:a;
+  },
   accuracy(history) {const total=history.reduce((n,h)=>n+h.total,0);return total?Math.round(history.reduce((n,h)=>n+h.correct,0)/total*100):null;},
   nextDate(today,level,weak) {const d=new Date(today+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+(weak?1:[1,1,3,7,14,30][level]));return d.toISOString().slice(0,10);}
 };

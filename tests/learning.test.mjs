@@ -79,4 +79,19 @@ assert.equal(t.run('getWord("ivy2-40").word'),'Fester');
 assert(t.run('getWord("ivy2-40").meaning.includes("name of the dog")'));
 assert.equal(t.run('getWord("ivy2-110").word'),'clobber');
 assert.equal(t.run('getWord("ivy2-115").word'),'situation');
+// Words finished before are shown once; only new words repeat.
+t=load();t.run('for(const w of WORDS.slice(0,30))state.progress[w.id]={...prog(w.id),practices:1,level:1,lastPractice:"2026-11-21",due:day()};launch(WORDS.slice(0,30).map(w=>w.id),"known","Known")');
+assert(t.run('cardRounds(state.session)')===1&&!t.elements.get('#app').innerHTML.includes('of 3'));
+for(let i=0;i<30;i++){assert.equal(t.run('state.session.stage'),'cards');t.run('actions.reveal();next()');}
+assert.equal(t.run('state.session.stage'),'match','Known words need one look only');assert.equal(t.run('prog("ivy-0").views'),1);
+t.run('launch(WORDS.slice(28,38).map(w=>w.id),"mixed","Mixed")');let looks=0;
+while(t.run('state.session.stage')==='cards'){t.run('actions.reveal();next()');assert(++looks<=26);}
+assert.equal(looks,26,'10 words once, then 8 new words twice more');
+assert.equal(t.run('prog("ivy-28").views'),2);assert.equal(t.run('prog("ivy-37").views'),3);
+assert.equal(t.run('state.session.order.length'),10);assert(t.run('validImportedSession(state.session)'));
+// A saved game from before this change keeps its place and never points past the last card.
+t.run('state.session={...newSession(WORDS.slice(0,30).map(w=>w.id),"old","Old"),round:2,index:20};delete state.session.fresh;renderSession()');
+assert.equal(t.run('state.session.stage'),'match');
+t.run('state.session={...newSession(WORDS.slice(100,130).map(w=>w.id),"old2","Old"),round:2,index:20};delete state.session.fresh;renderSession()');
+assert.equal(t.run('state.session.stage+state.session.round+state.session.index'),'cards220');
 console.log('PASS: old-data migration; balanced 32/31/39/39/38 sets; front/back isolation; set resume; 105 card looks; 35 matches; first-try scoring; five checks with retries; review reprioritization; new-word planning.');

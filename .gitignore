@@ -10,3 +10,6 @@ package.json
 preview.py
 
 /family_credentials.py
+
+# 개인 학습 기록 백업 (공개 저장소에 올리지 않음)
+/jiyu-*.json
