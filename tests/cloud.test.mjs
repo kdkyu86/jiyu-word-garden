@@ -40,7 +40,7 @@ function device(storage=new Map(),skew=0,open={}){
   querySelectorAll:()=>[],getElementById:id=>modals.get(id)||null,createElement:()=>node(),body:{appendChild:n=>modals.set(n.id,n)},addEventListener(){}};
  class FakeDate extends Date{constructor(...a){a.length?super(...a):super(now+skew)}static now(){return now+skew}}
  const ctx=vm.createContext({console,Date:FakeDate,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,Promise,URL,encodeURIComponent,setTimeout:()=>1,clearTimeout(){},setInterval(){},window:{addEventListener:(n,f)=>events[n]=f,scrollTo(){}},location,history:{replaceState:(a,c,to)=>{location.hash='';location.replaced=to}},navigator:{userAgent:open.agent||'Safari',clipboard:{writeText:async v=>{copied.push(v)}}},document,fetch:server,localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>{if(storage.full&&k==='jiyu-word-garden-v1')throw Error('QuotaExceeded');storage.set(k,String(v))},removeItem:k=>storage.delete(k)}});
- for(const f of ['cloud-config.js','data.js','data-part2.js','motion.js','learning.js','app.js','cloud-sync.js'])vm.runInContext(fs.readFileSync(new URL(f,root),'utf8'),ctx);
+ for(const f of ['cloud-config.js','data.js','data-part2.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js','cloud-sync.js'])vm.runInContext(fs.readFileSync(new URL(f,root),'utf8'),ctx);
  const run=s=>vm.runInContext(s,ctx);
  return {run,storage,modals,events,location,copied,toast:()=>elements.get('#toast')?.textContent||'',sync:()=>{now+=1000;return run('CloudSync.sync()')},json:s=>JSON.parse(run('JSON.stringify('+s+')')??'null'),html:()=>elements.get('#app')?.innerHTML||'',status:()=>run('CloudSync.peek().status'),
   async join(mode,code=CODE){now+=1000;await run(`CloudSync.join(${JSON.stringify(code)})`);if(run('!!CloudSync.peek().link')){assert(modals.has('cloudmodal'));await run(`CloudSync.finishLink(${JSON.stringify(mode)})`);}}};
@@ -199,3 +199,15 @@ let prior=device();now+=1000;prior.run('state.progress["ivy-7"]={...prog("ivy-7"
 await prior.run(`CloudSync.join("${CODE}")`);assert(prior.modals.has('cloudmodal'));prior.run('actions.cloudcancel()');assert.equal(prior.status(),'off');assert.equal(prior.run('prog("ivy-7").views'),2);
 await prior.join('merge');assert.equal(prior.run('prog("ivy-7").views'),2);assert.equal(prior.run('prog("ivy-2").views'),1);
 console.log('PASS: family link; opt-in sync; cross-device resume; live follow; offline recovery; per-word conflicts; lost replies; finished games; pictures and settings; hostile rows; load/merge/cancel; replaced link; self-repair; full storage; clock skew; paging; family isolation.');
+
+// New looking-card progress, edits, and unfinished decks survive a device change.
+reset();const lookPad=device();
+lookPad.run('launch(WORDS_LOOKING.filter(w=>w.collection==="look3").map(w=>w.id),"deck-look3-0","From our reading");actions.reveal();next();state.edits["look2-0"]={id:"look2-0",word:"scan",meaning:"to search an area with your eyes",example:"I scan the crowd."};save()');
+await lookPad.join('start');
+const lookPhone=device();await lookPhone.join('load');
+assert.equal(lookPhone.run('prog("look3-0").views'),1);
+assert.equal(lookPhone.run('state.edits["look2-0"].meaning'),'to search an area with your eyes');
+assert.equal(lookPhone.run('state.pausedSessions["deck-look3-0"].index'),1);
+lookPhone.run('launch(WORDS_LOOKING.filter(w=>w.collection==="look3").map(w=>w.id),"deck-look3-0","From our reading")');
+assert.equal(lookPhone.run('state.session.index'),1);
+console.log('PASS: looking-card progress, edited meanings and partial topic decks sync across family devices.');

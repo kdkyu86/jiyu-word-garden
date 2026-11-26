@@ -5,13 +5,13 @@ function makeElement(){return {innerHTML:'',textContent:'',disabled:false,datase
 function load(saved){
  const elements=new Map();const storage=new Map(saved?[['jiyu-word-garden-v1',JSON.stringify(saved)]]:[]);
  const context=vm.createContext({console,Date,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,setTimeout:()=>1,clearTimeout(){},window:{},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{querySelector:s=>{if(!elements.has(s))elements.set(s,makeElement());return elements.get(s)},querySelectorAll:()=>[],addEventListener(){}}});
- for(const f of ['data.js','data-part2.js','motion.js','learning.js','app.js'])vm.runInContext(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'),context);
+ for(const f of ['data.js','data-part2.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js'])vm.runInContext(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'),context);
  return {run:x=>vm.runInContext(x,context),elements};
 }
 let t=load({progress:{},custom:[],edits:{},history:[{date:'2026-11-19',ids:['ivy-0'],correct:1,total:1}],settings:{size:6,rate:.8,auto:false},session:null});
 assert.equal(t.run('state.settings.size'),35,'Existing six-word defaults must upgrade');
 assert.equal(t.run('state.history.length'),1,'Existing records must survive migration');
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38');
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10');
 t.run('start()');
 assert.equal(t.run('state.session.ids.length'),35);
 let front=t.run('flashBody(getWord("ivy-0"),false)');
@@ -62,12 +62,12 @@ assert.equal(t.run('prog("ivy-1").correct'),1);
 // New entries automatically join the next list when they have priority over future reviews.
 t.run('state.custom.push({id:"custom-123",word:"glow",meaning:"to shine softly",example:"The stars glow.",addedAt:new Date().toISOString()})');
 assert(t.run('planned().some(w=>w.id==="custom-123")'));
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,1');
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,1');
 assert.equal(t.run('CHECK_PROMPTS.length'),63);
-assert.equal(t.run('WORDS.length'),179);
+assert.equal(t.run('WORDS.length'),209);
 assert.equal(t.run('WORDS_PART2.length'),116);
-assert.equal(t.run('new Set(WORDS.map(w=>w.id)).size'),179);
-assert(t.run('Learning.sets(WORDS).every(s=>s.ids.length>=30&&s.ids.length<=40)'));
+assert.equal(t.run('new Set(WORDS.map(w=>w.id)).size'),209);
+assert(t.run('Learning.sets(WORDS).filter(s=>!s.topic).every(s=>s.ids.length>=30&&s.ids.length<=40)'));
 assert(t.run('art(getWord("ivy2-0")).includes("atlas-part2-a.png")'));
 assert(t.run('art(getWord("ivy2-64")).includes("atlas-part2-b.png")'));
 assert(t.run('flashBody(getWord("ivy2-85"),true).includes("Play motion")'));
@@ -95,3 +95,40 @@ assert.equal(t.run('state.session.stage'),'match');
 t.run('state.session={...newSession(WORDS.slice(100,130).map(w=>w.id),"old2","Old"),round:2,index:20};delete state.session.fresh;renderSession()');
 assert.equal(t.run('state.session.stage+state.session.round+state.session.index'),'cards220');
 console.log('PASS: old-data migration; balanced 32/31/39/39/38 sets; front/back isolation; set resume; 105 card looks; 35 matches; first-try scoring; five checks with retries; review reprioritization; new-word planning.');
+
+// Every new topic deck completes the existing cards -> match -> quiz -> story-check path.
+for(const collection of ['look1','look2','look3']){
+ t=load();
+ const set=JSON.parse(t.run('JSON.stringify(Learning.sets(WORDS).find(s=>s.collection==='+JSON.stringify(collection)+'))'));
+ t.run('launch('+JSON.stringify(set.ids)+','+JSON.stringify(set.key)+','+JSON.stringify(set.label)+')');
+ for(const id of set.ids){
+  const front=t.run('flashBody(getWord('+JSON.stringify(id)+'),false)');
+  const back=t.run('flashBody(getWord('+JSON.stringify(id)+'),true)');
+  assert(!front.includes('looking-picture')&&!front.includes('MEANING'));
+  assert(back.includes('looking-picture')&&!back.includes('motion-guide')&&!back.includes('Play motion'));
+  assert(!/[가-힣]/.test(t.run('getWord('+JSON.stringify(id)+').meaning')));
+  assert(t.run('checkData(getWord('+JSON.stringify(id)+')).prompt.includes("___")'));
+ }
+ for(let i=0;i<set.ids.length*3;i++)t.run('actions.reveal();next()');
+ assert.equal(t.run('state.session.stage'),'match');
+ while(t.run('state.session.stage')==='match'){
+  const ids=JSON.parse(t.run('JSON.stringify(batch(state.session))'));
+  for(const id of ids)t.run('pair('+JSON.stringify(id)+',"word",({classList:{add(){},remove(){}}}));pair('+JSON.stringify(id)+',"meaning",({classList:{add(){},remove(){}}}))');
+  t.run('actions.matchnext()');
+ }
+ for(let i=0;i<set.ids.length;i++)t.run('answer(quizIds(state.session)[state.session.quizIndex],{classList:{add(){}},disabled:false});quizNext()');
+ assert.equal(t.run('state.session.stage'),'check');
+ for(let i=0;i<5;i++)t.run('checkAnswer(checkIds(state.session)[state.session.checkIndex],{classList:{add(){}},disabled:false});checkNext()');
+ assert.equal(t.run('state.session'),null);
+ assert.equal(t.run('state.history[0].correct'),set.ids.length);
+ assert.equal(t.run('state.history[0].checkCorrect'),5);
+ assert.equal(t.run('prog('+JSON.stringify(set.ids[0])+').views'),3);
+ t.run('launch('+JSON.stringify(set.ids)+','+JSON.stringify(set.key)+','+JSON.stringify(set.label)+')');
+ assert.equal(t.run('cardRounds(state.session)'),1);
+}
+t=load();
+assert(t.run('tooSimilar(getWord("look1-4"),getWord("look1-5"))'),'Peek and peep must not be competing quiz answers');
+assert(t.run('tooSimilar(getWord("look1-7"),getWord("look3-1"))'),'Repeated words must not compete');
+t.run('state.edits["look1-0"]={word:"hear",meaning:"to get sounds with your ears"}');
+assert.equal(t.run('checkData(getWord("look1-0")).reverse'),true);
+console.log('PASS: three looking decks; all 30 English cards; main-picture animation only; full 13/7/10 learning journeys; repeat review; equivalent-answer filtering; edited-card checks.');
