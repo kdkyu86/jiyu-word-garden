@@ -57,7 +57,7 @@ const CloudSync=(()=>{
         &&['matchBatch','batchSize','quizIndex','checkIndex','firstCorrect','checkCorrect'].every(k=>count(s[k]))&&['quizAnswers','checkAnswers'].every(k=>s[k]===undefined||s[k]&&typeof s[k]==='object');
     }
   };
-  function validWord(w){return ['word','meaning','example'].every(k=>typeof w[k]==='string'&&w[k].length<=20000)&&['book','note','source','imageAlt','addedAt','collection'].every(k=>text(w[k]))&&(!w.image||typeof w.image==='string'&&(/^data:image\/(png|jpeg|webp);base64,/.test(w.image)||/^assets\/[a-z]+\.(jpg|svg)$/.test(w.image)));}
+  function validWord(w){return ['word','meaning','example'].every(k=>typeof w[k]==='string'&&w[k].length<=20000)&&['book','note','source','imageAlt','addedAt','collection'].every(k=>text(w[k]))&&(!w.image||typeof w.image==='string'&&(/^data:image\/(png|jpeg|webp);base64,/.test(w.image)||/^assets\/[a-z]+\.(jpg|jpeg|png|webp|svg)$/.test(w.image)));}
   function valid(kind,id,data){try{return !!(data&&typeof data==='object'&&!Array.isArray(data)&&validators[kind](data,id));}catch{return false;}}
 
   function put(kind,id,data){

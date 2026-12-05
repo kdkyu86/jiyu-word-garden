@@ -7,10 +7,13 @@ const OWL_WORDS = [
     "word": "swamp",
     "meaning": "wet land with shallow water, soft mud, and plants",
     "example": "We walked past a swamp.",
-    "visual": "🌿",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 0,
+    "atlasGrid": 5,
+    "imageAlt": "wet land with shallow water, soft mud, and plants"
   },
   {
     "id": "owl3-1",
@@ -19,10 +22,13 @@ const OWL_WORDS = [
     "word": "perhaps",
     "meaning": "maybe; something might be true",
     "example": "Perhaps he’s her brother?",
-    "visual": "🤔",
     "source": "From your reading notes",
     "note": "perhapa → perhaps.",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 1,
+    "atlasGrid": 5,
+    "imageAlt": "maybe; something might be true"
   },
   {
     "id": "owl3-2",
@@ -31,10 +37,13 @@ const OWL_WORDS = [
     "word": "chat",
     "meaning": "to talk in a friendly way",
     "example": "We need to stop chatting.",
-    "visual": "💬",
     "source": "From your reading notes",
     "note": "stap → stop.",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 2,
+    "atlasGrid": 5,
+    "imageAlt": "to talk in a friendly way"
   },
   {
     "id": "owl3-3",
@@ -43,12 +52,14 @@ const OWL_WORDS = [
     "word": "cage",
     "meaning": "a space with bars or wire that keeps an animal inside",
     "example": "Their cage has a little door.",
-    "visual": "cage",
     "source": "Practice example",
     "note": "",
     "cardRounds": 2,
-    "image": "assets/cage.svg",
-    "imageAlt": "An empty metal bird cage with bars and a door"
+    "imageAlt": "a space with bars or wire that keeps an animal inside",
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 3,
+    "atlasGrid": 5,
+    "pictureChoice": true
   },
   {
     "id": "owl3-4",
@@ -57,10 +68,13 @@ const OWL_WORDS = [
     "word": "fabulous",
     "meaning": "very, very good; wonderful",
     "example": "Your picture looks fabulous!",
-    "visual": "✨",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 4,
+    "atlasGrid": 5,
+    "imageAlt": "very, very good; wonderful"
   },
   {
     "id": "owl3-5",
@@ -69,10 +83,13 @@ const OWL_WORDS = [
     "word": "critter",
     "meaning": "a small animal; a friendly, informal word",
     "example": "A tiny critter hid under a leaf.",
-    "visual": "🐿️",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 5,
+    "atlasGrid": 5,
+    "imageAlt": "a small animal; a friendly, informal word"
   },
   {
     "id": "owl3-6",
@@ -81,10 +98,13 @@ const OWL_WORDS = [
     "word": "treat",
     "meaning": "a special snack or something nice to enjoy",
     "example": "We brought critter treats.",
-    "visual": "🍪",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 6,
+    "atlasGrid": 5,
+    "imageAlt": "a special snack or something nice to enjoy"
   },
   {
     "id": "owl3-7",
@@ -93,10 +113,13 @@ const OWL_WORDS = [
     "word": "borrow",
     "meaning": "to use something that belongs to someone else and give it back",
     "example": "May I borrow your pencil?",
-    "visual": "✏️",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 7,
+    "atlasGrid": 5,
+    "imageAlt": "to use something that belongs to someone else and give it back"
   },
   {
     "id": "owl3-8",
@@ -105,10 +128,13 @@ const OWL_WORDS = [
     "word": "suggest",
     "meaning": "to share an idea for someone to think about",
     "example": "I suggest we look near the tree.",
-    "visual": "💡",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 8,
+    "atlasGrid": 5,
+    "imageAlt": "to share an idea for someone to think about"
   },
   {
     "id": "owl3-9",
@@ -117,10 +143,13 @@ const OWL_WORDS = [
     "word": "suggestion",
     "meaning": "an idea that someone shares for you to think about",
     "example": "Good suggestion!",
-    "visual": "💡",
     "source": "From your reading notes",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 9,
+    "atlasGrid": 5,
+    "imageAlt": "an idea that someone shares for you to think about"
   },
   {
     "id": "owl3-10",
@@ -129,10 +158,13 @@ const OWL_WORDS = [
     "word": "squirrelly",
     "meaning": "acting silly, nervous, or hard to predict",
     "example": "Weddings are so squirrelly!",
-    "visual": "🐿️",
     "source": "From your reading notes",
     "note": "Wedings → Weddings. Context meaning; check the book.",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 10,
+    "atlasGrid": 5,
+    "imageAlt": "acting silly, nervous, or hard to predict"
   },
   {
     "id": "owl3-11",
@@ -141,10 +173,13 @@ const OWL_WORDS = [
     "word": "mad",
     "meaning": "angry; upset with someone or something",
     "example": "She got mad when no one wanted to play.",
-    "visual": "😠",
     "source": "From your reading notes",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 11,
+    "atlasGrid": 5,
+    "imageAlt": "angry; upset with someone or something"
   },
   {
     "id": "owl3-12",
@@ -153,10 +188,13 @@ const OWL_WORDS = [
     "word": "disaster",
     "meaning": "something that goes very badly and causes trouble",
     "example": "Disaster! She looks really sad.",
-    "visual": "😱",
     "source": "From your reading notes",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 12,
+    "atlasGrid": 5,
+    "imageAlt": "something that goes very badly and causes trouble"
   },
   {
     "id": "owl3-13",
@@ -165,10 +203,13 @@ const OWL_WORDS = [
     "word": "clue",
     "meaning": "something that helps you find an answer or solve a mystery",
     "example": "We searched for clues.",
-    "visual": "🔎",
     "source": "From your reading notes",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 13,
+    "atlasGrid": 5,
+    "imageAlt": "something that helps you find an answer or solve a mystery"
   },
   {
     "id": "owl3-14",
@@ -177,10 +218,13 @@ const OWL_WORDS = [
     "word": "for ages",
     "meaning": "for a very long time",
     "example": "We searched the forest for ages.",
-    "visual": "⏳",
     "source": "From your reading notes",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 14,
+    "atlasGrid": 5,
+    "imageAlt": "for a very long time"
   },
   {
     "id": "owl3-15",
@@ -189,10 +233,13 @@ const OWL_WORDS = [
     "word": "awful",
     "meaning": "very bad, or feeling very sorry or unhappy",
     "example": "I felt awful.",
-    "visual": "😞",
     "source": "From your reading notes",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 15,
+    "atlasGrid": 5,
+    "imageAlt": "very bad, or feeling very sorry or unhappy"
   },
   {
     "id": "owl3-16",
@@ -201,13 +248,13 @@ const OWL_WORDS = [
     "word": "garlands",
     "meaning": "long decorations made of flowers, leaves, or paper joined together",
     "example": "We make garlands.",
-    "visual": "garlands",
     "source": "From your reading notes",
     "note": "Singular: garland.",
     "cardRounds": 2,
-    "image": "assets/garlands.svg",
-    "imageAlt": "A long green garland made of leaves and flowers",
-    "pictureQuiz": true
+    "image": "assets/garlands.jpg",
+    "imageAlt": "Strings of colorful triangular flags hanging as long party decorations",
+    "pictureQuiz": true,
+    "pictureChoice": true
   },
   {
     "id": "owl3-17",
@@ -216,10 +263,13 @@ const OWL_WORDS = [
     "word": "hoot",
     "meaning": "1. The “hoo-hoo” sound an owl makes. 2. A very fun time: “have a hoot” means have lots of fun.",
     "example": "The owl gave a hoot. We had a hoot at the party!",
-    "visual": "🦉",
     "source": "Practice example",
     "note": "Both the owl sound and the fun-time expression are included.",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 16,
+    "atlasGrid": 5,
+    "imageAlt": "An owl calling at night above a scene of owls having fun at a party"
   },
   {
     "id": "owl3-18",
@@ -228,10 +278,13 @@ const OWL_WORDS = [
     "word": "-et",
     "meaning": "a word ending that can mean small or young; owl + -et = owlet, a young owl",
     "example": "An owlet is a young owl.",
-    "visual": "🦉",
     "source": "Practice example",
     "note": "Owlet is owl + -et, not owl + -let.",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 17,
+    "atlasGrid": 5,
+    "imageAlt": "A parent owl with a small fluffy baby owlet"
   },
   {
     "id": "owl3-19",
@@ -240,10 +293,13 @@ const OWL_WORDS = [
     "word": "universe",
     "meaning": "all of space and everything in it, including stars and planets",
     "example": "There are so many stars in the universe.",
-    "visual": "🌌",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 18,
+    "atlasGrid": 5,
+    "imageAlt": "all of space and everything in it, including stars and planets"
   },
   {
     "id": "owl3-20",
@@ -252,13 +308,13 @@ const OWL_WORDS = [
     "word": "sequin",
     "meaning": "a tiny, shiny flat piece sewn onto clothes to make them sparkle",
     "example": "One shiny sequin sparkled on her dress.",
-    "visual": "sequin",
     "source": "Practice example",
     "note": "",
     "cardRounds": 2,
-    "image": "assets/sequin.jpg",
-    "imageAlt": "Close-up photograph of shiny round sequins sewn onto fabric",
-    "pictureQuiz": true
+    "image": "assets/sequin.webp",
+    "imageAlt": "Bright close-up of overlapping pink, pearl and blue shiny round sequins",
+    "pictureQuiz": true,
+    "pictureChoice": true
   },
   {
     "id": "owl3-21",
@@ -267,10 +323,13 @@ const OWL_WORDS = [
     "word": "incredible",
     "meaning": "so amazing that it is hard to believe",
     "example": "What an incredible view!",
-    "visual": "🤩",
     "source": "Practice example",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 19,
+    "atlasGrid": 5,
+    "imageAlt": "so amazing that it is hard to believe"
   },
   {
     "id": "owl3-22",
@@ -279,10 +338,13 @@ const OWL_WORDS = [
     "word": "terrific",
     "meaning": "wonderful; really great",
     "example": "This is a terrific surprise!",
-    "visual": "🎉",
     "source": "From your reading notes",
     "note": "",
-    "cardRounds": 2
+    "cardRounds": 2,
+    "atlas": "assets/owlatlas.webp",
+    "atlasIndex": 20,
+    "atlasGrid": 5,
+    "imageAlt": "wonderful; really great"
   },
   {
     "id": "owl3-23",
@@ -291,13 +353,13 @@ const OWL_WORDS = [
     "word": "banner",
     "meaning": "a long piece of cloth or paper with a message or design on it",
     "example": "We hung a banner for the wedding.",
-    "visual": "banner",
     "source": "Practice example",
     "note": "",
     "cardRounds": 2,
-    "image": "assets/banner.svg",
-    "imageAlt": "A single wide pink banner with a wedding message",
-    "pictureQuiz": true
+    "image": "assets/banner.jpg",
+    "imageAlt": "A large cloth birthday banner hanging on a wall",
+    "pictureQuiz": true,
+    "pictureChoice": true
   }
 ];
 const OWL_WORDPLAY = [

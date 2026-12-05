@@ -152,7 +152,7 @@ for(const id of ['owl3-16','owl3-20','owl3-23']){
  t.run('state.session.stage="quiz";state.session.ids=['+JSON.stringify(id)+'];state.session.quizIndex=0;state.session.options=null;renderQuiz(state.session)');
  const quiz=t.elements.get('#app').innerHTML;
  assert.equal((quiz.match(/class="answer"/g)||[]).length,4);
- assert.equal((quiz.match(/<img/g)||[]).length,4);
+ assert.equal((quiz.match(/<img/g)||[]).length,3);assert(quiz.includes('assets/owlatlas.webp'));
  assert(t.run('checkData(getWord('+JSON.stringify(id)+')).picture'));
 }
 const oldHistory=t.run('state.history.length');
@@ -190,3 +190,25 @@ assert(!html.includes('data-id="ivy-3"')&&!html.includes('data-id="look1-0"'));
 assert(t.run('parentProgress()').includes('Blooming · 복습 필요'));
 assert.deepEqual(JSON.parse(t.run('JSON.stringify(state.progress)')),gardenSaved.progress,'Displaying flowers must not rewrite review levels, due dates, or saved learning records');
 console.log('PASS: 3/6/8 completed adventures bloom, unstarted words stay new, all screens agree, and review records remain unchanged.');
+
+// Every Owl card uses a story scene or one of the supplied reference images, never emoji art.
+t=load();
+for(const w of JSON.parse(t.run('JSON.stringify(OWL_WORDS)'))){
+ const back=t.run('flashBody(getWord('+JSON.stringify(w.id)+'),true)');
+ assert(!back.includes('owl-visual'));
+ if(w.pictureQuiz){
+  const filename={sequin:'sequin.webp',banner:'banner.jpg',garlands:'garlands.jpg'}[w.word];
+  assert.equal(w.image,'assets/'+filename);
+  assert(back.includes(w.image));
+  const match=t.run('matchButton('+JSON.stringify(w.id)+',"meaning",{matched:[]})');
+  assert(match.includes(w.image),'Matching must reuse the supplied image for '+w.word);
+  t.run('state.session=newSession(['+JSON.stringify(w.id)+'],"picture-test","Picture test");state.session.stage="quiz";renderQuiz(state.session)');
+  assert(t.elements.get('#app').innerHTML.includes(w.image),'Quiz must include the same supplied image');
+ }else{
+  assert(back.includes('assets/owlatlas.webp'));
+  assert(back.includes('background-size:500% 500%'));
+ }
+}
+console.log('PASS: all 24 Owl cards have scene artwork or family-supplied photos; flashcards, matching and quizzes use the same three reference images.');
+
+t=load();t.run('state.edits["owl3-20"]={image:"assets/sequin.jpg"}');assert(t.run('flashBody(getWord("owl3-20"),true)').includes('assets/sequin.webp'));console.log('PASS: saved references to the old bundled pictures also resolve to the replacement artwork.');
