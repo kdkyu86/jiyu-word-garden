@@ -40,7 +40,7 @@ function device(storage=new Map(),skew=0,open={}){
   querySelectorAll:()=>[],getElementById:id=>modals.get(id)||null,createElement:()=>node(),body:{appendChild:n=>modals.set(n.id,n)},addEventListener(){}};
  class FakeDate extends Date{constructor(...a){a.length?super(...a):super(now+skew)}static now(){return now+skew}}
  const ctx=vm.createContext({console,Date:FakeDate,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,Promise,URL,encodeURIComponent,setTimeout:()=>1,clearTimeout(){},setInterval(){},window:{addEventListener:(n,f)=>events[n]=f,scrollTo(){}},location,history:{replaceState:(a,c,to)=>{location.hash='';location.replaced=to}},navigator:{userAgent:open.agent||'Safari',clipboard:{writeText:async v=>{copied.push(v)}}},document,fetch:server,localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>{if(storage.full&&k==='jiyu-word-garden-v1')throw Error('QuotaExceeded');storage.set(k,String(v))},removeItem:k=>storage.delete(k)}});
- for(const f of ['cloud-config.js','data.js','data-part2.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js','cloud-sync.js'])vm.runInContext(fs.readFileSync(new URL(f,root),'utf8'),ctx);
+ for(const f of ['cloud-config.js','data.js','data-part2.js','data-owl.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js','cloud-sync.js'])vm.runInContext(fs.readFileSync(new URL(f,root),'utf8'),ctx);
  const run=s=>vm.runInContext(s,ctx);
  return {run,storage,modals,events,location,copied,toast:()=>elements.get('#toast')?.textContent||'',sync:()=>{now+=1000;return run('CloudSync.sync()')},json:s=>JSON.parse(run('JSON.stringify('+s+')')??'null'),html:()=>elements.get('#app')?.innerHTML||'',status:()=>run('CloudSync.peek().status'),
   async join(mode,code=CODE){now+=1000;await run(`CloudSync.join(${JSON.stringify(code)})`);if(run('!!CloudSync.peek().link')){assert(modals.has('cloudmodal'));await run(`CloudSync.finishLink(${JSON.stringify(mode)})`);}}};
@@ -61,7 +61,7 @@ cloud.noTable=true;await assert.rejects(pad.run(`CloudSync.join("${CODE}")`),e=>
 await pad.join('start');assert.equal(pad.status(),'ok');assert.equal(row('game/adaptive').data.index,1);
 const phone=device();await phone.join();
 assert.equal(phone.status(),'ok');assert.equal(phone.run('state.pausedSessions.adaptive.index'),1);
-assert(phone.html().includes('Continue 35 words'),'Phone must offer to continue');
+assert(phone.html().includes('Continue saved adventure'),'Phone must offer to continue');
 phone.run('start()');assert.equal(phone.run('state.session.index'),1);
 assert.deepEqual(phone.json('state.progress'),pad.json('state.progress'));
 step(phone);step(phone);assert.equal(await phone.sync(),true);
@@ -211,3 +211,9 @@ assert.equal(lookPhone.run('state.pausedSessions["deck-look3-0"].index'),1);
 lookPhone.run('launch(WORDS_LOOKING.filter(w=>w.collection==="look3").map(w=>w.id),"deck-look3-0","From our reading")');
 assert.equal(lookPhone.run('state.session.index'),1);
 console.log('PASS: looking-card progress, edited meanings and partial topic decks sync across family devices.');
+
+reset();const owlPad=device();
+owlPad.run('launch(OWL_WORDS.map(w=>w.id),"deck-owl3-0","A Woodland Wedding");actions.reveal();next();state.edits["owl3-20"]={...getWord("owl3-20"),example:"A shiny sequin."};state.settings.owlWordplay={index:9,complete:true};save()');
+await owlPad.join('start');const owlPhone=device();await owlPhone.join('load');
+assert.equal(owlPhone.run('prog("owl3-0").views'),1);assert.equal(owlPhone.run('state.edits["owl3-20"].example'),'A shiny sequin.');assert.equal(owlPhone.run('state.pausedSessions["deck-owl3-0"].index'),1);assert.equal(owlPhone.run('state.settings.owlWordplay.complete'),true);
+owlPhone.run('launch(OWL_WORDS.map(w=>w.id),"deck-owl3-0","A Woodland Wedding")');assert.equal(owlPhone.run('cardRounds(state.session)'),2);console.log('PASS: Owl progress, photo edits, partial decks and one-pass wordplay completion sync to a second device.');

@@ -5,13 +5,13 @@ function makeElement(){return {innerHTML:'',textContent:'',disabled:false,datase
 function load(saved){
  const elements=new Map();const storage=new Map(saved?[['jiyu-word-garden-v1',JSON.stringify(saved)]]:[]);
  const context=vm.createContext({console,Date,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,setTimeout:()=>1,clearTimeout(){},window:{},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{querySelector:s=>{if(!elements.has(s))elements.set(s,makeElement());return elements.get(s)},querySelectorAll:()=>[],addEventListener(){}}});
- for(const f of ['data.js','data-part2.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js'])vm.runInContext(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'),context);
+ for(const f of ['data.js','data-part2.js','data-owl.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js'])vm.runInContext(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'),context);
  return {run:x=>vm.runInContext(x,context),elements};
 }
 let t=load({progress:{},custom:[],edits:{},history:[{date:'2026-11-19',ids:['ivy-0'],correct:1,total:1}],settings:{size:6,rate:.8,auto:false},session:null});
 assert.equal(t.run('state.settings.size'),35,'Existing six-word defaults must upgrade');
 assert.equal(t.run('state.history.length'),1,'Existing records must survive migration');
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10');
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24');
 t.run('start()');
 assert.equal(t.run('state.session.ids.length'),35);
 let front=t.run('flashBody(getWord("ivy-0"),false)');
@@ -61,8 +61,8 @@ assert.equal(t.run('prog("ivy-1").attempts'),1);
 assert.equal(t.run('prog("ivy-1").correct'),1);
 // New entries automatically join the next list when they have priority over future reviews.
 t.run('state.custom.push({id:"custom-123",word:"glow",meaning:"to shine softly",example:"The stars glow.",addedAt:new Date().toISOString()})');
-assert(t.run('planned().some(w=>w.id==="custom-123")'));
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,1');
+t.run("activeGroup='everyday'");assert(t.run('planned().some(w=>w.id==="custom-123")'));t.run("activeGroup='ivy'");
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,1');
 assert.equal(t.run('CHECK_PROMPTS.length'),63);
 assert.equal(t.run('WORDS.length'),209);
 assert.equal(t.run('WORDS_PART2.length'),116);
@@ -132,3 +132,38 @@ assert(t.run('tooSimilar(getWord("look1-7"),getWord("look3-1"))'),'Repeated word
 t.run('state.edits["look1-0"]={word:"hear",meaning:"to get sounds with your ears"}');
 assert.equal(t.run('checkData(getWord("look1-0")).reverse'),true);
 console.log('PASS: three looking decks; all 30 English cards; main-picture animation only; full 13/7/10 learning journeys; repeat review; equivalent-answer filtering; edited-card checks.');
+
+// Book groups stay separate, and Owl Diaries has exactly two card rounds.
+t=load();
+assert.equal(t.run('OWL_WORDS.length'),24);
+assert.equal(t.run('OWL_WORDPLAY.length'),10);
+assert(t.run('groupWords("ivy").every(w=>w.id.startsWith("ivy"))'));
+t.run('activeGroup="owl";start()');
+assert(t.run('state.session.ids.every(id=>id.startsWith("owl3-"))'));
+assert.equal(t.run('cardRounds(state.session)'),2);
+for(let i=0;i<48;i++)t.run('actions.reveal();next()');
+assert.equal(t.run('state.session.stage'),'match');
+assert.equal(t.run('prog("owl3-0").views'),2);
+for(const id of ['owl3-16','owl3-20','owl3-23']){
+ assert(t.run('getWord('+JSON.stringify(id)+').pictureQuiz'));
+ const html=t.run('matchButton('+JSON.stringify(id)+',"meaning",state.session)');
+ assert(html.includes('<img'));
+ assert(!html.includes(t.run('getWord('+JSON.stringify(id)+').meaning')));
+ t.run('state.session.stage="quiz";state.session.ids=['+JSON.stringify(id)+'];state.session.quizIndex=0;state.session.options=null;renderQuiz(state.session)');
+ const quiz=t.elements.get('#app').innerHTML;
+ assert.equal((quiz.match(/class="answer"/g)||[]).length,4);
+ assert.equal((quiz.match(/<img/g)||[]).length,4);
+ assert(t.run('checkData(getWord('+JSON.stringify(id)+')).picture'));
+}
+const oldHistory=t.run('state.history.length');
+t.run('wordplay()');
+for(let i=0;i<10;i++)t.run('actions.wordplaynext()');
+assert(t.run('state.settings.owlWordplay.complete'));
+assert.equal(t.run('state.history.length'),oldHistory);
+assert(t.elements.get('#app').innerHTML.includes('No quiz, no repeat rounds.'));
+assert(!t.elements.get('#app').innerHTML.includes('data-a="wordplaynext"'));
+console.log('PASS: separate book/topic groups; Owl 24 words, 48 card views; image matching/quiz/check; 10 single-pass wordplay discoveries without test or scoring.');
+
+// Loading the new catalog must preserve previously blooming Ivy and looking words.
+const saved={schema:3,progress:{'ivy-0':{level:3,due:'2026-12-10',practices:3,views:9},'look1-0':{level:4,due:'2026-12-20',practices:4,views:10}},custom:[],edits:{},history:[{date:'2026-12-01',ids:['ivy-0'],total:1,correct:1}],settings:{size:35,rate:.8,auto:false}};
+t=load(saved);assert.equal(t.run('mastered()'),2);assert.deepEqual(JSON.parse(t.run('JSON.stringify(state.progress)')),saved.progress);assert.equal(t.run('groupWords("everyday").length'),30);assert.equal(t.run('groupWords("ivy").length'),179);console.log('PASS: saved Blooming levels and completed records stay unchanged with the expanded catalog.');

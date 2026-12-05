@@ -31,7 +31,7 @@ function client(initialStorage=new Map()){
   throw Error('Unexpected route');
  };
  const ctx=vm.createContext({console,Date,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,Promise,setTimeout:()=>1,clearTimeout(){},setInterval(){},window:{addEventListener(){}},document,fetch,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},location:{replace(){},reload(){}}});
- for(const f of ['data.js','data-part2.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js','server-sync.js'])vm.runInContext(fs.readFileSync(new URL(f,root),'utf8'),ctx);
+ for(const f of ['data.js','data-part2.js','data-owl.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js','server-sync.js'])vm.runInContext(fs.readFileSync(new URL(f,root),'utf8'),ctx);
  return {run:s=>vm.runInContext(s,ctx),storage,modals};
 }
 const settle=()=>new Promise(r=>setImmediate(r));

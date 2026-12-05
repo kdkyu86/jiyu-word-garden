@@ -46,10 +46,10 @@ const CloudSync=(()=>{
   const dated=v=>v===undefined||v===''||typeof v==='string'&&DATE.test(v);
   const validators={
     custom:(w,id)=>/^custom-\d+$/.test(id)&&w.id===id&&validWord(w),
-    edit:(w,id)=>/^(?:ivy2?|look[123])-\d+$/.test(id)&&(w.id===undefined||w.id===id)&&validWord(w),
-    progress:(p,id)=>/^(ivy2?|look[123]|custom)-\d+$/.test(id)&&Number.isInteger(p.level)&&p.level>=0&&p.level<=5&&typeof p.due==='string'&&dated(p.due)&&dated(p.lastPractice)&&dated(p.lastSuccess)&&['misses','views','practices','attempts','correct','checkAttempts','checkCorrect'].every(k=>count(p[k])),
+    edit:(w,id)=>/^(?:ivy2?|look[123]|owl3)-\d+$/.test(id)&&(w.id===undefined||w.id===id)&&validWord(w),
+    progress:(p,id)=>/^(ivy2?|look[123]|owl3|custom)-\d+$/.test(id)&&Number.isInteger(p.level)&&p.level>=0&&p.level<=5&&typeof p.due==='string'&&dated(p.due)&&dated(p.lastPractice)&&dated(p.lastSuccess)&&['misses','views','practices','attempts','correct','checkAttempts','checkCorrect'].every(k=>count(p[k])),
     history:(h,id)=>historyId(h)===id&&typeof h.date==='string'&&DATE.test(h.date)&&Array.isArray(h.ids)&&h.ids.every(x=>typeof x==='string')&&Number.isInteger(h.total)&&h.total>0&&Number.isInteger(h.correct)&&h.correct>=0&&h.correct<=h.total&&count(h.checkTotal)&&count(h.checkCorrect),
-    settings:(s,id)=>id==='main'&&[30,35,40].includes(s.size)&&[.65,.8,1].includes(s.rate)&&typeof s.auto==='boolean',
+    settings:(s,id)=>id==='main'&&[30,35,40].includes(s.size)&&[.65,.8,1].includes(s.rate)&&typeof s.auto==='boolean'&&(s.owlWordplay===undefined||s.owlWordplay&&Number.isInteger(s.owlWordplay.index)&&s.owlWordplay.index>=0&&s.owlWordplay.index<10&&typeof s.owlWordplay.complete==='boolean'),
     game:(s,id)=>{
       if(!/^[a-zA-Z0-9._-]{1,100}$/.test(id)||s.key!==id||!validImportedSession(s)||!text(s.label))return false;
       const known=new Set(allWords().map(w=>w.id)),list=v=>v===undefined||v===null||Array.isArray(v)&&v.every(x=>known.has(x));
@@ -57,14 +57,14 @@ const CloudSync=(()=>{
         &&['matchBatch','batchSize','quizIndex','checkIndex','firstCorrect','checkCorrect'].every(k=>count(s[k]))&&['quizAnswers','checkAnswers'].every(k=>s[k]===undefined||s[k]&&typeof s[k]==='object');
     }
   };
-  function validWord(w){return ['word','meaning','example'].every(k=>typeof w[k]==='string'&&w[k].length<=20000)&&['book','note','source','imageAlt','addedAt','collection'].every(k=>text(w[k]))&&(!w.image||typeof w.image==='string'&&/^data:image\/(png|jpeg|webp);base64,/.test(w.image));}
+  function validWord(w){return ['word','meaning','example'].every(k=>typeof w[k]==='string'&&w[k].length<=20000)&&['book','note','source','imageAlt','addedAt','collection'].every(k=>text(w[k]))&&(!w.image||typeof w.image==='string'&&(/^data:image\/(png|jpeg|webp);base64,/.test(w.image)||/^assets\/[a-z]+\.(jpg|svg)$/.test(w.image)));}
   function valid(kind,id,data){try{return !!(data&&typeof data==='object'&&!Array.isArray(data)&&validators[kind](data,id));}catch{return false;}}
 
   function put(kind,id,data){
     if(kind==='custom'){const i=state.custom.findIndex(w=>w.id===id);if(i>=0)state.custom[i]=data;else{state.custom.push(data);state.custom.sort((a,b)=>Number(a.id.slice(7))-Number(b.id.slice(7)));}}
     else if(kind==='edit')state.edits[id]=data;
     else if(kind==='progress')state.progress[id]=data;
-    else if(kind==='settings')state.settings={size:data.size,rate:data.rate,auto:data.auto};
+    else if(kind==='settings')state.settings={size:data.size,rate:data.rate,auto:data.auto,...(data.owlWordplay?{owlWordplay:data.owlWordplay}:{})};
     else if(kind==='history'){const i=state.history.findIndex(h=>historyId(h)===id);if(i>=0)state.history[i]=data;else{state.history.push(data);const order=h=>h.date+'|'+historyId(h);state.history.sort((a,b)=>order(a)<order(b)?-1:order(a)>order(b)?1:0);}}
     else if(kind==='game'){if(state.session?.key===id)state.session=data;else state.pausedSessions[id]=data;}
   }
