@@ -1,6 +1,8 @@
 'use strict';
 const Learning = {
   progress(p = {}) {return {level:0,due:'',misses:0,views:0,practices:0,attempts:0,correct:0,checkAttempts:0,checkCorrect:0,...p};},
+  // Visible garden growth reflects finished adventures. The review level still schedules spaced practice.
+  growth(p) {const x=this.progress(p);return Math.max(x.level,Math.min(5,x.practices));},
   tricky(p) {return !!(p.misses > 0 || p.needsReview);},
   rank(words, progress, today) {
     return [...words].sort((a,b)=>{

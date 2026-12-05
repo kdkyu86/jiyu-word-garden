@@ -167,3 +167,26 @@ console.log('PASS: separate book/topic groups; Owl 24 words, 48 card views; imag
 // Loading the new catalog must preserve previously blooming Ivy and looking words.
 const saved={schema:3,progress:{'ivy-0':{level:3,due:'2026-12-10',practices:3,views:9},'look1-0':{level:4,due:'2026-12-20',practices:4,views:10}},custom:[],edits:{},history:[{date:'2026-12-01',ids:['ivy-0'],total:1,correct:1}],settings:{size:35,rate:.8,auto:false}};
 t=load(saved);assert.equal(t.run('mastered()'),2);assert.deepEqual(JSON.parse(t.run('JSON.stringify(state.progress)')),saved.progress);assert.equal(t.run('groupWords("everyday").length'),30);assert.equal(t.run('groupWords("ivy").length'),179);console.log('PASS: saved Blooming levels and completed records stay unchanged with the expanded catalog.');
+
+// Garden growth uses completed adventures, independently of calendar-based review scheduling.
+const gardenSaved={schema:3,progress:{'ivy-0':{level:1,practices:8,views:16,misses:0,due:'2026-12-10',lastSuccess:'2026-12-06'},'ivy-1':{level:0,practices:6,views:12,misses:1,needsReview:true,due:'2026-12-07'},'ivy-2':{level:0,practices:3,views:6},'ivy-3':{level:1,practices:2,views:4},'look1-0':{level:0,practices:0,views:0}},custom:[],edits:{},history:[],settings:{size:35,rate:.8,auto:false}};
+t=load(gardenSaved);
+assert.equal(t.run('mastered()'),3);
+assert.equal(t.run('Learning.growth(prog("ivy-0"))'),5);
+assert.equal(t.run('Learning.growth(prog("ivy-1"))'),5);
+assert.equal(t.run('Learning.growth(prog("ivy-2"))'),3);
+assert.equal(t.run('Learning.growth(prog("ivy-3"))'),2);
+assert.equal(t.run('Learning.growth(prog("look1-0"))'),0);
+t.run('gardenPage()');
+let html=t.elements.get('#app').innerHTML;
+assert(html.includes('Blooming after 3 completed adventures'));
+assert(html.includes('data-id="ivy-0"><b>🌻</b>'));
+assert(html.includes('data-id="ivy-1"><b>🌻</b>'));
+assert(html.includes('data-id="ivy-2"><b>🌼</b>'));
+assert(html.includes('data-id="look1-0"><b>○</b>'));
+t.run('filter="blooming";wordsPage()');html=t.elements.get('#app').innerHTML;
+assert(html.includes('data-id="ivy-0"')&&html.includes('data-id="ivy-1"')&&html.includes('data-id="ivy-2"'));
+assert(!html.includes('data-id="ivy-3"')&&!html.includes('data-id="look1-0"'));
+assert(t.run('parentProgress()').includes('Blooming · 복습 필요'));
+assert.deepEqual(JSON.parse(t.run('JSON.stringify(state.progress)')),gardenSaved.progress,'Displaying flowers must not rewrite review levels, due dates, or saved learning records');
+console.log('PASS: 3/6/8 completed adventures bloom, unstarted words stay new, all screens agree, and review records remain unchanged.');
