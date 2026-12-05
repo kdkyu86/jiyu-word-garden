@@ -160,9 +160,9 @@ t.run('wordplay()');
 for(let i=0;i<10;i++)t.run('actions.wordplaynext()');
 assert(t.run('state.settings.owlWordplay.complete'));
 assert.equal(t.run('state.history.length'),oldHistory);
-assert(t.elements.get('#app').innerHTML.includes('No quiz, no repeat rounds.'));
-assert(!t.elements.get('#app').innerHTML.includes('data-a="wordplaynext"'));
-console.log('PASS: separate book/topic groups; Owl 24 words, 48 card views; image matching/quiz/check; 10 single-pass wordplay discoveries without test or scoring.');
+assert(t.elements.get('#app').innerHTML.includes('No quiz. Come back anytime.'));
+assert(t.elements.get('#app').innerHTML.includes('data-a="wordplaynext"'));assert.equal(t.run('wordplayIndex'),0);
+console.log('PASS: separate book/topic groups; Owl 24 words, 48 card views; image matching/quiz/check; 10 replayable wordplay discoveries without test or scoring.');
 
 // Loading the new catalog must preserve previously blooming Ivy and looking words.
 const saved={schema:3,progress:{'ivy-0':{level:3,due:'2026-12-10',practices:3,views:9},'look1-0':{level:4,due:'2026-12-20',practices:4,views:10}},custom:[],edits:{},history:[{date:'2026-12-01',ids:['ivy-0'],total:1,correct:1}],settings:{size:35,rate:.8,auto:false}};
@@ -231,3 +231,16 @@ t.run('state.session.stage="quiz";state.session.quizIndex=3;state.session.quizAn
 for(let i=0;i<48;i++)t.run('actions.reveal();next()');
 assert.equal(t.run('state.session.stage'),'quiz');assert.equal(t.run('state.session.quizIndex'),3);assert(t.run('state.session.quizAnswers["owl3-0"]'));
 console.log('PASS: Previous crosses rounds without reshuffling; preview changes no progress; cards restart from matching or quiz and preserve test results.');
+
+// Already completed wordplay remains open for unrestricted browsing and replay.
+t=load({schema:3,progress:{'ivy-0':{level:3,practices:4}},custom:[],edits:{},history:[],settings:{size:35,rate:.8,auto:false,owlWordplay:{index:9,complete:true}}});
+const learned=t.run('JSON.stringify({progress:state.progress,history:state.history,session:state.session})');
+t.run('wordplay()');assert.equal(t.run('wordplayIndex'),0);assert(t.elements.get('#app').innerHTML.includes('owlifornia'));
+t.run('actions.wordplaynext()');assert.equal(t.run('wordplayIndex'),1);
+t.run('actions.wordplayprev()');assert.equal(t.run('wordplayIndex'),0);
+t.run('actions.wordplayjump({dataset:{index:"8"}})');assert.equal(t.run('wordplayIndex'),8);assert(t.elements.get('#app').innerHTML.includes('wing-credible'));
+t.run('actions.wordplaynext()');assert.equal(t.run('wordplayIndex'),9);assert(t.elements.get('#app').innerHTML.includes('Back to the first word'));
+t.run('actions.wordplaynext()');assert.equal(t.run('wordplayIndex'),0);assert(t.run('state.settings.owlWordplay.complete'));
+t.run('actions.wordplaynext();actions.wordplayfirst()');assert.equal(t.run('wordplayIndex'),0);
+assert.equal(t.run('JSON.stringify({progress:state.progress,history:state.history,session:state.session})'),learned);
+console.log('PASS: completed wordplay reopens; previous/next, direct word selection and unlimited replay work without quizzes or learning-record changes.');
