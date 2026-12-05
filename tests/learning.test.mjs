@@ -4,7 +4,7 @@ import vm from 'node:vm';
 function makeElement(){return {innerHTML:'',textContent:'',disabled:false,dataset:{},classList:{add(){},remove(){}},focus(){},remove(){},scrollIntoView(){}};}
 function load(saved){
  const elements=new Map();const storage=new Map(saved?[['jiyu-word-garden-v1',JSON.stringify(saved)]]:[]);
- const context=vm.createContext({console,Date,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,setTimeout:()=>1,clearTimeout(){},window:{},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{querySelector:s=>{if(!elements.has(s))elements.set(s,makeElement());return elements.get(s)},querySelectorAll:()=>[],addEventListener(){}}});
+ const context=vm.createContext({console,Date,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,setTimeout:()=>1,clearTimeout(){},window:{},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{createElement:()=>makeElement(),body:{appendChild:el=>elements.set('#'+el.id,el)},querySelector:s=>{if(!elements.has(s))elements.set(s,makeElement());return elements.get(s)},querySelectorAll:()=>[],addEventListener(){}}});
  for(const f of ['data.js','data-part2.js','data-owl.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js'])vm.runInContext(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'),context);
  return {run:x=>vm.runInContext(x,context),elements};
 }
@@ -212,3 +212,22 @@ for(const w of JSON.parse(t.run('JSON.stringify(OWL_WORDS)'))){
 console.log('PASS: all 24 Owl cards have scene artwork or family-supplied photos; flashcards, matching and quizzes use the same three reference images.');
 
 t=load();t.run('state.edits["owl3-20"]={image:"assets/sequin.jpg"}');assert(t.run('flashBody(getWord("owl3-20"),true)').includes('assets/sequin.webp'));console.log('PASS: saved references to the old bundled pictures also resolve to the replacement artwork.');
+
+// Parents can browse without consuming study cards, and children can move back across rounds.
+t=load();t.run('launch(OWL_WORDS.map(w=>w.id),"deck-owl3-0","Owl")');
+for(let i=0;i<24;i++)t.run('actions.reveal();next()');
+assert.equal(t.run('state.session.round'),2);const firstInRoundTwo=t.run('state.session.order[0]');
+t.run('actions.prev()');assert.equal(t.run('state.session.round'),1);assert.equal(t.run('state.session.index'),23);
+t.run('actions.reveal();next()');assert.equal(t.run('state.session.round'),2);assert.equal(t.run('state.session.order[0]'),firstInRoundTwo,'Going back must not reshuffle round two');
+t.run('actions.reveal();next();actions.prev()');assert.equal(t.run('state.session.index'),0);
+const beforePreview=t.run('JSON.stringify(state)');
+t.run('openWord(state.session.ids[0],state.session.ids);actions.reveal();actions.browsenext();actions.reveal();actions.flipfront();actions.browseprev();actions.closemodal()');
+assert.equal(t.run('JSON.stringify(state)'),beforePreview,'Preview must not change views, study position, results or Blooming');
+t.run('state.session.stage="match";state.session.matched=[state.session.ids[0]];restartCards()');
+assert.equal(t.run('state.session.stage'),'cards');assert.equal(t.run('state.session.round'),1);assert.equal(t.run('state.session.index'),0);assert.equal(t.run('state.session.matched.length'),1);
+for(let i=0;i<48;i++)t.run('actions.reveal();next()');
+assert.equal(t.run('state.session.stage'),'match');assert.equal(t.run('state.history.length'),0);assert.equal(t.run('prog("owl3-0").practices'),0);
+t.run('state.session.stage="quiz";state.session.quizIndex=3;state.session.quizAnswers={"owl3-0":true};restartCards()');
+for(let i=0;i<48;i++)t.run('actions.reveal();next()');
+assert.equal(t.run('state.session.stage'),'quiz');assert.equal(t.run('state.session.quizIndex'),3);assert(t.run('state.session.quizAnswers["owl3-0"]'));
+console.log('PASS: Previous crosses rounds without reshuffling; preview changes no progress; cards restart from matching or quiz and preserve test results.');
