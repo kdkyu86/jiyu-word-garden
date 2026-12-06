@@ -244,3 +244,19 @@ t.run('actions.wordplaynext()');assert.equal(t.run('wordplayIndex'),0);assert(t.
 t.run('actions.wordplaynext();actions.wordplayfirst()');assert.equal(t.run('wordplayIndex'),0);
 assert.equal(t.run('JSON.stringify({progress:state.progress,history:state.history,session:state.session})'),learned);
 console.log('PASS: completed wordplay reopens; previous/next, direct word selection and unlimited replay work without quizzes or learning-record changes.');
+
+// Tricky review is accessible from the dashboard and still tests a single target with real distractors.
+t=load({schema:3,progress:{'owl3-9':{level:0,due:'2026-12-06',practices:1,misses:1,needsReview:true}},custom:[],edits:{},history:[],settings:{size:35,rate:.8,auto:false}});
+assert.equal(t.run('getWord("owl3-9").word'),'suggestion');
+assert(t.elements.get('#app').innerHTML.includes('data-page="tricky"'));
+assert(t.elements.get('#app').innerHTML.includes('Practice tricky words'));
+t.run('trickyPage()');let trickyHTML=t.elements.get('#app').innerHTML;assert(trickyHTML.includes('suggestion'));assert(trickyHTML.includes('Owl Diaries #3'));
+t.run('actions.reviewlist()');assert.equal(t.run('state.session.ids.join(",")'),'owl3-9');
+for(let i=0;i<2;i++)t.run('actions.reveal();next()');
+t.run('pair("owl3-9","word",{classList:{add(){},remove(){}},disabled:false});pair("owl3-9","meaning",{classList:{add(){},remove(){}},disabled:false});actions.matchnext()');
+assert.equal(t.run('state.session.stage'),'quiz');assert.equal(t.run('state.session.options.length'),4);assert.equal(t.run('state.session.ids.length'),1,'Distractors are not added as learning targets');
+t.run('answer("owl3-9",{classList:{add(){}},disabled:false});quizNext()');assert.equal(t.run('state.session.options.length'),4);
+t.run('checkAnswer("owl3-9",{classList:{add(){}},disabled:false});checkNext()');
+assert.equal(t.run('trickyWords().length'),0);assert.equal(t.run('state.history.at(-1).ids.join(",")'),'owl3-9');assert.equal(t.run('prog("owl3-8").practices'),0);
+t.run('trickyPage()');assert(t.elements.get('#app').innerHTML.includes('No tricky words waiting!'));
+console.log('PASS: dashboard tricky list shows source books; single-word review has four quiz/check choices and clears the corrected word without practicing distractors.');
