@@ -278,3 +278,18 @@ t.run('actions.opencollection({dataset:{collection:"owl4"}})');assert.equal(t.ru
 t.run('openWord("custom-400")');assert.equal(t.run('modalList.join(",")'),'custom-400');t.run('actions.closemodal()');
 t.run('actions.opencollection({dataset:{collection:"vwp-unit1"}})');assert.equal(t.run('planned().map(w=>w.id).join(",")'),'custom-500');
 console.log('PASS: Owl series bookshelf, Book 3 lessons and preserved resume; empty Purple folder; future books/units stay separated in study and card browsing.');
+
+// Book 1 keeps both original parts and all saved deck keys beneath the Ivy + Bean bookshelf.
+t=load();t.run('state.progress["ivy-0"]={...prog("ivy-0"),level:3,practices:8};launch(WORDS.filter(w=>w.collection==="part1").slice(0,32).map(w=>w.id),"deck-part1-0","Part 1 · Set 1");actions.reveal();next();showGroup=false;today()');
+const ivyRecords=t.run('JSON.stringify(state)');let ivyHome=t.elements.get('#app').innerHTML;
+assert(ivyHome.includes('Open Ivy + Bean'));assert(!ivyHome.includes('Open Ivy + Bean 1'));assert(ivyHome.includes('1 book · 179 words'));
+t.run('actions.opengroup({dataset:{group:"ivy"}})');let ivyShelf=t.elements.get('#app').innerHTML;assert(ivyShelf.includes('Open Book 1'));assert(ivyShelf.includes('179 words'));assert(!ivyShelf.includes('Open Unit'));
+assert.equal(t.run('JSON.stringify(state)'),ivyRecords);
+t.run('actions.opencollection({dataset:{collection:"ivybook1"}})');assert.equal(t.run('currentWords().length'),179);assert(t.elements.get('#app').innerHTML.includes('Continue Part 1 · Set 1'));assert(t.elements.get('#app').innerHTML.includes('Play Part 2 · Set 1'));assert.equal(t.run('prog("ivy-0").practices'),8);
+t.run('openWord("ivy-0")');assert.equal(t.run('modalList.length'),179);t.run('actions.closemodal()');
+t.run('actions.playset({dataset:{set:"0"}})');assert.equal(t.run('state.session.index'),1);assert.equal(t.run('state.session.key'),'deck-part1-0');
+t.run('actions.opencollection({dataset:{collection:"ivybook1"}});start()');assert.equal(t.run('state.session.key'),'adaptive');
+t.run('state.custom.push({id:"custom-600",collection:"ivybook2",word:"lamp",meaning:"a light",example:"Turn on a lamp.",book:"Ivy + Bean 2"});actions.opengroup({dataset:{group:"ivy"}})');assert(t.elements.get('#app').innerHTML.includes('Open Book 2'));
+t.run('actions.opencollection({dataset:{collection:"ivybook1"}})');assert.equal(t.run('currentWords().length'),179);
+t.run('actions.opencollection({dataset:{collection:"ivybook2"}});start()');assert.equal(t.run('state.session.ids.join(",")'),'custom-600');assert.equal(t.run('state.session.key'),'adaptive-ivybook2');
+console.log('PASS: Ivy series folder combines both Book 1 parts, keeps Blooming and deck resume, and isolates future Book 2.');
