@@ -52,3 +52,35 @@
 .back-grid{align-items:start}.purple-picture{background-repeat:no-repeat;background-color:white;aspect-ratio:3/4;width:100%;max-width:300px;margin:0 auto;border-radius:16px}.related-words{margin:16px auto 0;max-width:320px;display:grid;gap:10px}.related-words>div{background:#f4f1fa;border-radius:12px;padding:11px 15px}.related-words .content-label{font-size:12px}.related-words p{font-size:17px;font-weight:800;margin:4px 0 0;line-height:1.45}.folder-card h3{font-size:18px}.wordtile .purple-picture{max-width:100%;aspect-ratio:3/4}.back-grid .visual-column{align-self:start}
 
 .collection-card.workshop-red{background:#fbe6e4}.collection-card.workshop-red .primary{background:#b95356;box-shadow:0 4px 0 #923f43}.collection-card.workshop-red .eyebrow{color:#a84c50}
+
+/* Keep card navigation within reach, including iPad Safari's changing viewport. */
+.card-study{padding-bottom:100px}
+.card-controls{position:fixed;z-index:20;left:245px;right:0;bottom:0;margin:0;padding:14px 32px calc(14px + env(safe-area-inset-bottom,0px));background:#f9f9fdf5;border-top:1px solid var(--line);box-shadow:0 -6px 24px #302c4808;flex-wrap:nowrap}
+.card-controls .primary,.card-controls .secondary{flex-shrink:0;min-height:50px}
+.card-controls .cardtip{text-align:center;font-size:15px}
+.flash-back{min-height:0;padding:20px}
+.back-title{padding-bottom:14px;margin-bottom:16px}
+.back-grid{gap:20px}
+.back-grid .visual-column{min-width:0;width:100%}
+.back-grid .purple-picture{width:min(100%,210px,24svh)}
+.back-grid .sprite{width:min(100%,270px,30svh);max-height:none}
+.back-grid .customimage{display:block;width:100%;max-height:280px;max-height:min(280px,30svh);margin:0 auto}
+.back-grid .looking-picture{max-width:min(270px,30svh)}
+.related-words{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px;max-width:100%}
+.related-words>div{min-width:0;padding:10px 12px}
+.related-words p{font-size:16px;overflow-wrap:anywhere}
+.back-copy .meaning-block,.back-copy .example{padding:16px}
+.back-copy .meaning{font-size:clamp(20px,2vw,25px);margin:8px 0 12px}
+.back-copy .example>p:not(.bookhint){font-size:clamp(19px,1.8vw,23px)}
+@media(max-width:760px){
+ .card-controls{left:0;padding:12px 17px calc(12px + env(safe-area-inset-bottom,0px))}
+ .card-controls .cardtip{display:none}
+ .card-study{padding-bottom:90px}
+ .back-grid{gap:16px}
+ .back-grid .purple-picture{width:min(100%,150px,23svh)}
+ .back-grid .sprite,.back-grid .looking-picture{width:min(100%,190px,27svh)}
+ .back-grid .customimage{max-height:min(190px,27svh)}
+ .related-words{max-width:400px}
+ .flash-back{padding:16px}
+ .back-title{gap:8px}
+}
