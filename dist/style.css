@@ -96,3 +96,20 @@
  .back-grid .sprite,.back-grid .looking-picture{width:min(100%,240px,32svh)}
  .back-grid .customimage{max-height:min(260px,34svh)}
 }
+
+/* Give the illustration the space in its column, without a small pixel cap. */
+.main:has(.card-study){padding-top:18px}
+.main:has(.card-study) .topbar{margin-bottom:14px}
+.card-study .steps{margin:12px 0}
+.card-study .studyhead{margin-bottom:10px}
+.card-study .studyhead h1{font-size:28px;margin:8px 0}
+.card-study.is-revealed .studyhead p{display:none}
+.card-study .progress{margin:10px 0 14px}
+.back-grid .card-art-frame{width:90%;max-width:none}
+.back-grid .sprite{width:90%;max-width:none}
+.back-grid .customimage{width:90%;max-height:none}
+.back-grid .looking-picture{width:90%;max-width:none}
+@media(max-width:760px){
+ .card-study .studyhead h1{font-size:24px}
+ .back-grid .card-art-frame,.back-grid .sprite,.back-grid .customimage,.back-grid .looking-picture{width:90%;max-width:none}
+}
