@@ -46,8 +46,8 @@ const CloudSync=(()=>{
   const dated=v=>v===undefined||v===''||typeof v==='string'&&DATE.test(v);
   const validators={
     custom:(w,id)=>/^custom-\d+$/.test(id)&&w.id===id&&validWord(w),
-    edit:(w,id)=>/^(?:ivy2?|look[123]|owl3|vwp(?:[1-9]|1[0-4]))-\d+$/.test(id)&&(w.id===undefined||w.id===id)&&validWord(w),
-    progress:(p,id)=>/^(ivy2?|look[123]|owl3|vwp(?:[1-9]|1[0-4])|custom)-\d+$/.test(id)&&Number.isInteger(p.level)&&p.level>=0&&p.level<=5&&typeof p.due==='string'&&dated(p.due)&&dated(p.lastPractice)&&dated(p.lastSuccess)&&['misses','views','practices','attempts','correct','checkAttempts','checkCorrect'].every(k=>count(p[k])),
+    edit:(w,id)=>/^(?:ivy2?|look[123]|owl3|vwp(?:[1-9]|1[0-4])|vwr(?:[1-9]|1[0-2]))-\d+$/.test(id)&&(w.id===undefined||w.id===id)&&validWord(w),
+    progress:(p,id)=>/^(ivy2?|look[123]|owl3|vwp(?:[1-9]|1[0-4])|vwr(?:[1-9]|1[0-2])|custom)-\d+$/.test(id)&&Number.isInteger(p.level)&&p.level>=0&&p.level<=5&&typeof p.due==='string'&&dated(p.due)&&dated(p.lastPractice)&&dated(p.lastSuccess)&&['misses','views','practices','attempts','correct','checkAttempts','checkCorrect'].every(k=>count(p[k])),
     history:(h,id)=>historyId(h)===id&&typeof h.date==='string'&&DATE.test(h.date)&&Array.isArray(h.ids)&&h.ids.every(x=>typeof x==='string')&&Number.isInteger(h.total)&&h.total>0&&Number.isInteger(h.correct)&&h.correct>=0&&h.correct<=h.total&&count(h.checkTotal)&&count(h.checkCorrect),
     settings:(s,id)=>id==='main'&&[30,35,40].includes(s.size)&&[.65,.8,1].includes(s.rate)&&typeof s.auto==='boolean'&&(s.owlWordplay===undefined||s.owlWordplay&&Number.isInteger(s.owlWordplay.index)&&s.owlWordplay.index>=0&&s.owlWordplay.index<10&&typeof s.owlWordplay.complete==='boolean'),
     game:(s,id)=>{

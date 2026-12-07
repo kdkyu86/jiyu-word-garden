@@ -50,3 +50,5 @@
 
 /* Workbook picture and related words stay together above the card's lower edge. */
 .back-grid{align-items:start}.purple-picture{background-repeat:no-repeat;background-color:white;aspect-ratio:3/4;width:100%;max-width:300px;margin:0 auto;border-radius:16px}.related-words{margin:16px auto 0;max-width:320px;display:grid;gap:10px}.related-words>div{background:#f4f1fa;border-radius:12px;padding:11px 15px}.related-words .content-label{font-size:12px}.related-words p{font-size:17px;font-weight:800;margin:4px 0 0;line-height:1.45}.folder-card h3{font-size:18px}.wordtile .purple-picture{max-width:100%;aspect-ratio:3/4}.back-grid .visual-column{align-self:start}
+
+.collection-card.workshop-red{background:#fbe6e4}.collection-card.workshop-red .primary{background:#b95356;box-shadow:0 4px 0 #923f43}.collection-card.workshop-red .eyebrow{color:#a84c50}
