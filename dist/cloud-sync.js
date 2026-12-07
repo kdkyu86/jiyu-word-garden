@@ -46,8 +46,8 @@ const CloudSync=(()=>{
   const dated=v=>v===undefined||v===''||typeof v==='string'&&DATE.test(v);
   const validators={
     custom:(w,id)=>/^custom-\d+$/.test(id)&&w.id===id&&validWord(w),
-    edit:(w,id)=>/^(?:ivy2?|look[123]|owl3)-\d+$/.test(id)&&(w.id===undefined||w.id===id)&&validWord(w),
-    progress:(p,id)=>/^(ivy2?|look[123]|owl3|custom)-\d+$/.test(id)&&Number.isInteger(p.level)&&p.level>=0&&p.level<=5&&typeof p.due==='string'&&dated(p.due)&&dated(p.lastPractice)&&dated(p.lastSuccess)&&['misses','views','practices','attempts','correct','checkAttempts','checkCorrect'].every(k=>count(p[k])),
+    edit:(w,id)=>/^(?:ivy2?|look[123]|owl3|vwp(?:[1-9]|1[0-4]))-\d+$/.test(id)&&(w.id===undefined||w.id===id)&&validWord(w),
+    progress:(p,id)=>/^(ivy2?|look[123]|owl3|vwp(?:[1-9]|1[0-4])|custom)-\d+$/.test(id)&&Number.isInteger(p.level)&&p.level>=0&&p.level<=5&&typeof p.due==='string'&&dated(p.due)&&dated(p.lastPractice)&&dated(p.lastSuccess)&&['misses','views','practices','attempts','correct','checkAttempts','checkCorrect'].every(k=>count(p[k])),
     history:(h,id)=>historyId(h)===id&&typeof h.date==='string'&&DATE.test(h.date)&&Array.isArray(h.ids)&&h.ids.every(x=>typeof x==='string')&&Number.isInteger(h.total)&&h.total>0&&Number.isInteger(h.correct)&&h.correct>=0&&h.correct<=h.total&&count(h.checkTotal)&&count(h.checkCorrect),
     settings:(s,id)=>id==='main'&&[30,35,40].includes(s.size)&&[.65,.8,1].includes(s.rate)&&typeof s.auto==='boolean'&&(s.owlWordplay===undefined||s.owlWordplay&&Number.isInteger(s.owlWordplay.index)&&s.owlWordplay.index>=0&&s.owlWordplay.index<10&&typeof s.owlWordplay.complete==='boolean'),
     game:(s,id)=>{
@@ -57,7 +57,7 @@ const CloudSync=(()=>{
         &&['matchBatch','batchSize','quizIndex','checkIndex','firstCorrect','checkCorrect'].every(k=>count(s[k]))&&['quizAnswers','checkAnswers'].every(k=>s[k]===undefined||s[k]&&typeof s[k]==='object');
     }
   };
-  function validWord(w){return ['word','meaning','example'].every(k=>typeof w[k]==='string'&&w[k].length<=20000)&&['book','note','source','imageAlt','addedAt','collection'].every(k=>text(w[k]))&&(!w.image||typeof w.image==='string'&&(/^data:image\/(png|jpeg|webp);base64,/.test(w.image)||/^assets\/[a-z]+\.(jpg|jpeg|png|webp|svg)$/.test(w.image)));}
+  function validWord(w){return ['word','meaning','example'].every(k=>typeof w[k]==='string'&&w[k].length<=20000)&&['book','note','source','imageAlt','addedAt','collection'].every(k=>text(w[k]))&&['synonyms','antonyms'].every(k=>w[k]===undefined||Array.isArray(w[k])&&w[k].length<=20&&w[k].every(v=>typeof v==='string'&&v.length<=200))&&(!w.image||typeof w.image==='string'&&(/^data:image\/(png|jpeg|webp);base64,/.test(w.image)||/^assets\/[a-z]+\.(jpg|jpeg|png|webp|svg)$/.test(w.image)));}
   function valid(kind,id,data){try{return !!(data&&typeof data==='object'&&!Array.isArray(data)&&validators[kind](data,id));}catch{return false;}}
 
   function put(kind,id,data){

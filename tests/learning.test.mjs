@@ -5,13 +5,13 @@ function makeElement(){return {innerHTML:'',textContent:'',disabled:false,datase
 function load(saved){
  const elements=new Map();const storage=new Map(saved?[['jiyu-word-garden-v1',JSON.stringify(saved)]]:[]);
  const context=vm.createContext({console,Date,Intl,Math,JSON,Set,Map,Object,Array,Number,String,RegExp,setTimeout:()=>1,clearTimeout(){},window:{},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{createElement:()=>makeElement(),body:{appendChild:el=>elements.set('#'+el.id,el)},querySelector:s=>{if(!elements.has(s))elements.set(s,makeElement());return elements.get(s)},querySelectorAll:()=>[],addEventListener(){}}});
- for(const f of ['data.js','data-part2.js','data-owl.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js'])vm.runInContext(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'),context);
+ for(const f of ['data.js','data-part2.js','data-owl.js','data-purple.js','data-looking.js','looking-pictures.js','motion.js','learning.js','app.js'])vm.runInContext(fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8'),context);
  return {run:x=>vm.runInContext(x,context),elements};
 }
 let t=load({progress:{},custom:[],edits:{},history:[{date:'2026-11-19',ids:['ivy-0'],correct:1,total:1}],settings:{size:6,rate:.8,auto:false},session:null});
 assert.equal(t.run('state.settings.size'),35,'Existing six-word defaults must upgrade');
 assert.equal(t.run('state.history.length'),1,'Existing records must survive migration');
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24');
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,10,10,10,10,10,10');
 t.run('start()');
 assert.equal(t.run('state.session.ids.length'),35);
 let front=t.run('flashBody(getWord("ivy-0"),false)');
@@ -62,7 +62,7 @@ assert.equal(t.run('prog("ivy-1").correct'),1);
 // New entries automatically join the next list when they have priority over future reviews.
 t.run('state.custom.push({id:"custom-123",word:"glow",meaning:"to shine softly",example:"The stars glow.",addedAt:new Date().toISOString()})');
 t.run("activeGroup='everyday'");assert(t.run('planned().some(w=>w.id==="custom-123")'));t.run("activeGroup='ivy'");
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,1');
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,10,10,10,10,10,10,1');
 assert.equal(t.run('CHECK_PROMPTS.length'),63);
 assert.equal(t.run('WORDS.length'),209);
 assert.equal(t.run('WORDS_PART2.length'),116);
@@ -269,7 +269,7 @@ t.run('actions.opengroup({dataset:{group:"owl"}})');let bookshelf=t.elements.get
 assert.equal(t.run('JSON.stringify(state)'),folderRecords,'Moving folders must preserve the existing saved learning position and progress');
 t.run('actions.opencollection({dataset:{collection:"owl3"}})');assert(t.elements.get('#app').innerHTML.includes('Explore 10 playful words'));assert(t.run('planned().every(w=>w.collection==="owl3")'));
 t.run('start()');assert.equal(t.run('state.session.key'),'adaptive-owl');assert.equal(t.run('state.session.index'),1);assert.equal(t.run('prog("owl3-9").practices'),5);
-t.run('actions.opengroup({dataset:{group:"workshop"}})');let purple=t.elements.get('#app').innerHTML;assert(purple.includes('Your Purple units will grow here.'));assert(!purple.includes('data-a="start"'));assert.equal(t.run('state.session.index'),1);
+t.run('actions.opengroup({dataset:{group:"workshop"}})');let purple=t.elements.get('#app').innerHTML;assert(purple.includes('Open Unit 9'));assert(purple.includes('Coming soon'));assert(!purple.includes('data-a="start"'));assert.equal(t.run('state.session.index'),1);
 // Future books and Purple units can be added to the same folder without changing the navigation code.
 t.run('state.custom.push({id:"custom-400",collection:"owl4",word:"bridge",meaning:"a way across a river",example:"We cross a bridge.",book:"Owl Diaries #4"},{id:"custom-500",collection:"vwp-unit1",word:"testword",meaning:"a practice word",example:"Here is a practice word.",book:"Purple Unit 1"})');
 assert.equal(t.run('groupOf(getWord("custom-400"))'),'owl');assert.equal(t.run('groupOf(getWord("custom-500"))'),'workshop');
@@ -293,3 +293,31 @@ t.run('state.custom.push({id:"custom-600",collection:"ivybook2",word:"lamp",mean
 t.run('actions.opencollection({dataset:{collection:"ivybook1"}})');assert.equal(t.run('currentWords().length'),179);
 t.run('actions.opencollection({dataset:{collection:"ivybook2"}});start()');assert.equal(t.run('state.session.ids.join(",")'),'custom-600');assert.equal(t.run('state.session.key'),'adaptive-ivybook2');
 console.log('PASS: Ivy series folder combines both Book 1 parts, keeps Blooming and deck resume, and isolates future Book 2.');
+
+// Purple units keep ten words together and always repeat cards three times.
+t=load();assert.equal(t.run('PURPLE_WORDS.length'),60);assert.equal(t.run('folderCollections("workshop").length'),14);
+t.run('actions.opengroup({dataset:{group:"workshop"}})');const unitsHTML=t.elements.get('#app').innerHTML;
+assert.match(unitsHTML,/disabled data-collection="vwp-unit1"/);assert.match(unitsHTML,/Open Unit 14/);
+for(let unit=9;unit<=14;unit++){
+ t=load({schema:3,custom:[],edits:{},history:[],progress:{'ivy-0':{level:3,practices:8,due:'2027-01-01'},['vwp'+unit+'-0']:{practices:3,level:3}},settings:{size:35,rate:.8,auto:false}});
+ t.run(`actions.opencollection({dataset:{collection:"vwp-unit${unit}"}});start()`);
+ assert.equal(t.run('state.session.ids.length'),10);assert.equal(t.run('cardRounds(state.session)'),3);
+ const before=t.run('JSON.stringify(prog("ivy-0"))');
+ let html=t.run('flashBody(getWord(state.session.ids[0]),true)');assert(html.includes('purple-picture'));assert(html.includes('Synonyms'));assert(html.includes('Antonyms'));assert(!html.includes('Family-supplied'));assert(!html.includes('bookhint'));
+ assert(!t.run('flashBody(getWord(state.session.ids[0]),false)').includes('Synonyms'));
+ t.run('actions.reveal();next();previousCard()');assert.equal(t.run('state.session.index'),0);
+ t.run('restartCards()');for(let i=0;i<30;i++)t.run('actions.reveal();next()');
+ assert.equal(t.run('state.session.stage'),'match');
+ for(let batch=0;batch<2;batch++){
+  const ids=JSON.parse(t.run('JSON.stringify(batch(state.session))'));
+  for(const id of ids)t.run(`pair("${id}","word",{classList:{add(){},remove(){}},disabled:false});pair("${id}","meaning",{classList:{add(){},remove(){}},disabled:false})`);
+  t.run('actions.matchnext()');
+ }
+ assert.equal(t.run('state.session.stage'),'quiz');
+ for(let i=0;i<10;i++)t.run('answer(quizIds(state.session)[state.session.quizIndex],{classList:{add(){}},disabled:false});quizNext()');
+ assert.equal(t.run('state.session.stage'),'check');assert(t.run('checkData(getWord(checkIds(state.session)[0])).prompt.includes("___")'));
+ for(let guard=0;t.run('!!state.session')&&guard<10;guard++)t.run('checkAnswer(checkIds(state.session)[state.session.checkIndex],{classList:{add(){}},disabled:false});checkNext()');
+ assert.equal(t.run('state.session'),null);assert.equal(t.run('state.history.at(-1).total'),10);assert.equal(t.run('JSON.stringify(prog("ivy-0"))'),before);
+ t.run(`launch(["vwp${unit}-0"],"tricky-test","Tricky");markTricky("vwp${unit}-0")`);assert.equal(t.run('trickyWords().length'),1);assert.equal(t.run('cardRounds(state.session)'),3);
+}
+console.log('PASS: Purple six ten-word units complete 3 rounds, matching, quiz and sentence checks; previous/restart, synonyms/antonyms, tricky words and Ivy record preservation.');

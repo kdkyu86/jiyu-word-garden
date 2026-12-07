@@ -18,6 +18,7 @@ const Learning = {
     const sets=[];
     for(const [collection,items] of collections){
       if(typeof LOOK_COLLECTIONS!=='undefined'&&LOOK_COLLECTIONS[collection]){const topic=LOOK_COLLECTIONS[collection];sets.push({key:'deck-'+collection+'-0',collection,title:topic.title,label:topic.title,topic:true,subtitle:topic.subtitle,section:topic.section,ids:items.map(w=>w.id)});continue;}
+      if(/^vwp-unit(?:[1-9]|1[0-4])$/.test(collection)){const title='Unit '+collection.replace('vwp-unit','');sets.push({key:'deck-'+collection+'-0',collection,title,label:title,ids:items.map(w=>w.id)});continue;}
       const count=Math.max(Math.ceil(items.length/40),Math.min(Math.max(1,Math.floor(items.length/30)),Math.round(items.length/35)||1));
       const base=Math.floor(items.length/count),extra=items.length%count;let offset=0;
       for(let i=0;i<count;i++){const size=base+(i<extra?1:0),title=collection==='part1'?'Part 1':collection==='part2'?'Part 2':collection==='owl3'?'A Woodland Wedding':'Everyday Words';sets.push({key:'deck-'+collection+'-'+i,collection,title,label:title+' · Set '+(i+1),ids:items.slice(offset,offset+size).map(w=>w.id)});offset+=size;}
