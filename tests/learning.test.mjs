@@ -260,3 +260,21 @@ t.run('checkAnswer("owl3-9",{classList:{add(){}},disabled:false});checkNext()');
 assert.equal(t.run('trickyWords().length'),0);assert.equal(t.run('state.history.at(-1).ids.join(",")'),'owl3-9');assert.equal(t.run('prog("owl3-8").practices'),0);
 t.run('trickyPage()');assert(t.elements.get('#app').innerHTML.includes('No tricky words waiting!'));
 console.log('PASS: dashboard tricky list shows source books; single-word review has four quiz/check choices and clears the corrected word without practicing distractors.');
+
+// Series folders do not rename word IDs, alter records or mix books in a study session.
+t=load();t.run('state.progress["owl3-9"]={...prog("owl3-9"),level:3,practices:5};activeGroup="owl";launch(OWL_WORDS.map(w=>w.id),"adaptive-owl","Owl Diaries");actions.reveal();next();showGroup=false;today()');
+const folderRecords=t.run('JSON.stringify(state)');
+let home=t.elements.get('#app').innerHTML;assert(home.includes('Vocabulary Workshop · Purple'));assert(home.includes('BOOK SERIES'));assert(!home.includes('#3 · A Woodland Wedding'));assert(!home.includes('A woodland wedding, new words'));
+t.run('actions.opengroup({dataset:{group:"owl"}})');let bookshelf=t.elements.get('#app').innerHTML;assert(bookshelf.includes('Book 3'));assert(bookshelf.includes('A Woodland Wedding'));assert(bookshelf.includes('data-collection="owl3"'));assert(!bookshelf.includes('data-a="start"'));
+assert.equal(t.run('JSON.stringify(state)'),folderRecords,'Moving folders must preserve the existing saved learning position and progress');
+t.run('actions.opencollection({dataset:{collection:"owl3"}})');assert(t.elements.get('#app').innerHTML.includes('Explore 10 playful words'));assert(t.run('planned().every(w=>w.collection==="owl3")'));
+t.run('start()');assert.equal(t.run('state.session.key'),'adaptive-owl');assert.equal(t.run('state.session.index'),1);assert.equal(t.run('prog("owl3-9").practices'),5);
+t.run('actions.opengroup({dataset:{group:"workshop"}})');let purple=t.elements.get('#app').innerHTML;assert(purple.includes('Your Purple units will grow here.'));assert(!purple.includes('data-a="start"'));assert.equal(t.run('state.session.index'),1);
+// Future books and Purple units can be added to the same folder without changing the navigation code.
+t.run('state.custom.push({id:"custom-400",collection:"owl4",word:"bridge",meaning:"a way across a river",example:"We cross a bridge.",book:"Owl Diaries #4"},{id:"custom-500",collection:"vwp-unit1",word:"testword",meaning:"a practice word",example:"Here is a practice word.",book:"Purple Unit 1"})');
+assert.equal(t.run('groupOf(getWord("custom-400"))'),'owl');assert.equal(t.run('groupOf(getWord("custom-500"))'),'workshop');
+t.run('actions.opengroup({dataset:{group:"owl"}})');assert(t.elements.get('#app').innerHTML.includes('Book 4'));
+t.run('actions.opencollection({dataset:{collection:"owl4"}})');assert.equal(t.run('planned().map(w=>w.id).join(",")'),'custom-400');
+t.run('openWord("custom-400")');assert.equal(t.run('modalList.join(",")'),'custom-400');t.run('actions.closemodal()');
+t.run('actions.opencollection({dataset:{collection:"vwp-unit1"}})');assert.equal(t.run('planned().map(w=>w.id).join(",")'),'custom-500');
+console.log('PASS: Owl series bookshelf, Book 3 lessons and preserved resume; empty Purple folder; future books/units stay separated in study and card browsing.');
