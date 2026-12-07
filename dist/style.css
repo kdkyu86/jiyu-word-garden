@@ -85,31 +85,29 @@
  .back-title{gap:8px}
 }
 
-/* Larger portrait window; keep each atlas tile's original proportions. */
-.back-grid .card-art-frame{position:relative;width:min(100%,260px,30svh);aspect-ratio:2/3;margin:0 auto;overflow:hidden;border-radius:16px;background:white}
-.back-grid .card-art-frame .purple-picture{position:absolute;left:50%;top:50%;width:115%;max-width:none;aspect-ratio:3/4;transform:translate(-50%,-50%);border-radius:0}
-.back-grid .sprite{width:min(100%,310px,35svh)}
-.back-grid .customimage{max-height:min(340px,36svh)}
-.back-grid .looking-picture{max-width:min(310px,35svh)}
-@media(max-width:760px){
- .back-grid .card-art-frame{width:min(100%,210px,29svh)}
- .back-grid .sprite,.back-grid .looking-picture{width:min(100%,240px,32svh)}
- .back-grid .customimage{max-height:min(260px,34svh)}
-}
 
-/* Give the illustration the space in its column, without a small pixel cap. */
+/* Trim empty workbook margins while keeping the complete illustration. */
 .main:has(.card-study){padding-top:18px}
 .main:has(.card-study) .topbar{margin-bottom:14px}
 .card-study .steps{margin:12px 0}
 .card-study .studyhead{margin-bottom:10px}
 .card-study .studyhead h1{font-size:28px;margin:8px 0}
-.card-study.is-revealed .studyhead p{display:none}
+.card-study.is-revealed .studyhead{display:none}
 .card-study .progress{margin:10px 0 14px}
-.back-grid .card-art-frame{width:90%;max-width:none}
-.back-grid .sprite{width:90%;max-width:none}
-.back-grid .customimage{width:90%;max-height:none}
-.back-grid .looking-picture{width:90%;max-width:none}
+.back-grid{align-items:stretch}
+.back-grid .visual-column{display:flex;flex-direction:column;gap:10px;align-self:stretch;min-width:0}
+.back-grid .card-art-frame{height:clamp(250px,36svh,350px);width:100%;aspect-ratio:auto;flex:1 0 auto;min-height:0;margin:0;overflow:hidden;border-radius:16px;background:white;display:flex;align-items:center;justify-content:center}
+.workbook-crop{display:block;width:100%;height:100%;overflow:hidden}
+.back-grid .card-art-frame .sprite{width:auto;height:100%;max-width:100%;max-height:100%;aspect-ratio:1;margin:0}
+.back-grid .card-art-frame .customimage{width:100%;height:100%;max-height:100%;object-fit:contain}
+.back-grid .card-art-frame .looking-picture{max-width:100%;max-height:100%;width:100%}
+.back-grid .related-words{flex:none;margin:0;max-width:none;width:100%}
+.back-grid .back-copy{display:flex;flex-direction:column;gap:14px;min-width:0}
+.back-grid .meaning-block,.back-grid .example{flex:1;margin:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.back-grid .hint{flex:none;margin:0}
 @media(max-width:760px){
  .card-study .studyhead h1{font-size:24px}
- .back-grid .card-art-frame,.back-grid .sprite,.back-grid .customimage,.back-grid .looking-picture{width:90%;max-width:none}
+ .back-grid .card-art-frame{height:clamp(210px,34svh,300px);flex:none}
+ .back-grid .back-copy{gap:12px}
+ .back-grid .meaning-block,.back-grid .example{flex:auto}
 }
