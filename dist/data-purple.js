@@ -1,6 +1,2270 @@
 'use strict';
-// Family-provided workbook. Units 1–8 are awaiting their source pages.
+// Fourteen ten-word units from the family-supplied Purple workbook.
 const PURPLE_WORDS = [
+  {
+    "id": "vwp1-0",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "branch",
+    "partOfSpeech": "noun",
+    "meaning": "a part of a tree that grows out from its trunk",
+    "example": "A bird sat on the branch of the tree.",
+    "synonyms": [
+      "limb",
+      "bough"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of branch",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "A bird sat on the ___ of the tree.",
+      "form": "branch"
+    }
+  },
+  {
+    "id": "vwp1-1",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "brave",
+    "partOfSpeech": "adjective",
+    "meaning": "having courage and facing danger even when you feel afraid",
+    "example": "He was brave and climbed the tall rock.",
+    "synonyms": [
+      "courageous",
+      "fearless"
+    ],
+    "antonyms": [
+      "afraid",
+      "scared"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of brave",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "He was ___ and climbed the tall rock.",
+      "form": "brave"
+    }
+  },
+  {
+    "id": "vwp1-2",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "dash",
+    "partOfSpeech": "verb / noun",
+    "meaning": "to move quickly (verb); a small amount of something (noun)",
+    "example": "The rabbit dashed across the field.",
+    "synonyms": [
+      "run (verb)",
+      "sprint (verb)"
+    ],
+    "antonyms": [
+      "linger (verb)",
+      "stay (verb)"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of dash",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The rabbit ___ across the field.",
+      "form": "dashed"
+    }
+  },
+  {
+    "id": "vwp1-3",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "evening",
+    "partOfSpeech": "noun",
+    "meaning": "the part of the day between afternoon and night",
+    "example": "We watched the sunset in the evening.",
+    "synonyms": [
+      "nightfall",
+      "dusk"
+    ],
+    "antonyms": [
+      "morning",
+      "daytime"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of evening",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We watched the sunset in the ___.",
+      "form": "evening"
+    }
+  },
+  {
+    "id": "vwp1-4",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "greedy",
+    "partOfSpeech": "adjective",
+    "meaning": "wanting more of something than is needed",
+    "example": "It is not nice to be greedy with cookies.",
+    "synonyms": [
+      "selfish",
+      "grasping"
+    ],
+    "antonyms": [
+      "generous",
+      "unselfish"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 4,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of greedy",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "It is not nice to be ___ with cookies.",
+      "form": "greedy"
+    }
+  },
+  {
+    "id": "vwp1-5",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "pass",
+    "partOfSpeech": "verb / noun",
+    "meaning": "to go by someone or something (verb); a paper that lets you go somewhere (noun)",
+    "example": "The bus will pass our house in a few minutes.",
+    "synonyms": [
+      "go by (verb)",
+      "proceed (verb)",
+      "ticket (noun)"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 4,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of pass",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The bus will ___ our house in a few minutes.",
+      "form": "pass"
+    }
+  },
+  {
+    "id": "vwp1-6",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "present",
+    "partOfSpeech": "noun / adjective",
+    "meaning": "something you give to someone (noun); being there (adjective)",
+    "example": "She gave her friend a beautiful present for her birthday.",
+    "synonyms": [
+      "gift (noun)",
+      "offering (noun)"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 4,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of present",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "She gave her friend a beautiful ___ for her birthday.",
+      "form": "present"
+    }
+  },
+  {
+    "id": "vwp1-7",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "stream",
+    "partOfSpeech": "noun",
+    "meaning": "a narrow, shallow body of flowing water",
+    "example": "We followed the stream into the forest.",
+    "synonyms": [
+      "brook",
+      "creek"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 4,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of stream",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We followed the ___ into the forest.",
+      "form": "stream"
+    }
+  },
+  {
+    "id": "vwp1-8",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "trail",
+    "partOfSpeech": "noun",
+    "meaning": "a path for people to follow, especially in the woods",
+    "example": "We took a trail through the woods.",
+    "synonyms": [
+      "path",
+      "track",
+      "way"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 5,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of trail",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We took a ___ through the woods.",
+      "form": "trail"
+    }
+  },
+  {
+    "id": "vwp1-9",
+    "collection": "vwp-unit1",
+    "unit": 1,
+    "word": "wise",
+    "partOfSpeech": "adjective",
+    "meaning": "showing good sense and judgment",
+    "example": "The owl is known as a wise animal.",
+    "synonyms": [
+      "smart",
+      "clever"
+    ],
+    "antonyms": [
+      "foolish",
+      "silly"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 1",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 5,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit1.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of wise",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The owl is known as a ___ animal.",
+      "form": "wise"
+    }
+  },
+  {
+    "id": "vwp2-0",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "bench",
+    "partOfSpeech": "noun",
+    "meaning": "a long, narrow seat for a few people to sit on",
+    "example": "We sat on the bench at the park.",
+    "synonyms": [
+      "seat"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 18,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of bench",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We sat on the ___ at the park.",
+      "form": "bench"
+    }
+  },
+  {
+    "id": "vwp2-1",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "bridge",
+    "partOfSpeech": "noun",
+    "meaning": "a structure that lets people or vehicles go across water or a road",
+    "example": "We walked over the bridge.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 18,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of bridge",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We walked over the ___.",
+      "form": "bridge"
+    }
+  },
+  {
+    "id": "vwp2-2",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "cross",
+    "partOfSpeech": "verb / adjective",
+    "meaning": "to go from one side to another (verb); angry or not pleased (adjective)",
+    "example": "We cross the street.",
+    "synonyms": [
+      "go across (verb)"
+    ],
+    "antonyms": [
+      "pleased (adjective)"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 18,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of cross",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We ___ the street.",
+      "form": "cross"
+    }
+  },
+  {
+    "id": "vwp2-3",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "crowd",
+    "partOfSpeech": "noun",
+    "meaning": "a lot of people all together",
+    "example": "A crowd watched the parade.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 18,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of crowd",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "A ___ watched the parade.",
+      "form": "crowd"
+    }
+  },
+  {
+    "id": "vwp2-4",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "deep",
+    "partOfSpeech": "adjective",
+    "meaning": "a long way down",
+    "example": "The well is deep.",
+    "synonyms": [],
+    "antonyms": [
+      "shallow"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of deep",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The well is ___.",
+      "form": "deep"
+    }
+  },
+  {
+    "id": "vwp2-5",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "fresh",
+    "partOfSpeech": "adjective",
+    "meaning": "new or recently made; also, cool and refreshing",
+    "example": "The bread is fresh from the oven.",
+    "synonyms": [
+      "refreshing (air)"
+    ],
+    "antonyms": [
+      "old"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of fresh",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The bread is ___ from the oven.",
+      "form": "fresh"
+    }
+  },
+  {
+    "id": "vwp2-6",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "frown",
+    "partOfSpeech": "verb / noun",
+    "meaning": "to bring your eyebrows together when unhappy or annoyed (verb); an unhappy look on your face (noun)",
+    "example": "She frowned at the noise.",
+    "synonyms": [],
+    "antonyms": [
+      "smile"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of frown",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "She ___ at the noise.",
+      "form": "frowned"
+    }
+  },
+  {
+    "id": "vwp2-7",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "signal",
+    "partOfSpeech": "noun",
+    "meaning": "something that sends a message or a warning",
+    "example": "The red signal told us to stop.",
+    "synonyms": [
+      "sign"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of signal",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The red ___ told us to stop.",
+      "form": "signal"
+    }
+  },
+  {
+    "id": "vwp2-8",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "travel",
+    "partOfSpeech": "verb",
+    "meaning": "to go from one place to another",
+    "example": "We travel by bus to visit Grandma.",
+    "synonyms": [
+      "go from one place to another"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 20,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of travel",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We ___ by bus to visit Grandma.",
+      "form": "travel"
+    }
+  },
+  {
+    "id": "vwp2-9",
+    "collection": "vwp-unit2",
+    "unit": 2,
+    "word": "worry",
+    "partOfSpeech": "verb",
+    "meaning": "to feel that something bad may happen",
+    "example": "I worry when I cannot find my backpack.",
+    "synonyms": [],
+    "antonyms": [
+      "feel calm"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 2",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 20,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit2.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of worry",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "I ___ when I cannot find my backpack.",
+      "form": "worry"
+    }
+  },
+  {
+    "id": "vwp3-0",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "beach",
+    "partOfSpeech": "noun",
+    "meaning": "a strip of land near the water that is usually sandy",
+    "example": "We played on the beach.",
+    "synonyms": [
+      "shore"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 35,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of beach",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We played on the ___.",
+      "form": "beach"
+    }
+  },
+  {
+    "id": "vwp3-1",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "center",
+    "partOfSpeech": "noun",
+    "meaning": "the place in the middle of something",
+    "example": "The star is in the center of the circle.",
+    "synonyms": [
+      "middle"
+    ],
+    "antonyms": [
+      "edge"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 35,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of center",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The star is in the ___ of the circle.",
+      "form": "center"
+    }
+  },
+  {
+    "id": "vwp3-2",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "finally",
+    "partOfSpeech": "adverb",
+    "meaning": "at last",
+    "example": "Finally, the bus came.",
+    "synonyms": [
+      "at last"
+    ],
+    "antonyms": [
+      "first"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 35,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of finally",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "___, the bus came.",
+      "form": "finally"
+    }
+  },
+  {
+    "id": "vwp3-3",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "idea",
+    "partOfSpeech": "noun",
+    "meaning": "a thought or a plan",
+    "example": "I have an idea for a game.",
+    "synonyms": [
+      "thought",
+      "plan"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 35,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of idea",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "I have an ___ for a game.",
+      "form": "idea"
+    }
+  },
+  {
+    "id": "vwp3-4",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "ocean",
+    "partOfSpeech": "noun",
+    "meaning": "a very large area of salt water",
+    "example": "A whale lives in the ocean.",
+    "synonyms": [
+      "sea"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of ocean",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "A whale lives in the ___.",
+      "form": "ocean"
+    }
+  },
+  {
+    "id": "vwp3-5",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "seashell",
+    "partOfSpeech": "noun",
+    "meaning": "the shell of a sea animal, such as an oyster or clam",
+    "example": "I found a seashell in the sand.",
+    "synonyms": [
+      "shell"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of seashell",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "I found a ___ in the sand.",
+      "form": "seashell"
+    }
+  },
+  {
+    "id": "vwp3-6",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "stack",
+    "partOfSpeech": "noun / verb",
+    "meaning": "a neat pile of something (noun); to pile one thing on top of another (verb)",
+    "example": "Please stack the books.",
+    "synonyms": [
+      "pile"
+    ],
+    "antonyms": [
+      "spread out (verb)"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of stack",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Please ___ the books.",
+      "form": "stack"
+    }
+  },
+  {
+    "id": "vwp3-7",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "tiny",
+    "partOfSpeech": "adjective",
+    "meaning": "very small",
+    "example": "The crab is tiny.",
+    "synonyms": [
+      "small"
+    ],
+    "antonyms": [
+      "huge"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of tiny",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The crab is ___.",
+      "form": "tiny"
+    }
+  },
+  {
+    "id": "vwp3-8",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "wave",
+    "partOfSpeech": "noun / verb",
+    "meaning": "a long, moving bump of water in a lake or ocean (noun); to move your hand back and forth (verb)",
+    "example": "We saw a big wave.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 37,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of wave",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We saw a big ___.",
+      "form": "wave"
+    }
+  },
+  {
+    "id": "vwp3-9",
+    "collection": "vwp-unit3",
+    "unit": 3,
+    "word": "wonder",
+    "partOfSpeech": "verb",
+    "meaning": "to be curious about something",
+    "example": "I wonder what is inside the box.",
+    "synonyms": [
+      "be curious"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 3",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 37,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit3.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of wonder",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "I ___ what is inside the box.",
+      "form": "wonder"
+    }
+  },
+  {
+    "id": "vwp4-0",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "arrive",
+    "partOfSpeech": "verb",
+    "meaning": "to reach the place you set out for",
+    "example": "We arrive at camp before lunch.",
+    "synonyms": [
+      "reach"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 52,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of arrive",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We ___ at camp before lunch.",
+      "form": "arrive"
+    }
+  },
+  {
+    "id": "vwp4-1",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "clear",
+    "partOfSpeech": "adjective",
+    "meaning": "not cloudy or dark; easy to see through",
+    "example": "The water is so clear that I can see the fish.",
+    "synonyms": [],
+    "antonyms": [
+      "cloudy"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 52,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of clear",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The water is so ___ that I can see the fish.",
+      "form": "clear"
+    }
+  },
+  {
+    "id": "vwp4-2",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "enormous",
+    "partOfSpeech": "adjective",
+    "meaning": "very big",
+    "example": "We saw an enormous whale.",
+    "synonyms": [
+      "huge"
+    ],
+    "antonyms": [
+      "tiny"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 52,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of enormous",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We saw an ___ whale.",
+      "form": "enormous"
+    }
+  },
+  {
+    "id": "vwp4-3",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "exactly",
+    "partOfSpeech": "adverb",
+    "meaning": "in the same way; with no difference",
+    "example": "The two flowers look exactly the same.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 52,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of exactly",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The two flowers look ___ the same.",
+      "form": "exactly"
+    }
+  },
+  {
+    "id": "vwp4-4",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "float",
+    "partOfSpeech": "verb",
+    "meaning": "to stay on top of water or in the air",
+    "example": "Leaves float on the pond.",
+    "synonyms": [],
+    "antonyms": [
+      "sink"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 53,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of float",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Leaves ___ on the pond.",
+      "form": "float"
+    }
+  },
+  {
+    "id": "vwp4-5",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "midnight",
+    "partOfSpeech": "noun",
+    "meaning": "twelve o'clock at night",
+    "example": "The clock struck midnight.",
+    "synonyms": [],
+    "antonyms": [
+      "noon"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 53,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of midnight",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The clock struck ___.",
+      "form": "midnight"
+    }
+  },
+  {
+    "id": "vwp4-6",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "rainbow",
+    "partOfSpeech": "noun",
+    "meaning": "stripes of color that appear in the sky after rain",
+    "example": "A rainbow appeared after the rain.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 53,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of rainbow",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "A ___ appeared after the rain.",
+      "form": "rainbow"
+    }
+  },
+  {
+    "id": "vwp4-7",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "snowstorm",
+    "partOfSpeech": "noun",
+    "meaning": "a storm with a lot of snow",
+    "example": "The snowstorm covered the road.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 53,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of snowstorm",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The ___ covered the road.",
+      "form": "snowstorm"
+    }
+  },
+  {
+    "id": "vwp4-8",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "weekend",
+    "partOfSpeech": "noun",
+    "meaning": "the two days of the week called Saturday and Sunday",
+    "example": "We go hiking on the weekend.",
+    "synonyms": [],
+    "antonyms": [
+      "weekday"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 54,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of weekend",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We go hiking on the ___.",
+      "form": "weekend"
+    }
+  },
+  {
+    "id": "vwp4-9",
+    "collection": "vwp-unit4",
+    "unit": 4,
+    "word": "whisper",
+    "partOfSpeech": "verb",
+    "meaning": "to speak in a very soft and quiet voice",
+    "example": "Please whisper in the library.",
+    "synonyms": [],
+    "antonyms": [
+      "shout"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 4",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 54,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit4.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of whisper",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Please ___ in the library.",
+      "form": "whisper"
+    }
+  },
+  {
+    "id": "vwp5-0",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "bright",
+    "partOfSpeech": "adjective",
+    "meaning": "giving off a lot of light; shiny",
+    "example": "The lantern is bright.",
+    "synonyms": [
+      "shiny"
+    ],
+    "antonyms": [
+      "dim"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 68,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of bright",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The lantern is ___.",
+      "form": "bright"
+    }
+  },
+  {
+    "id": "vwp5-1",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "chew",
+    "partOfSpeech": "verb",
+    "meaning": "to break food into small pieces with your teeth",
+    "example": "Please chew your food well.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 68,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of chew",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Please ___ your food well.",
+      "form": "chew"
+    }
+  },
+  {
+    "id": "vwp5-2",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "flour",
+    "partOfSpeech": "noun",
+    "meaning": "grain that is ground into powder and used for baking",
+    "example": "Mom used flour to bake bread.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 68,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of flour",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Mom used ___ to bake bread.",
+      "form": "flour"
+    }
+  },
+  {
+    "id": "vwp5-3",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "forest",
+    "partOfSpeech": "noun",
+    "meaning": "a large area with many trees",
+    "example": "We walked through the forest.",
+    "synonyms": [
+      "woods"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 68,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of forest",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We walked through the ___.",
+      "form": "forest"
+    }
+  },
+  {
+    "id": "vwp5-4",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "hour",
+    "partOfSpeech": "noun",
+    "meaning": "a unit of time that is sixty minutes long",
+    "example": "The class lasts one hour.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 69,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of hour",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The class lasts one ___.",
+      "form": "hour"
+    }
+  },
+  {
+    "id": "vwp5-5",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "inn",
+    "partOfSpeech": "noun",
+    "meaning": "a small place where people can rent rooms and stay for the night",
+    "example": "We stayed at a cozy inn.",
+    "synonyms": [
+      "lodge"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 69,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of inn",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We stayed at a cozy ___.",
+      "form": "inn"
+    }
+  },
+  {
+    "id": "vwp5-6",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "island",
+    "partOfSpeech": "noun",
+    "meaning": "land that has water all around it",
+    "example": "We took a boat to the island.",
+    "synonyms": [],
+    "antonyms": [
+      "mainland"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 69,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of island",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We took a boat to the ___.",
+      "form": "island"
+    }
+  },
+  {
+    "id": "vwp5-7",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "nibble",
+    "partOfSpeech": "verb",
+    "meaning": "to eat with very small bites",
+    "example": "The rabbit likes to nibble lettuce.",
+    "synonyms": [],
+    "antonyms": [
+      "gobble"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 69,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of nibble",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The rabbit likes to ___ lettuce.",
+      "form": "nibble"
+    }
+  },
+  {
+    "id": "vwp5-8",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "pale",
+    "partOfSpeech": "adjective",
+    "meaning": "having little color",
+    "example": "The flower looked pale in the shade.",
+    "synonyms": [],
+    "antonyms": [
+      "colorful"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 70,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of pale",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The flower looked ___ in the shade.",
+      "form": "pale"
+    }
+  },
+  {
+    "id": "vwp5-9",
+    "collection": "vwp-unit5",
+    "unit": 5,
+    "word": "warn",
+    "partOfSpeech": "verb",
+    "meaning": "to tell someone about possible danger",
+    "example": "Adults warn children about fire.",
+    "synonyms": [
+      "alert"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 5",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 70,
+    "sourceFile": "purple_1_14 (1)-1.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit5.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of warn",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Adults ___ children about fire.",
+      "form": "warn"
+    }
+  },
+  {
+    "id": "vwp6-0",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "agree",
+    "partOfSpeech": "verb",
+    "meaning": "to think the same way someone else thinks",
+    "example": "I agree with your idea.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 2,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of agree",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "I ___ with your idea.",
+      "form": "agree"
+    }
+  },
+  {
+    "id": "vwp6-1",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "bare",
+    "partOfSpeech": "adjective",
+    "meaning": "not covered",
+    "example": "His bare feet touched the grass.",
+    "synonyms": [],
+    "antonyms": [
+      "covered"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 2,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of bare",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "His ___ feet touched the grass.",
+      "form": "bare"
+    }
+  },
+  {
+    "id": "vwp6-2",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "famous",
+    "partOfSpeech": "adjective",
+    "meaning": "well-known by many people",
+    "example": "The famous athlete waved to the crowd.",
+    "synonyms": [
+      "well-known"
+    ],
+    "antonyms": [
+      "unknown"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 2,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of famous",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The ___ athlete waved to the crowd.",
+      "form": "famous"
+    }
+  },
+  {
+    "id": "vwp6-3",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "feast",
+    "partOfSpeech": "noun",
+    "meaning": "a very large meal on a special day",
+    "example": "We shared a feast on the holiday.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 2,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of feast",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We shared a ___ on the holiday.",
+      "form": "feast"
+    }
+  },
+  {
+    "id": "vwp6-4",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "gentle",
+    "partOfSpeech": "adjective",
+    "meaning": "soft and mild",
+    "example": "Please use a gentle touch with the kitten.",
+    "synonyms": [
+      "soft"
+    ],
+    "antonyms": [
+      "rough"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of gentle",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Please use a ___ touch with the kitten.",
+      "form": "gentle"
+    }
+  },
+  {
+    "id": "vwp6-5",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "hero",
+    "partOfSpeech": "noun",
+    "meaning": "a person who is brave and does good things",
+    "example": "The hero helped the family.",
+    "synonyms": [],
+    "antonyms": [
+      "villain"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of hero",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The ___ helped the family.",
+      "form": "hero"
+    }
+  },
+  {
+    "id": "vwp6-6",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "leader",
+    "partOfSpeech": "noun",
+    "meaning": "a person who shows people where to go or how to do something",
+    "example": "Our leader showed us the trail.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of leader",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Our ___ showed us the trail.",
+      "form": "leader"
+    }
+  },
+  {
+    "id": "vwp6-7",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "notice",
+    "partOfSpeech": "verb / noun",
+    "meaning": "to see something or become aware of it for the first time (verb); a sign put up for people to read (noun)",
+    "example": "I notice the bird in the tree.",
+    "synonyms": [
+      "see (verb)"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 3,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of notice",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "I ___ the bird in the tree.",
+      "form": "notice"
+    }
+  },
+  {
+    "id": "vwp6-8",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "search",
+    "partOfSpeech": "verb",
+    "meaning": "to look for or try to find",
+    "example": "We search for shells on the beach.",
+    "synonyms": [
+      "look for"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 4,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of search",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We ___ for shells on the beach.",
+      "form": "search"
+    }
+  },
+  {
+    "id": "vwp6-9",
+    "collection": "vwp-unit6",
+    "unit": 6,
+    "word": "weak",
+    "partOfSpeech": "adjective",
+    "meaning": "not strong",
+    "example": "After the long hike, my legs felt weak.",
+    "synonyms": [],
+    "antonyms": [
+      "strong"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 6",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 4,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit6.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of weak",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "After the long hike, my legs felt ___.",
+      "form": "weak"
+    }
+  },
+  {
+    "id": "vwp7-0",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "alarm",
+    "partOfSpeech": "noun",
+    "meaning": "something that wakes people or warns them of danger, such as a bell or buzzer",
+    "example": "The alarm rang when it was time to wake up.",
+    "synonyms": [
+      "alert"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of alarm",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The ___ rang when it was time to wake up.",
+      "form": "alarm"
+    }
+  },
+  {
+    "id": "vwp7-1",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "collect",
+    "partOfSpeech": "verb",
+    "meaning": "to gather things together",
+    "example": "We collect leaves in a basket.",
+    "synonyms": [
+      "gather"
+    ],
+    "antonyms": [
+      "scatter"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of collect",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We ___ leaves in a basket.",
+      "form": "collect"
+    }
+  },
+  {
+    "id": "vwp7-2",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "damp",
+    "partOfSpeech": "adjective",
+    "meaning": "a little wet or moist",
+    "example": "The grass felt damp after the rain.",
+    "synonyms": [
+      "moist"
+    ],
+    "antonyms": [
+      "dry"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of damp",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The grass felt ___ after the rain.",
+      "form": "damp"
+    }
+  },
+  {
+    "id": "vwp7-3",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "insect",
+    "partOfSpeech": "noun",
+    "meaning": "a small animal with three main body parts, six legs, and no backbone",
+    "example": "The insect crawled on the leaf.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 19,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of insect",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The ___ crawled on the leaf.",
+      "form": "insect"
+    }
+  },
+  {
+    "id": "vwp7-4",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "plant",
+    "partOfSpeech": "noun / verb",
+    "meaning": "a living thing that grows in soil or water (noun); to put a seed into the ground so it can grow (verb)",
+    "example": "The plant has bright green leaves.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 20,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of plant",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The ___ has bright green leaves.",
+      "form": "plant"
+    }
+  },
+  {
+    "id": "vwp7-5",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "safe",
+    "partOfSpeech": "adjective / noun",
+    "meaning": "not in danger of being harmed or stolen (adjective); a strong box for locking up valuable things (noun)",
+    "example": "The kitten is safe inside the house.",
+    "synonyms": [
+      "protected (adjective)"
+    ],
+    "antonyms": [
+      "unsafe (adjective)"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 20,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of safe",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The kitten is ___ inside the house.",
+      "form": "safe"
+    }
+  },
+  {
+    "id": "vwp7-6",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "scatter",
+    "partOfSpeech": "verb",
+    "meaning": "to throw things over a large area",
+    "example": "The children scatter seeds in the garden.",
+    "synonyms": [
+      "spread"
+    ],
+    "antonyms": [
+      "collect"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 20,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of scatter",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The children ___ seeds in the garden.",
+      "form": "scatter"
+    }
+  },
+  {
+    "id": "vwp7-7",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "soil",
+    "partOfSpeech": "noun",
+    "meaning": "the dirt or earth that plants grow in",
+    "example": "The worm moved through the soil.",
+    "synonyms": [
+      "dirt"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 20,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of soil",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The worm moved through the ___.",
+      "form": "soil"
+    }
+  },
+  {
+    "id": "vwp7-8",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "team",
+    "partOfSpeech": "noun",
+    "meaning": "a group of people who work together or play a sport together",
+    "example": "Our team worked together in the garden.",
+    "synonyms": [
+      "group"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 21,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of team",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Our ___ worked together in the garden.",
+      "form": "team"
+    }
+  },
+  {
+    "id": "vwp7-9",
+    "collection": "vwp-unit7",
+    "unit": 7,
+    "word": "tool",
+    "partOfSpeech": "noun",
+    "meaning": "a piece of equipment used to do a certain job",
+    "example": "A shovel is a useful tool for digging.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 7",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 21,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit7.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of tool",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "A shovel is a useful ___ for digging.",
+      "form": "tool"
+    }
+  },
+  {
+    "id": "vwp8-0",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "dive",
+    "partOfSpeech": "verb",
+    "meaning": "to go head first into water with your arms stretched out in front",
+    "example": "The swimmer will dive into the pool.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 0,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of dive",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The swimmer will ___ into the pool.",
+      "form": "dive"
+    }
+  },
+  {
+    "id": "vwp8-1",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "enemy",
+    "partOfSpeech": "noun",
+    "meaning": "an animal or person who wants to harm another animal or person",
+    "example": "The rabbit ran from its enemy.",
+    "synonyms": [],
+    "antonyms": [
+      "friend"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 1,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of enemy",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The rabbit ran from its ___.",
+      "form": "enemy"
+    }
+  },
+  {
+    "id": "vwp8-2",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "frighten",
+    "partOfSpeech": "verb",
+    "meaning": "to scare someone",
+    "example": "Loud thunder can frighten a baby.",
+    "synonyms": [
+      "scare"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 2,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of frighten",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Loud thunder can ___ a baby.",
+      "form": "frighten"
+    }
+  },
+  {
+    "id": "vwp8-3",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "herd",
+    "partOfSpeech": "noun",
+    "meaning": "a group of animals that may feed or travel together",
+    "example": "A herd of cows moved across the field.",
+    "synonyms": [
+      "group"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 36,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 3,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of herd",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "A ___ of cows moved across the field.",
+      "form": "herd"
+    }
+  },
+  {
+    "id": "vwp8-4",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "pack",
+    "partOfSpeech": "verb / noun",
+    "meaning": "to put things into a container such as a bag or suitcase (verb); a group of animals, people, or things (noun)",
+    "example": "Please pack your towel in the beach bag.",
+    "synonyms": [],
+    "antonyms": [
+      "unpack (verb)"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 37,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of pack",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Please ___ your towel in the beach bag.",
+      "form": "pack"
+    }
+  },
+  {
+    "id": "vwp8-5",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "prove",
+    "partOfSpeech": "verb",
+    "meaning": "to show that something is true",
+    "example": "These paw prints prove that the dog was here.",
+    "synonyms": [
+      "show"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 37,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 5,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of prove",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "These paw prints ___ that the dog was here.",
+      "form": "prove"
+    }
+  },
+  {
+    "id": "vwp8-6",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "seal",
+    "partOfSpeech": "noun / verb",
+    "meaning": "a sea animal with thick fur and flippers (noun); to close up tightly (verb)",
+    "example": "The seal swam in the cold ocean.",
+    "synonyms": [],
+    "antonyms": [
+      "open (verb)"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 37,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 6,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of seal",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The ___ swam in the cold ocean.",
+      "form": "seal"
+    }
+  },
+  {
+    "id": "vwp8-7",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "smooth",
+    "partOfSpeech": "adjective",
+    "meaning": "not rough or bumpy; flat and even",
+    "example": "The shell felt smooth in my hand.",
+    "synonyms": [
+      "even"
+    ],
+    "antonyms": [
+      "rough"
+    ],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 37,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 7,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of smooth",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The shell felt ___ in my hand.",
+      "form": "smooth"
+    }
+  },
+  {
+    "id": "vwp8-8",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "soar",
+    "partOfSpeech": "verb",
+    "meaning": "to fly very high in the air",
+    "example": "We watched the hawk soar above the cliff.",
+    "synonyms": [
+      "fly"
+    ],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 38,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 8,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of soar",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "We watched the hawk ___ above the cliff.",
+      "form": "soar"
+    }
+  },
+  {
+    "id": "vwp8-9",
+    "collection": "vwp-unit8",
+    "unit": 8,
+    "word": "steady",
+    "partOfSpeech": "adjective",
+    "meaning": "continuing and not changing much",
+    "example": "The rain stayed steady all afternoon.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Vocabulary Workshop · Purple · Unit 8",
+    "source": "Family-supplied Purple workbook",
+    "sourcePage": 38,
+    "sourceFile": "purple_1_14 (1)-2.pdf",
+    "sourceNote": "Extracted from the supplied workbook; wording and sense labels clarified where needed.",
+    "pictureAtlas": "purple/unit8.webp",
+    "pictureIndex": 9,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of steady",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "The rain stayed ___ all afternoon.",
+      "form": "steady"
+    }
+  },
   {
     "id": "vwp9-0",
     "collection": "vwp-unit9",
