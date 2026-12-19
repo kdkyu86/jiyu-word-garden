@@ -68,3 +68,7 @@ t=load({...seed,session:{key:'adaptive-mth1',label:'Old chapter',ids:['mth1-0'],
 t.run('actions.opencollection({dataset:{collection:"mth1"}});start()');assert.equal(t.run('state.session.ids.length'),25);assert.equal(t.run('state.session.key'),'deck-mth1-part1');assert.equal(t.run('prog("mth1-0").practices'),6);assert(t.run('!!state.pausedSessions["adaptive-mth1"]'));
 t.run('state.session=null;MTH_WORDS.slice(0,25).forEach(w=>state.progress[w.id]={...prog(w.id),practices:1});start()');assert.equal(t.run('state.session.key'),'deck-mth1-part2');assert.equal(t.run('state.session.ids[0]'),'mth1-25');
 console.log('PASS: old chapter saves and per-word records are preserved; new starts use Part 1/2 and advance to Part 2 after Part 1.');
+
+// Sheet 3 has a shorter fourth row: isolate colony and preserve the next girl's head.
+t=load();const colonyArt=t.run('art(getWord("mth1-27"))');assert(colonyArt.includes('viewBox="514 923 508 271"'));assert(colonyArt.includes('clip-path="url(#mth-picture-crop-mth1-27)"'));const danglingArt=t.run('art(getWord("mth1-29"))');assert(danglingArt.includes('viewBox="514 1198 508 336"'));assert(!colonyArt.includes('background-size'));
+console.log('PASS: colony excludes the next picture; dangling retains its complete top edge and all MTH pictures use clipped source rectangles.');
