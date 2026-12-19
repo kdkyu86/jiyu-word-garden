@@ -18,6 +18,7 @@ const Learning = {
     const sets=[];
     for(const [collection,items] of collections){
       if(typeof LOOK_COLLECTIONS!=='undefined'&&LOOK_COLLECTIONS[collection]){const topic=LOOK_COLLECTIONS[collection];sets.push({key:'deck-'+collection+'-0',collection,title:topic.title,label:topic.title,topic:true,subtitle:topic.subtitle,section:topic.section,ids:items.map(w=>w.id)});continue;}
+      if(/^mth\d+$/.test(collection)){const chapters=new Map();for(const w of items){if(!chapters.has(w.chapter))chapters.set(w.chapter,[]);chapters.get(w.chapter).push(w);}for(const [chapter,words] of chapters){const title='Chapter '+chapter;sets.push({key:'deck-'+collection+'-ch'+chapter,collection,title,label:title+' · '+words[0].chapterTitle,ids:words.map(w=>w.id)});}continue;}
       if(/^(?:vwp-unit(?:[1-9]|1[0-4])|vwr-unit(?:[1-9]|1[0-2]))$/.test(collection)){const title='Unit '+collection.split('-unit')[1];sets.push({key:'deck-'+collection+'-0',collection,title,label:title,ids:items.map(w=>w.id)});continue;}
       const count=Math.max(Math.ceil(items.length/40),Math.min(Math.max(1,Math.floor(items.length/30)),Math.round(items.length/35)||1));
       const base=Math.floor(items.length/count),extra=items.length%count;let offset=0;

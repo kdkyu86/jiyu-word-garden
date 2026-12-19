@@ -111,3 +111,8 @@
  .back-grid .back-copy{gap:12px}
  .back-grid .meaning-block,.back-grid .example{flex:auto}
 }
+
+/* Book 1 scenes use a two-column, five-row illustration sheet. */
+.collection-card.mth{background:#e7f0df}.collection-card.mth .primary{background:#547b52;box-shadow:0 4px 0 #3f603d}.collection-card.mth .eyebrow{color:#486b44}
+.mth-picture{background-repeat:no-repeat;background-color:#faf5ee;width:100%;aspect-ratio:5/3;border-radius:16px}
+.back-grid .card-art-frame .mth-picture{width:100%;height:auto;max-height:100%;aspect-ratio:5/3}
