@@ -11,7 +11,7 @@ function load(saved){
 let t=load({progress:{},custom:[],edits:{},history:[{date:'2026-11-19',ids:['ivy-0'],correct:1,total:1}],settings:{size:6,rate:.8,auto:false},session:null});
 assert.equal(t.run('state.settings.size'),35,'Existing six-word defaults must upgrade');
 assert.equal(t.run('state.history.length'),1,'Existing records must survive migration');
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,5,5,5,5,5,5,5,5,5,5');
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,25,25');
 t.run('start()');
 assert.equal(t.run('state.session.ids.length'),35);
 let front=t.run('flashBody(getWord("ivy-0"),false)');
@@ -62,7 +62,7 @@ assert.equal(t.run('prog("ivy-1").correct'),1);
 // New entries automatically join the next list when they have priority over future reviews.
 t.run('state.custom.push({id:"custom-123",word:"glow",meaning:"to shine softly",example:"The stars glow.",addedAt:new Date().toISOString()})');
 t.run("activeGroup='everyday'");assert(t.run('planned().some(w=>w.id==="custom-123")'));t.run("activeGroup='ivy'");
-assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,5,5,5,5,5,5,5,5,5,5,1');
+assert.equal(t.run('Learning.sets(allWords(),30).map(s=>s.ids.length).join(",")'),'32,31,39,39,38,13,7,10,24,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,25,25,1');
 assert.equal(t.run('CHECK_PROMPTS.length'),63);
 assert.equal(t.run('WORDS.length'),209);
 assert.equal(t.run('WORDS_PART2.length'),116);
