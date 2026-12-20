@@ -1,0 +1,661 @@
+[
+  {
+    "book": 26,
+    "number": 1,
+    "part": 1,
+    "word": "flashlight",
+    "definition": "a small electric light powered by batteries that you can carry",
+    "pos": "n.",
+    "example": "\"You bring a flashlight. Meet you downstairs.\"",
+    "synonyms": "torch, hand light",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 2,
+    "part": 1,
+    "word": "scroll",
+    "definition": "a long roll of paper or parchment used for writing",
+    "pos": "n.",
+    "example": "\"But the scrolls from their trip to old England were.\"",
+    "synonyms": "roll, document",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-30"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 3,
+    "part": 1,
+    "word": "rhyme",
+    "definition": "a short poem or song with words that end with the same sound",
+    "pos": "n.",
+    "example": "\"Did Morgan leave us a new secret rhyme?\"",
+    "synonyms": "poem, verse",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 4,
+    "part": 1,
+    "word": "rain forest",
+    "definition": "a thick, dense forest in a tropical area that receives a lot of rain",
+    "pos": "n.",
+    "example": "\"The title was: AN AFRICAN RAIN FOREST\"",
+    "synonyms": "jungle, woods",
+    "antonyms": "desert",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 5,
+    "part": 1,
+    "word": "journey",
+    "definition": "a trip or travel from one place to another",
+    "pos": "n.",
+    "example": "\"Good luck on your second journey to find a special magic.\"",
+    "synonyms": "trip, adventure",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 6,
+    "part": 1,
+    "word": "mist",
+    "definition": "a cloud of tiny water droplets suspended in the air near the ground",
+    "pos": "n.",
+    "example": "\"The misty rain forest in the mountains of central Africa is called a 'cloud forest.'\"",
+    "synonyms": "fog, haze",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 7,
+    "part": 1,
+    "word": "mountain",
+    "definition": "a very high landmass rising steeply above the surrounding area",
+    "pos": "n.",
+    "example": "\"The misty rain forest in the mountains of central Africa is called a 'cloud forest.'\"",
+    "synonyms": "peak, hill",
+    "antonyms": "valley, plain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 8,
+    "part": 1,
+    "word": "leopard",
+    "definition": "a large, wild cat with yellow fur and dark spots",
+    "pos": "n.",
+    "example": "\"The African cloud forest is home to many animals, including elephants, water buffaloes, black leopards …\"",
+    "synonyms": "wildcat, panther",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 9,
+    "part": 1,
+    "word": "moss",
+    "definition": "a tiny green plant that grows in soft carpet-like clumps on wet ground or trees",
+    "pos": "n.",
+    "example": "\"They walked around huge trees draped with moss.\"",
+    "synonyms": "lichen, greenery",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 10,
+    "part": 1,
+    "word": "shrub",
+    "definition": "a wooden plant that is smaller than a tree with many stems",
+    "pos": "n.",
+    "example": "\"They pushed past tall shrubs and leafy plants.\"",
+    "synonyms": "bush, hedge",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 11,
+    "part": 1,
+    "word": "gorilla",
+    "definition": "a very large, powerful ape with dark hair from Africa",
+    "pos": "n.",
+    "example": "\"'Bu, bu?' a small gorilla asked.\"",
+    "synonyms": "ape, primate",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 12,
+    "part": 1,
+    "word": "mischief",
+    "definition": "playful behavior that causes mild trouble or annoyance",
+    "pos": "n.",
+    "example": "\"Her bright brown eyes were full of mischief.\"",
+    "synonyms": "naughtiness, trouble",
+    "antonyms": "obedience",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 13,
+    "part": 1,
+    "word": "bound",
+    "definition": "to walk or run with big, energetic leaps",
+    "pos": "v.",
+    "example": "\"Then she bounded away through the misty forest.\"",
+    "synonyms": "leap, jump",
+    "antonyms": "crawl, limp",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-42"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 14,
+    "part": 1,
+    "word": "shriek",
+    "definition": "a high-pitched, sharp cry or scream",
+    "pos": "n./v.",
+    "example": "\"But then he heard high shrieks.\"",
+    "synonyms": "scream, yell",
+    "antonyms": "whisper",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-12"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 15,
+    "part": 1,
+    "word": "finger",
+    "definition": "one of the five long parts at the end of a hand",
+    "pos": "n.",
+    "example": "\"Her fingers looked like human fingers. They even had fingernails!\"",
+    "synonyms": "digit, hand part",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 16,
+    "part": 1,
+    "word": "gasp",
+    "definition": "to breathe in suddenly and loudly with an open mouth from shock or pain",
+    "pos": "v.",
+    "example": "\"Jack knelt beside Annie. She was gasping for breath.\"",
+    "synonyms": "pant, gulp",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 17,
+    "part": 1,
+    "word": "drip",
+    "definition": "to fall in small drops of liquid",
+    "pos": "v.",
+    "example": "\"As rain dripped all around him, Jack wondered if leopards came out at night.\"",
+    "synonyms": "drop, trickle",
+    "antonyms": "pour, flood",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-40"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 18,
+    "part": 1,
+    "word": "dash",
+    "definition": "to run or move somewhere very quickly",
+    "pos": "v.",
+    "example": "\"Then he dashed back through the cloud forest.\"",
+    "synonyms": "rush, sprint",
+    "antonyms": "walk, linger",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-30"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 19,
+    "part": 1,
+    "word": "spiderweb",
+    "definition": "a net made of thin sticky threads spun by a spider",
+    "pos": "n.",
+    "example": "\"He had run into something that felt like a ball of spiderwebs!\"",
+    "synonyms": "cobweb, web",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 20,
+    "part": 1,
+    "word": "nightmare",
+    "definition": "a frightening dream or an extremely bad experience",
+    "pos": "n.",
+    "example": "\"Their fun adventure in the cloud forest had turned into a nightmare.\"",
+    "synonyms": "bad dream, terror",
+    "antonyms": "dream, joy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 21,
+    "part": 1,
+    "word": "silverback",
+    "definition": "an adult male gorilla with silver gray hair on his back",
+    "pos": "n.",
+    "example": "\"The leader of the family is ... called a “silverback” because he has silver fur on his back and shoulders.\"",
+    "synonyms": "leader gorilla, chief ape",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 22,
+    "part": 1,
+    "word": "gentle",
+    "definition": "calm, kind, and careful not to hurt anyone",
+    "pos": "adj.",
+    "example": "\"They are known to be shy and gentle giants.\"",
+    "synonyms": "calm, soft, kind",
+    "antonyms": "fierce, wild",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 23,
+    "part": 1,
+    "word": "knuckle",
+    "definition": "a joint on a finger where it bends, used by apes to walk",
+    "pos": "n.",
+    "example": "\"Walking on his knuckles, he stepped toward Jack.\"",
+    "synonyms": "finger joint, hand joint",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 24,
+    "part": 1,
+    "word": "crouch",
+    "definition": "to lower your body close to the ground by bending your legs",
+    "pos": "v.",
+    "example": "\"Jack crouched down in a panic.\"",
+    "synonyms": "duck, bend down",
+    "antonyms": "stand up, rise",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-16"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 25,
+    "part": 1,
+    "word": "bash",
+    "definition": "to hit or strike something very hard with force",
+    "pos": "v.",
+    "example": "\"He began bashing the ground with his palms.\"",
+    "synonyms": "pound, hit, strike",
+    "antonyms": "stroke, touch",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 26,
+    "part": 2,
+    "word": "research",
+    "definition": "the careful study of a subject to find facts and details",
+    "pos": "n.",
+    "example": "\"Jack packed up his research book.\"",
+    "synonyms": "study, examination",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 27,
+    "part": 2,
+    "word": "clearing",
+    "definition": "an open space in a forest that has no trees",
+    "pos": "n.",
+    "example": "\"Jack kept going. He moved into the clearing.\"",
+    "synonyms": "open space, meadow",
+    "antonyms": "dense forest",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 28,
+    "part": 2,
+    "word": "crawl",
+    "definition": "to move forward on your hands and knees close to the floor",
+    "pos": "v.",
+    "example": "\"But he just smiled his friendly smile and kept crawling.\"",
+    "synonyms": "creep, slither",
+    "antonyms": "run, sprint",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-26"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 29,
+    "part": 2,
+    "word": "frown",
+    "definition": "to make an unhappy face by bringing your eyebrows together",
+    "pos": "n./v.",
+    "example": "\"The giant gorilla was following him. He was frowning, but he didn’t seem about to attack.\"",
+    "synonyms": "scowl, glare",
+    "antonyms": "smile, grin",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 30,
+    "part": 2,
+    "word": "gasp",
+    "definition": "to breathe in suddenly and loudly with an open mouth from shock or pain",
+    "pos": "v.",
+    "example": "\"Annie yawned, then opened her eyes. She sat up and looked around. She gasped.\"",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 31,
+    "part": 2,
+    "word": "bamboo",
+    "definition": "a tall woody grass with hollow stems that gorillas eat",
+    "pos": "n.",
+    "example": "\"They munched twigs and branches and pieces of bark and bamboo.\"",
+    "synonyms": "woody stalk, cane",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 32,
+    "part": 2,
+    "word": "fern",
+    "definition": "a green plant with large feathery leaves that grows in moist woods",
+    "pos": "n.",
+    "example": "\"They munched flowers and ferns and leaves.\"",
+    "synonyms": "leafy plant, greenery",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 33,
+    "part": 2,
+    "word": "ramble",
+    "definition": "a long and relaxed walk through the countryside or forest",
+    "pos": "n./v.",
+    "example": "\"On their ramble through the cloud forest, the gorillas found food everywhere.\"",
+    "synonyms": "stroll, walk",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 34,
+    "part": 2,
+    "word": "jealous",
+    "definition": "feeling unhappy because someone else has something you want",
+    "pos": "adj.",
+    "example": "\"Jack felt a little jealous.\"",
+    "synonyms": "envious, covetous",
+    "antonyms": "satisfied, happy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 35,
+    "part": 2,
+    "word": "shiver",
+    "definition": "to shake slightly because you are cold or frightened",
+    "pos": "v.",
+    "example": "\"Shivering, he stood under a mossy tree to keep dry.\"",
+    "synonyms": "tremble, shake",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-36"
+      },
+      {
+        "book": 5,
+        "id": "mth5-8"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 36,
+    "part": 2,
+    "word": "sign language",
+    "definition": "a system of hand movements and gestures used to communicate",
+    "pos": "n.",
+    "example": "\"A captive gorilla named Koko has even learned sign language.\"",
+    "synonyms": "hand signs, gesture system",
+    "antonyms": "spoken speech",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 37,
+    "part": 2,
+    "word": "groom",
+    "definition": "to clean and brush the fur or hair of another animal",
+    "pos": "v.",
+    "example": "\"Jack watched the mother of the baby gorilla groom her small baby.\"",
+    "synonyms": "clean, brush",
+    "antonyms": "dirty",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 38,
+    "part": 2,
+    "word": "curious",
+    "definition": "eager to learn or know about something new",
+    "pos": "adj.",
+    "example": "\"The small gorillas looked curious.\"",
+    "synonyms": "interested, inquiring",
+    "antonyms": "bored, uninterested",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 39,
+    "part": 2,
+    "word": "tackle",
+    "definition": "to force someone down onto the ground during play or sports",
+    "pos": "v.",
+    "example": "\"With a flying tackle, he knocked Jack over.\"",
+    "synonyms": "knock down, pounce",
+    "antonyms": "release, let go",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 40,
+    "part": 2,
+    "word": "comfort",
+    "definition": "to make someone feel less sad, worried, or scared",
+    "pos": "v.",
+    "example": "\"She reached out to comfort Bu-bu.\"",
+    "synonyms": "soothe, cheer up",
+    "antonyms": "upset, scare",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 41,
+    "part": 2,
+    "word": "awe",
+    "definition": "a feeling of great respect mixed with wonder or fear",
+    "pos": "n.",
+    "example": "\"Bu-bu and Ho-ho stared at Jack with awe. Annie looked at him with awe, too.\"",
+    "synonyms": "wonder, amazement",
+    "antonyms": "boredom, disregard",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 42,
+    "part": 2,
+    "word": "glimpse",
+    "definition": "a quick, brief look at someone or something",
+    "pos": "n.",
+    "example": "\"Jack hoped to catch one last glimpse of the gorilla family.\"",
+    "synonyms": "peek, glance",
+    "antonyms": "stare, gaze",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 43,
+    "part": 2,
+    "word": "rustle",
+    "definition": "a soft dry sound made by leaves or paper moving together",
+    "pos": "n./v.",
+    "example": "\"Before Jack could answer, he heard a rustling in the brush.\"",
+    "synonyms": "crackle, swish",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 44,
+    "part": 2,
+    "word": "modest",
+    "definition": "not bragging or boasting about one's own success",
+    "pos": "adj.",
+    "example": "\"“Well, he was proud of you, too,” Jack said modestly.\"",
+    "synonyms": "humble, quiet",
+    "antonyms": "proud, boastful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 45,
+    "part": 2,
+    "word": "direction",
+    "definition": "the line or course along which something moves or points",
+    "pos": "n.",
+    "example": "\"She pointed in the opposite direction—at the tree house peeking out from the fog.\"",
+    "synonyms": "path, course",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-32"
+      }
+    ]
+  },
+  {
+    "book": 26,
+    "number": 46,
+    "part": 2,
+    "word": "primate",
+    "definition": "a member of the group of mammals that includes humans, apes, and monkeys",
+    "pos": "n.",
+    "example": "\"Gorillas are the biggest members of the group of animals we call primates.\"",
+    "synonyms": "ape, mammal",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 47,
+    "part": 2,
+    "word": "herbivore",
+    "definition": "an animal that eats only plants and grass",
+    "pos": "n.",
+    "example": "\"Gorillas are mainly herbivores, or plant-eaters.\"",
+    "synonyms": "plant-eater",
+    "antonyms": "carnivore",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 48,
+    "part": 2,
+    "word": "endangered",
+    "definition": "in danger of disappearing or dying out completely in the wild",
+    "pos": "adj.",
+    "example": "\"All gorillas are on the endangered species list.\"",
+    "synonyms": "threatened, rare",
+    "antonyms": "safe, common",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 49,
+    "part": 2,
+    "word": "gesture",
+    "definition": "a movement of a hand or body part to express a meaning or feeling",
+    "pos": "n.",
+    "example": "\"American Sign Language is a special language using hand gestures.\"",
+    "synonyms": "sign, signal",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 26,
+    "number": 50,
+    "part": 2,
+    "word": "extra- ordinary",
+    "definition": "very unusual, special, or remarkable",
+    "pos": "adj.",
+    "example": "“... gorillas have extraordinary intelligence, ..., many thoughts and feelings similar to those of humans.\"",
+    "synonyms": "amazing, remarkable",
+    "antonyms": "ordinary, normal",
+    "existing_word_candidates": []
+  }
+]

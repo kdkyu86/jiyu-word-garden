@@ -1,0 +1,632 @@
+[
+  {
+    "book": 27,
+    "number": 1,
+    "part": 1,
+    "word": "feast",
+    "definition": "a large and special meal with lots of good food",
+    "pos": "n.",
+    "example": "The title said A Feast to Remember.",
+    "synonyms": "banquet, dinner",
+    "antonyms": "starvation, hunger",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-13"
+      }
+    ]
+  },
+  {
+    "book": 27,
+    "number": 2,
+    "part": 1,
+    "word": "journey",
+    "definition": "a trip from one place to another over a distance",
+    "pos": "n.",
+    "example": "Good luck on your third journey to find a special magic.",
+    "synonyms": "trip, adventure",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 3,
+    "part": 1,
+    "word": "rhyme",
+    "definition": "a short poem with words that end with the same sound",
+    "pos": "n.",
+    "example": "I think Morgan might have sent us a new rhyme.",
+    "synonyms": "poem, verse",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 4,
+    "part": 1,
+    "word": "basket",
+    "definition": "a woven container used for carrying or holding things",
+    "pos": "n.",
+    "example": "The painting on the cover showed a basket of corn on a wooden table.",
+    "synonyms": "hamper, container",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 5,
+    "part": 1,
+    "word": "trust",
+    "definition": "to believe that someone is good, honest, and reliable",
+    "pos": "v.",
+    "example": "Jack trusted Annie’s feelings.",
+    "synonyms": "believe, rely on",
+    "antonyms": "doubt, distrust",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 6,
+    "part": 1,
+    "word": "pilgrim",
+    "definition": "a person who travels to a new land for religious freedom",
+    "pos": "n.",
+    "example": "“You look like a Pilgrim,” said Annie.",
+    "synonyms": "traveler, settler",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 7,
+    "part": 1,
+    "word": "village",
+    "definition": "a very small town in the countryside",
+    "pos": "n.",
+    "example": "Past the forest was a small village and past the village was the ocean.",
+    "synonyms": "hamlet, settlement",
+    "antonyms": "metropolis, city",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 8,
+    "part": 1,
+    "word": "crunch",
+    "definition": "to make a crisp crushing noise when stepping on something dry",
+    "pos": "v.",
+    "example": "The autumn leaves crunched and crackled under their leather shoes.",
+    "synonyms": "crush, crackle",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 9,
+    "part": 1,
+    "word": "settle",
+    "definition": "to move to a new place and make a permanent home there",
+    "pos": "v.",
+    "example": "The Pilgrims wanted to settle near New York.",
+    "synonyms": "reside, dwell",
+    "antonyms": "roam, wander",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 10,
+    "part": 1,
+    "word": "thatched",
+    "definition": "covered with dried straw or reeds to make a roof",
+    "pos": "adj.",
+    "example": "In the distance was a row of small log houses with steep thatched roofs.",
+    "synonyms": "straw-covered, reed-covered",
+    "antonyms": "tiled, slated",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 11,
+    "part": 1,
+    "word": "colony",
+    "definition": "a new land or village created and ruled by people from another country",
+    "pos": "n.",
+    "example": "“Welcome to Plymouth Colony,” said the man.",
+    "synonyms": "settlement, outpost",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-27"
+      }
+    ]
+  },
+  {
+    "book": 27,
+    "number": 12,
+    "part": 1,
+    "word": "trap",
+    "definition": "a device used for catching wild animals",
+    "pos": "n.",
+    "example": "“I must have stepped into a hunting trap,” he said in a strangled voice.",
+    "synonyms": "snare, pitfall",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 13,
+    "part": 1,
+    "word": "braid",
+    "definition": "to weave three or more strands of hair or ribbon together",
+    "pos": "v.",
+    "example": "His black hair was braided and had a feather in it.",
+    "synonyms": "plait, weave",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 14,
+    "part": 1,
+    "word": "frown",
+    "definition": "to make an unhappy or angry face by pulling eyebrows together",
+    "pos": "n./v.",
+    "example": "The other was frowning.",
+    "synonyms": "scowl, glare",
+    "antonyms": "smile, grin",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 15,
+    "part": 1,
+    "word": "weary",
+    "definition": "feeling very tired or exhausted after hard work",
+    "pos": "adj.",
+    "example": "Her face looked weary, and her eyes were sad.",
+    "synonyms": "tired, exhausted",
+    "antonyms": "energetic, fresh",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 16,
+    "part": 1,
+    "word": "harvest",
+    "definition": "the gathering of ripe crops from the fields in autumn",
+    "pos": "n.",
+    "example": "“We invited Chief Massasoit and his men to our harvest feast.\"",
+    "synonyms": "crop, yield",
+    "antonyms": "planting, sowing",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 17,
+    "part": 1,
+    "word": "chief",
+    "definition": "a leader or head person of a group or tribe",
+    "pos": "n.",
+    "example": "“Chief Massasoit is here with ninety men!” he shouted.",
+    "synonyms": "leader, ruler",
+    "antonyms": "follower",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 18,
+    "part": 1,
+    "word": "fowling",
+    "definition": "the act of hunting wild birds or water birds for food",
+    "pos": "n.",
+    "example": "“Jack, would thou like to go fowling with the boys?” Priscilla asked him.",
+    "synonyms": "bird hunting",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 19,
+    "part": 1,
+    "word": "eel",
+    "definition": "a long, thin fish that looks like a snake",
+    "pos": "n.",
+    "example": "“Then I bid thee bring back as many eels and clams as thou can.\"",
+    "synonyms": "snake-like fish",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 20,
+    "part": 1,
+    "word": "panic",
+    "definition": "a sudden strong feeling of fear that stops clear thinking",
+    "pos": "n./v.",
+    "example": "Jack stared at her in panic.",
+    "synonyms": "alarm, terror",
+    "antonyms": "calm, peace",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-35"
+      }
+    ]
+  },
+  {
+    "book": 27,
+    "number": 21,
+    "part": 1,
+    "word": "index",
+    "definition": "an alphabetical list of topics at the back of a book",
+    "pos": "n.",
+    "example": "He pulled out their book and looked up eels in the index.",
+    "synonyms": "directory, guide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 22,
+    "part": 1,
+    "word": "wade",
+    "definition": "to walk through water or mud with some effort",
+    "pos": "v.",
+    "example": "“Let’s wade into the water,” said Annie.",
+    "synonyms": "paddle, splash",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-6"
+      }
+    ]
+  },
+  {
+    "book": 27,
+    "number": 23,
+    "part": 1,
+    "word": "slither",
+    "definition": "to slide smoothly over a surface like a snake",
+    "pos": "v.",
+    "example": "An eel slithered through the water.",
+    "synonyms": "slide, glide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 24,
+    "part": 1,
+    "word": "quahog",
+    "definition": "a type of thick-shelled hard clam found in North America",
+    "pos": "n.",
+    "example": "Squanto taught the Pilgrims how to dig for quahog (KO-hog) clams.",
+    "synonyms": "clam, shellfish",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 25,
+    "part": 1,
+    "word": "squish",
+    "definition": "to press or crush something soft and wet making a squelching sound",
+    "pos": "v.",
+    "example": "He kept squishing the muddy sand with his toes.",
+    "synonyms": "squeeze, mash",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 26,
+    "part": 2,
+    "word": "hearth",
+    "definition": "the floor of a fireplace where a fire burns inside a home",
+    "pos": "n.",
+    "example": "“Sit by the hearth,” said Priscilla, “so your clothes can dry.”",
+    "synonyms": "fireplace, fire pit",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 27,
+    "part": 2,
+    "word": "pudding",
+    "definition": "a sweet or savory thick soft dish cooked with corn or milk",
+    "pos": "n.",
+    "example": "“Would thou please stir the corn pudding whilst thou art drying?” asked Priscilla.",
+    "synonyms": "porridge, dish",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 28,
+    "part": 2,
+    "word": "herb",
+    "definition": "a leafy green plant used for adding flavor to food or making medicine",
+    "pos": "n.",
+    "example": "The Pilgrims called leafy vegetables that grow above the ground herbs.",
+    "synonyms": "plant, greens",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 29,
+    "part": 2,
+    "word": "sickness",
+    "definition": "an illness or disease that makes a person unwell",
+    "pos": "n.",
+    "example": "“Sickness,” said Priscilla. “Fever took my mother, my father, and my brother.”",
+    "synonyms": "illness, disease",
+    "antonyms": "health, wellness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 30,
+    "part": 2,
+    "word": "relieved",
+    "definition": "feeling happy because a worry or pain has ended",
+    "pos": "adj.",
+    "example": "He felt relieved. Now they wouldn’t have to go back empty-handed.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 31,
+    "part": 2,
+    "word": "exercise",
+    "definition": "to practice military maneuvers or train physical body skills",
+    "pos": "v./n.",
+    "example": "“Captain Standish is about to lead the men and boys,” said Priscilla. “They will exercise their arms.”",
+    "synonyms": "train, practice",
+    "antonyms": "rest, idle",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 32,
+    "part": 2,
+    "word": "musket",
+    "definition": "a type of long gun used by soldiers in the past",
+    "pos": "n.",
+    "example": "“The men fired their muskets,” said Priscilla.",
+    "synonyms": "gun, rifle",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 33,
+    "part": 2,
+    "word": "spit",
+    "definition": "a thin metal rod used for holding and turning meat over a fire",
+    "pos": "n.",
+    "example": "They ... stared at the turkey roasting on the iron rod. “That must be the spit,” said Jack.",
+    "synonyms": "roasting rod",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 34,
+    "part": 2,
+    "word": "platter",
+    "definition": "a large flat dish or plate used for serving food",
+    "pos": "n.",
+    "example": "Annie picked up the wooden platter.",
+    "synonyms": "tray, serving dish",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 35,
+    "part": 2,
+    "word": "sputter",
+    "definition": "to make popping or spitting sounds when drops of hot fat hit a fire",
+    "pos": "v.",
+    "example": "The grease from the turkey sputtered and popped.",
+    "synonyms": "pop, sizzle",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-27"
+      }
+    ]
+  },
+  {
+    "book": 27,
+    "number": 36,
+    "part": 2,
+    "word": "confess",
+    "definition": "to admit that you have done something wrong or made a mistake",
+    "pos": "v.",
+    "example": "“I did it,” Jack confessed.",
+    "synonyms": "admit, reveal",
+    "antonyms": "deny, hide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 37,
+    "part": 2,
+    "word": "community",
+    "definition": "a group of people living together or sharing a common goal",
+    "pos": "n.",
+    "example": "“... your world, our world, and the world of the Wampanoag ... are one. ’Tis the magic of community.”",
+    "synonyms": "group, fellowship",
+    "antonyms": "isolation",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 38,
+    "part": 2,
+    "word": "blessing",
+    "definition": "something good that brings happiness or help, often thanked for",
+    "pos": "n.",
+    "example": "“..., we give thanks for him, and for the peace we share with his people, and for all our great blessings.”",
+    "synonyms": "grace, favor",
+    "antonyms": "curse",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 39,
+    "part": 2,
+    "word": "napkin",
+    "definition": "a piece of cloth or paper used at meals for wiping fingers and mouth",
+    "pos": "n.",
+    "example": "Governor Bradford then put his napkin over his shoulder.",
+    "synonyms": "cloth, towel",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 40,
+    "part": 2,
+    "word": "mumble",
+    "definition": "to speak quietly or unclearly so that words are hard to hear",
+    "pos": "v.",
+    "example": "“I ruined everything,” he mumbled.",
+    "synonyms": "mutter, whisper",
+    "antonyms": "shout, yell",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 41,
+    "part": 2,
+    "word": "stalk",
+    "definition": "the main tall stem of a plant or crop",
+    "pos": "n.",
+    "example": "As they passed the cornfield, the dried stalks swayed in the breeze.",
+    "synonyms": "stem, trunk",
+    "antonyms": "leaf, flower",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 42,
+    "part": 2,
+    "word": "seed",
+    "definition": "a small object produced by a plant that grows into a new plant",
+    "pos": "n.",
+    "example": "\"Put the seed in the ground when the oak-tree bud is as small as a mouse’s ear.\"",
+    "synonyms": "grain, kernel",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 43,
+    "part": 2,
+    "word": "soil",
+    "definition": "the top layer of earth in which plants grow",
+    "pos": "n.",
+    "example": "\"Yes, rotting fish is good food for the soil,\" said Squanto.",
+    "synonyms": "dirt, earth, ground",
+    "antonyms": "sky, water",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 44,
+    "part": 2,
+    "word": "pouch",
+    "definition": "a small flexible bag used for carrying small items",
+    "pos": "n.",
+    "example": "\"I give you these corn seeds to take home,\" said Squanto. He held up a small pouch.",
+    "synonyms": "bag, sack, pocket",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-21"
+      }
+    ]
+  },
+  {
+    "book": 27,
+    "number": 45,
+    "part": 2,
+    "word": "slave",
+    "definition": "a person who is owned by another person and forced to work",
+    "pos": "n.",
+    "example": "\"They took me to Europe as a slave.\"",
+    "synonyms": "captive, servant",
+    "antonyms": "master, freeman",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 46,
+    "part": 2,
+    "word": "hymn",
+    "definition": "a religious song of praise sung to God",
+    "pos": "n.",
+    "example": "From the distance came the sounds of the Pilgrims singing a hymn and the Wampanoag beating their drums.",
+    "synonyms": "song, chant, psalm",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 47,
+    "part": 2,
+    "word": "proof",
+    "definition": "information or an object that shows something is true",
+    "pos": "n.",
+    "example": "\"Home,\" said Annie. She held up the pouch of corn seeds. \"Proof for Morgan we found a special magic.\"",
+    "synonyms": "evidence, sign",
+    "antonyms": "guess, doubt",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 48,
+    "part": 2,
+    "word": "cousin",
+    "definition": "the child of your aunt or uncle",
+    "pos": "n.",
+    "example": "He was looking forward to visiting their grandmother today and seeing their cousins and aunts and uncles.",
+    "synonyms": "relative, family member",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 49,
+    "part": 2,
+    "word": "thankful",
+    "definition": "feeling pleased and grateful for something good",
+    "pos": "adj.",
+    "example": "\"If they could be so thankful,\" said Annie, \"we should be really thankful.\"",
+    "synonyms": "grateful, pleased",
+    "antonyms": "ungrateful, unthankful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 27,
+    "number": 50,
+    "part": 2,
+    "word": "national",
+    "definition": "relating to a whole country or nation",
+    "pos": "adj.",
+    "example": "In 1863, President ... designated the last Thursday in November as a national day of Thanksgiving.",
+    "synonyms": "countrywide, public",
+    "antonyms": "local, private",
+    "existing_word_candidates": []
+  }
+]

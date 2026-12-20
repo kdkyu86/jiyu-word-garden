@@ -1,0 +1,659 @@
+[
+  {
+    "book": 14,
+    "number": 1,
+    "part": 1,
+    "word": "peek",
+    "definition": "to look quickly or secretly at something",
+    "pos": "v",
+    "example": "Annie peeked into Jack’s room.",
+    "synonyms": "glance, peer",
+    "antonyms": "stare, gaze",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-38"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 2,
+    "part": 1,
+    "word": "shimmer",
+    "definition": "to shine with a soft, waving light",
+    "pos": "v",
+    "example": "The letters M L on it shimmered in the light.",
+    "synonyms": "gleam, glisten",
+    "antonyms": "fade, dull",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 3,
+    "part": 1,
+    "word": "grab",
+    "definition": "to take hold of something roughly or quickly",
+    "pos": "v",
+    "example": "They grabbed the rope ladder and started up.",
+    "synonyms": "snatch, seize",
+    "antonyms": "drop, release",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-7"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 4,
+    "part": 1,
+    "word": "character",
+    "definition": "a sign, letter, or symbol used in writing",
+    "pos": "n",
+    "example": "Each one stands for a different thing or idea. These characters are the title of an ancient Chinese legend.",
+    "synonyms": "symbol, sign",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 5,
+    "part": 1,
+    "word": "discovery",
+    "definition": "the act of finding something new for the first time",
+    "pos": "n",
+    "example": "“Long ago, the Chinese discovered how to make paper. It was one of the world’s most important discoveries,”",
+    "synonyms": "finding, breakthrough",
+    "antonyms": "loss, hiding",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 6,
+    "part": 1,
+    "word": "graze",
+    "definition": "to eat grass in a field or pasture",
+    "pos": "v",
+    "example": "Cows grazed, and a young man stood watching over them.",
+    "synonyms": "pasture, feed",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 7,
+    "part": 1,
+    "word": "rule",
+    "definition": "to control or govern a country or people",
+    "pos": "v",
+    "example": "Over 2,000 years ago, China was ruled by its first emperor.",
+    "synonyms": "govern, command",
+    "antonyms": "obey, follow",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 8,
+    "part": 1,
+    "word": "rich",
+    "definition": "expensive, beautiful, and of very good quality",
+    "pos": "adj",
+    "example": "It showed a man wearing a rich, flowing robe with wide sleeves.",
+    "synonyms": "luxurious, elegant",
+    "antonyms": "poor, plain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 9,
+    "part": 1,
+    "word": "favor",
+    "definition": "a kind action that you do to help someone",
+    "pos": "n",
+    "example": "“Can you do me a great favor?” he asked.",
+    "synonyms": "kindness, service",
+    "antonyms": "disservice, harm",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 10,
+    "part": 1,
+    "word": "beware",
+    "definition": "to be careful of something or someone dangerous",
+    "pos": "v",
+    "example": "“Beware of the Dragon King,” he said. “Whatever you do, beware.”",
+    "synonyms": "watch out, mind",
+    "antonyms": "ignore, neglect",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-28"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 11,
+    "part": 1,
+    "word": "weave",
+    "definition": "to make cloth by crossing threads over and under each other",
+    "pos": "v",
+    "example": "She pointed to an open porch where a young woman was weaving cloth on a loom.",
+    "synonyms": "knit, braid",
+    "antonyms": "untwist, unravel",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 12,
+    "part": 1,
+    "word": "glow",
+    "definition": "to shine with a soft, warm light",
+    "pos": "v",
+    "example": "Her dark eyes glowed with happiness.",
+    "synonyms": "shine, radiate",
+    "antonyms": "darken, fade",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-33"
+      },
+      {
+        "book": 5,
+        "id": "mth5-3"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 13,
+    "part": 1,
+    "word": "accept",
+    "definition": "to take something that is offered to you",
+    "pos": "v",
+    "example": "“It was very brave of you to bring the message,” she said. “Please accept this silk thread as my thank-you.”",
+    "synonyms": "receive, take",
+    "antonyms": "refuse, reject",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 14,
+    "part": 1,
+    "word": "valuable",
+    "definition": "worth a lot of money or extremely important",
+    "pos": "adj",
+    "example": "The making of silk is China’s most valuable secret.",
+    "synonyms": "precious, priceless",
+    "antonyms": "worthless, cheap",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 15,
+    "part": 1,
+    "word": "arrest",
+    "definition": "to be taken away by people in authority for breaking a law",
+    "pos": "v",
+    "example": "Anyone who steals the secret will be arrested.",
+    "synonyms": "catch, capture",
+    "antonyms": "free, release",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 16,
+    "part": 1,
+    "word": "dive",
+    "definition": "to move or jump quickly into a hiding place",
+    "pos": "v",
+    "example": "Jack and Annie looked at each other, then dived into the back of the wooden cart.",
+    "synonyms": "plunge, rush",
+    "antonyms": "climb, ascend",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 17,
+    "part": 1,
+    "word": "lurch",
+    "definition": "to make a sudden, heavy, unsteady movement forward",
+    "pos": "v",
+    "example": "Suddenly the cart lurched forward.",
+    "synonyms": "stumble, sway",
+    "antonyms": "steady, stabilize",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 18,
+    "part": 1,
+    "word": "protect",
+    "definition": "to keep someone or something safe from danger or harm",
+    "pos": "v",
+    "example": "The Dragon King forced many of his subjects to start building a wall to protect China from invaders.",
+    "synonyms": "guard, defend",
+    "antonyms": "attack, endanger",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 19,
+    "part": 1,
+    "word": "gaze",
+    "definition": "a long, steady look at something or someone",
+    "pos": "n",
+    "example": "The man’s gaze fell on the open book in Jack’s hands.",
+    "synonyms": "stare, look",
+    "antonyms": "glance, peek",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-24"
+      },
+      {
+        "book": 3,
+        "id": "mth3-0"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 20,
+    "part": 1,
+    "word": "invader",
+    "definition": "a person or group that enters a country by force to attack it",
+    "pos": "n",
+    "example": "The Dragon King forced many of his subjects to start building a wall to protect China from invaders.",
+    "synonyms": "attacker, enemy",
+    "antonyms": "defender, guard",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 21,
+    "part": 1,
+    "word": "invent",
+    "definition": "to design or create something that did not exist before",
+    "pos": "v",
+    "example": "Actually, your country invented paper.",
+    "synonyms": "create, design",
+    "antonyms": "destroy, ruin",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 22,
+    "part": 1,
+    "word": "confuse",
+    "definition": "to make someone unable to think clearly or understand something",
+    "pos": "v",
+    "example": "The man looked confused.",
+    "synonyms": "puzzle, mix up",
+    "antonyms": "clear, explain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 23,
+    "part": 1,
+    "word": "honor",
+    "definition": "to show great respect or high regard for someone",
+    "pos": "v",
+    "example": "We have long been the most honored citizens in China.",
+    "synonyms": "respect, admire",
+    "antonyms": "insult, dishonor",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 24,
+    "part": 1,
+    "word": "order",
+    "definition": "to give a command or official direction to do something",
+    "pos": "v",
+    "example": "Any day he may order the burning of the books!",
+    "synonyms": "command, direct",
+    "antonyms": "beg, request",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 25,
+    "part": 1,
+    "word": "respect",
+    "definition": "a feeling of deep admiration for someone's skills or status",
+    "pos": "n",
+    "example": "He bowed to show his respect.",
+    "synonyms": "admiration, regard",
+    "antonyms": "disrespect, scorn",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 26,
+    "part": 2,
+    "word": "seal",
+    "definition": "to close something tightly so that nothing can enter or leave",
+    "pos": "v",
+    "example": "And the city is sealed shut for the night.",
+    "synonyms": "close, lock",
+    "antonyms": "open, unlock",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 27,
+    "part": 2,
+    "word": "bunch",
+    "definition": "to gather or group closely together",
+    "pos": "v",
+    "example": "Rows of small houses were bunched together on either side of the street.",
+    "synonyms": "crowd, gather",
+    "antonyms": "scatter, spread",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 28,
+    "part": 2,
+    "word": "delicate",
+    "definition": "light, soft, gentle, or easily broken",
+    "pos": "adj",
+    "example": "You can feed them tea leaves and enjoy their delicate song.",
+    "synonyms": "gentle, fragile",
+    "antonyms": "harsh, strong",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 29,
+    "part": 2,
+    "word": "ancestor",
+    "definition": "a family member from a long time ago",
+    "pos": "n",
+    "example": "“The ancestors of the Dragon King,” said the scholar.",
+    "synonyms": "forefather, relative",
+    "antonyms": "descendant, child",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 30,
+    "part": 2,
+    "word": "trot",
+    "definition": "to move at a pace faster than a walk; to jog smoothly",
+    "pos": "v",
+    "example": "The oxen trotted up the stone path.",
+    "synonyms": "jog, run",
+    "antonyms": "stop, halt",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 31,
+    "part": 2,
+    "word": "blaze",
+    "definition": "to burn brightly and strongly with great heat",
+    "pos": "v",
+    "example": "The Dragon King watched the bonfire as it blazed up toward the sky.",
+    "synonyms": "burn, flare",
+    "antonyms": "fade, extinguish",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 32,
+    "part": 2,
+    "word": "crackle",
+    "definition": "to make sharp, snapping noises while burning",
+    "pos": "v",
+    "example": "The bamboo crackled as it burned.",
+    "synonyms": "snap, pop",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 33,
+    "part": 2,
+    "word": "snatch",
+    "definition": "to take or grab something quickly and roughly",
+    "pos": "v",
+    "example": "But she had already snatched up the bundle of bamboo strips and was charging back to them.",
+    "synonyms": "grab, seize",
+    "antonyms": "drop, give",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 34,
+    "part": 2,
+    "word": "glare",
+    "definition": "to look at someone with a very angry expression",
+    "pos": "v",
+    "example": "The Dragon King was glaring at them!",
+    "synonyms": "scowl, stare",
+    "antonyms": "smile, grin",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-3"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 35,
+    "part": 2,
+    "word": "seize",
+    "definition": "to take hold of something or catch someone suddenly by force",
+    "pos": "v",
+    "example": "“Seize them!” the Dragon King shouted.",
+    "synonyms": "arrest, grab",
+    "antonyms": "free, release",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 36,
+    "part": 2,
+    "word": "stumble",
+    "definition": "to hit your foot against something and trip or fall down",
+    "pos": "v",
+    "example": "He didn’t want to stumble upon a dead body.",
+    "synonyms": "trip, fall",
+    "antonyms": "steady, slide",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-41"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 37,
+    "part": 2,
+    "word": "flicker",
+    "definition": "to shine unsteadily or go on and off quickly",
+    "pos": "v",
+    "example": "In the flickering lamplight, they wandered down the rows of soldiers.",
+    "synonyms": "twinkle, blink",
+    "antonyms": "glow, shine",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 38,
+    "part": 2,
+    "word": "panic",
+    "definition": "to suddenly feel so worried or frightened that you cannot think calmly",
+    "pos": "v",
+    "example": "Jack tried not to panic.",
+    "synonyms": "scare, alarm",
+    "antonyms": "calm, soothe",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-35"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 39,
+    "part": 2,
+    "word": "faint",
+    "definition": "feeling weak, dizzy, or exhausted as if you might fall asleep",
+    "pos": "adj",
+    "example": "Jack felt faint.",
+    "synonyms": "weak, dizzy",
+    "antonyms": "strong, energetic",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 40,
+    "part": 2,
+    "word": "trail",
+    "definition": "a long mark or line left by something moving along the ground",
+    "pos": "n",
+    "example": "And it was still rolling, leaving a trail of yellow thread!",
+    "synonyms": "track, path",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 41,
+    "part": 2,
+    "word": "impossible",
+    "definition": "something that cannot happen or be done",
+    "pos": "adj",
+    "example": "“Hey, that’s impossible!” said Jack.",
+    "synonyms": "hopeless, unachievable",
+    "antonyms": "possible, achievable",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 42,
+    "part": 2,
+    "word": "unroll",
+    "definition": "to open and become flat after being rolled up",
+    "pos": "v",
+    "example": "Suddenly the trail of thread was gone. The ball had completely unrolled.",
+    "synonyms": "unfold, open",
+    "antonyms": "roll, fold",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 43,
+    "part": 2,
+    "word": "choice",
+    "definition": "the right or ability to choose between different things",
+    "pos": "n",
+    "example": "“Yeah, we don’t have much choice,” said Jack.",
+    "synonyms": "option, selection",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 44,
+    "part": 2,
+    "word": "charge",
+    "definition": "to rush forward quickly and aggressively",
+    "pos": "v",
+    "example": "They charged across the bridge and kept running up the dirt road, ... , and through the field.",
+    "synonyms": "rush, dash",
+    "antonyms": "retreat, stop",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-33"
+      },
+      {
+        "book": 4,
+        "id": "mth4-14"
+      }
+    ]
+  },
+  {
+    "book": 14,
+    "number": 45,
+    "part": 2,
+    "word": "collapse",
+    "definition": "to fall down suddenly because of being very tired or weak",
+    "pos": "v",
+    "example": "When they got inside the tree house, Jack collapsed.",
+    "synonyms": "faint, drop",
+    "antonyms": "rise, stand",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 46,
+    "part": 2,
+    "word": "wonderful",
+    "definition": "extremely good, beautiful, or amazing",
+    "pos": "adj",
+    "example": "“Wonderful!” said Morgan. Jack reached into his pack.",
+    "synonyms": "amazing, great",
+    "antonyms": "terrible, awful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 47,
+    "part": 2,
+    "word": "famous",
+    "definition": "known or recognized by very many people",
+    "pos": "adj",
+    "example": "“It’s called The Silk Weaver and the Cowherd,” said Morgan. “It’s a very famous Chinese tale.”",
+    "synonyms": "well-known, celebrated",
+    "antonyms": "unknown, hidden",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 48,
+    "part": 2,
+    "word": "heavenly",
+    "definition": "related to heaven or the beautiful sky above",
+    "pos": "adj",
+    "example": "“It says that long ago they were heavenly beings who lived in the sky,” said Morgan.",
+    "synonyms": "divine, cosmic",
+    "antonyms": "earthly, physical",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 49,
+    "part": 2,
+    "word": "separate",
+    "definition": "to divide or keep things apart from each other",
+    "pos": "v",
+    "example": "The king and queen of the skies separated them by a heavenly river called the Milky Way.",
+    "synonyms": "divide, split",
+    "antonyms": "join, connect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 14,
+    "number": 50,
+    "part": 2,
+    "word": "admit",
+    "definition": "to agree that something is true, usually with hesitation",
+    "pos": "v",
+    "example": "He didn’t want to admit it, but the cricket noise did sound like storytelling.",
+    "synonyms": "confess, accept",
+    "antonyms": "deny, refuse",
+    "existing_word_candidates": []
+  }
+]

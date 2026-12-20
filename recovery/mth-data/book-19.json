@@ -1,0 +1,670 @@
+[
+  {
+    "book": 19,
+    "number": 1,
+    "part": 1,
+    "word": "peek",
+    "definition": "to look quickly or secretly at something",
+    "pos": "v.",
+    "example": "A small dog with tan-colored fur was peeking out from the bushes.",
+    "synonyms": "look, glance",
+    "antonyms": "stare",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-38"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 2,
+    "part": 1,
+    "word": "wag",
+    "definition": "to move quickly from side to side",
+    "pos": "v.",
+    "example": "He panted and wagged his tail.",
+    "synonyms": "shake, wave",
+    "antonyms": "stay still",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 3,
+    "part": 1,
+    "word": "follow",
+    "definition": "to move behind someone or something in the same direction",
+    "pos": "v.",
+    "example": "Jack put Teddy inside his backpack and followed.",
+    "synonyms": "chase, tail",
+    "antonyms": "lead, guide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 4,
+    "part": 1,
+    "word": "touch",
+    "definition": "to put your hand or fingers on something",
+    "pos": "v.",
+    "example": "Jack touched the first two gifts, which they had already gotten ...",
+    "synonyms": "feel, pat",
+    "antonyms": "avoid, miss",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 5,
+    "part": 1,
+    "word": "paw",
+    "definition": "to touch or hit something with a foot or paw",
+    "pos": "v.",
+    "example": "Arf! Arf! Teddy pawed a book in the corner.",
+    "synonyms": "scratch, touch",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 6,
+    "part": 1,
+    "word": "screech",
+    "definition": "to make a loud, high, crying sound",
+    "pos": "v.",
+    "example": "The wild screeching and cawing came from the forest’s tall, leafy trees.",
+    "synonyms": "scream, shout",
+    "antonyms": "whisper",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 7,
+    "part": 1,
+    "word": "leap",
+    "definition": "to jump high or a long distance",
+    "pos": "v.",
+    "example": "Just then, two creatures leaped onto the windowsill.",
+    "synonyms": "jump, hop",
+    "antonyms": "sit, fall",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-42"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 8,
+    "part": 1,
+    "word": "chatter",
+    "definition": "to make quick, clicking sounds like a monkey talking",
+    "pos": "v.",
+    "example": "Kah-ko, kah-ko, the monkeys chattered.",
+    "synonyms": "babble, talk",
+    "antonyms": "stay quiet",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-38"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 9,
+    "part": 1,
+    "word": "flip",
+    "definition": "to turn over pages quickly",
+    "pos": "v.",
+    "example": "Jack quickly flipped through Wildlife of India.",
+    "synonyms": "turn, spin",
+    "antonyms": "hold",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 10,
+    "part": 1,
+    "word": "dash",
+    "definition": "to run or move very fast",
+    "pos": "v.",
+    "example": "Annie dashed beneath the swinging monkeys.",
+    "synonyms": "rush, run",
+    "antonyms": "walk, crawl",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-30"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 11,
+    "part": 1,
+    "word": "sharpen",
+    "definition": "to make something sharp",
+    "pos": "v.",
+    "example": "Tigers sharpen their claws on tree trunks.",
+    "synonyms": "grind, hone",
+    "antonyms": "dull",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 12,
+    "part": 1,
+    "word": "avoid",
+    "definition": "to stay away from someone or something",
+    "pos": "v.",
+    "example": "And like many smaller cats, tigers often avoid wild dogs.",
+    "synonyms": "evade, skip",
+    "antonyms": "meet, face",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 13,
+    "part": 1,
+    "word": "stamp",
+    "definition": "to bring your foot down hard on the ground",
+    "pos": "v.",
+    "example": "The small deer made short barking sounds and stamped their hooves.",
+    "synonyms": "step, stomp",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 14,
+    "part": 1,
+    "word": "surround",
+    "definition": "to be all around someone or something",
+    "pos": "v.",
+    "example": "This time, a deep, fierce growl answered back. It seemed to surround them.",
+    "synonyms": "circle, enclose",
+    "antonyms": "free, release",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-42"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 15,
+    "part": 1,
+    "word": "slither",
+    "definition": "to slide smoothly along the ground like a snake",
+    "pos": "v.",
+    "example": "The snake was slithering around the trunk.",
+    "synonyms": "slide, glide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 16,
+    "part": 1,
+    "word": "wind",
+    "definition": "to wrap or turn around something in a circle",
+    "pos": "v.",
+    "example": "The giant snake was still winding its way up the tree.",
+    "synonyms": "twist, turn",
+    "antonyms": "straighten",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 17,
+    "part": 1,
+    "word": "stomach",
+    "definition": "the front part of your body below your chest",
+    "pos": "n.",
+    "example": "They swung out of the tree. Jack felt his stomach drop.",
+    "synonyms": "belly, tummy",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 18,
+    "part": 1,
+    "word": "blaze",
+    "definition": "to shine or burn very brightly",
+    "pos": "v.",
+    "example": "His yellow eyes blazed.",
+    "synonyms": "shine, glow",
+    "antonyms": "fade, dim",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 19,
+    "part": 1,
+    "word": "snap",
+    "definition": "to break quickly with a sharp cracking sound",
+    "pos": "v.",
+    "example": "Just then, the tree began to shake. Branches snapped below.",
+    "synonyms": "break, crack",
+    "antonyms": "fix, join",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 20,
+    "part": 1,
+    "word": "munch",
+    "definition": "to chew or eat something noisily",
+    "pos": "v.",
+    "example": "One stood beneath their tree, eating leaves. Others munched grass.",
+    "synonyms": "chew, eat",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 21,
+    "part": 1,
+    "word": "escape",
+    "definition": "to get away from a dangerous place",
+    "pos": "v.",
+    "example": "“I know how to escape the tiger,” said Annie.",
+    "synonyms": "flee, run away",
+    "antonyms": "stay, catch",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 22,
+    "part": 1,
+    "word": "shift",
+    "definition": "to move your weight or position from one side to another",
+    "pos": "v.",
+    "example": "The elephant let out a low rumbling sound and shifted her weight.",
+    "synonyms": "move, change",
+    "antonyms": "stay still",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 23,
+    "part": 1,
+    "word": "relax",
+    "definition": "to rest and feel calm without worry",
+    "pos": "v.",
+    "example": "“Just relax,” said Annie. Practical cats know where to go.",
+    "synonyms": "calm down, rest",
+    "antonyms": "worry, tense",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 24,
+    "part": 1,
+    "word": "march",
+    "definition": "to walk with regular and steady steps in a group",
+    "pos": "v.",
+    "example": "The moon lit a path between the trees as the elephants marched on.",
+    "synonyms": "walk, parade",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 25,
+    "part": 1,
+    "word": "rock",
+    "definition": "to move gently backwards and forwards or side to side",
+    "pos": "v.",
+    "example": "Jack rocked in sleepy rhythm with Saba’s walk.",
+    "synonyms": "sway, tilt",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 26,
+    "part": 2,
+    "word": "yawn",
+    "definition": "to open your mouth wide and breathe in deeply because you are tired",
+    "pos": "v.",
+    "example": "Jack yawned. Where was Annie?",
+    "synonyms": "open wide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 27,
+    "part": 2,
+    "word": "slide",
+    "definition": "to move smoothly along a wet or muddy surface",
+    "pos": "v.",
+    "example": "“Teddy and I slid off Saba into the mud,” said Annie.",
+    "synonyms": "slip, glide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 28,
+    "part": 2,
+    "word": "wade",
+    "definition": "to walk through water that is not very deep",
+    "pos": "v.",
+    "example": "She put Jack’s pack and shoes on the rock while Jack waded into the cool water.",
+    "synonyms": "walk, step",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-6"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 29,
+    "part": 2,
+    "word": "charge",
+    "definition": "to run forward quickly to attack someone or something",
+    "pos": "v.",
+    "example": "But because they do not see well, they sometimes charge at things by mistake.",
+    "synonyms": "rush, attack",
+    "antonyms": "retreat, run away",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-33"
+      },
+      {
+        "book": 4,
+        "id": "mth4-14"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 30,
+    "part": 2,
+    "word": "endangered",
+    "definition": "in danger of disappearing or dying out completely",
+    "pos": "adj.",
+    "example": "The Indian rhino is a very endangered animal.",
+    "synonyms": "threatened, dying out",
+    "antonyms": "safe, common",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 31,
+    "part": 2,
+    "word": "whine",
+    "definition": "to make a low, crying sound because you are sad or hurt",
+    "pos": "v.",
+    "example": "Teddy stayed close to them, whining.",
+    "synonyms": "cry, whimper",
+    "antonyms": "laugh, shout",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 32,
+    "part": 2,
+    "word": "struggle",
+    "definition": "to fight hard to get free from a tight place",
+    "pos": "v.",
+    "example": "“He’s worn out from struggling. He must have gotten caught last night. That’s the sad sound we heard.”",
+    "synonyms": "fight, try",
+    "antonyms": "give up, surrender",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-21"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 33,
+    "part": 2,
+    "word": "law",
+    "definition": "a strict rule made by a government that everyone must follow",
+    "pos": "n.",
+    "example": "Poachers catch Indian tigers with steel traps. This is against the law.",
+    "synonyms": "rule, order",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 34,
+    "part": 2,
+    "word": "spring",
+    "definition": "to jump or snap open suddenly by a secret part",
+    "pos": "v.",
+    "example": "“I’ll push down on this part. The trap will spring open.”",
+    "synonyms": "snap, pop",
+    "antonyms": "close",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 35,
+    "part": 2,
+    "word": "majestic",
+    "definition": "beautiful, powerful, and grand like a king",
+    "pos": "adj.",
+    "example": "He was the most majestic creature Jack had ever seen.",
+    "synonyms": "grand, noble",
+    "antonyms": "plain, ugly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 36,
+    "part": 2,
+    "word": "limp",
+    "definition": "to walk with difficulty because your leg or foot hurts",
+    "pos": "v.",
+    "example": "The huge tiger limped closer and closer to Jack and Annie.",
+    "synonyms": "hobble, uneven walk",
+    "antonyms": "run smoothly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 37,
+    "part": 2,
+    "word": "curl",
+    "definition": "to twist or bend your lip into a curved shape",
+    "pos": "v.",
+    "example": "His eyes blazed. His lip curled.",
+    "synonyms": "bend, twist",
+    "antonyms": "straighten",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 38,
+    "part": 2,
+    "word": "fierce",
+    "definition": "wild, strong, and very dangerous",
+    "pos": "adj.",
+    "example": "Jack heard Teddy’s barks turn to fierce growls.",
+    "synonyms": "wild, scary",
+    "antonyms": "calm, gentle",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 39,
+    "part": 2,
+    "word": "scoop",
+    "definition": "to pick up someone or something quickly with your arms",
+    "pos": "v.",
+    "example": "Annie scooped him into her arms.",
+    "synonyms": "lift, pick up",
+    "antonyms": "drop",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-34"
+      },
+      {
+        "book": 5,
+        "id": "mth5-9"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 40,
+    "part": 2,
+    "word": "shimmer",
+    "definition": "to shine with a soft, waving light on a water surface",
+    "pos": "v.",
+    "example": "The water shimmered in the early light.",
+    "synonyms": "gleam, sparkle",
+    "antonyms": "fade, dim",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 41,
+    "part": 2,
+    "word": "blind",
+    "definition": "unable to see with your eyes",
+    "pos": "adj.",
+    "example": "Jack realized that the man was blind.",
+    "synonyms": "sightless, unseeing",
+    "antonyms": "seeing",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 42,
+    "part": 2,
+    "word": "hermit",
+    "definition": "a person who lives alone away from other people",
+    "pos": "n.",
+    "example": "“Are you a hermit?” Jack asked.",
+    "synonyms": "loner, recluse",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 43,
+    "part": 2,
+    "word": "nature",
+    "definition": "the physical world including plants, animals, and landscapes",
+    "pos": "n.",
+    "example": "“I live in the forest so I can learn from nature.”",
+    "synonyms": "earth, wild",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-23"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 44,
+    "part": 2,
+    "word": "blossom",
+    "definition": "a flower on a plant or tree",
+    "pos": "n.",
+    "example": "“This perfect lotus blossom grows from dark, thick mud,” he said.",
+    "synonyms": "flower, bloom",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 45,
+    "part": 2,
+    "word": "savage",
+    "definition": "wild, fierce, and untamed",
+    "pos": "adj.",
+    "example": "“You saved his graceful beauty—and his fierce, savage nature. You cannot have one without the other.”",
+    "synonyms": "wild, fierce",
+    "antonyms": "tame, gentle",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 46,
+    "part": 2,
+    "word": "spell",
+    "definition": "a piece of magic words",
+    "pos": "n.",
+    "example": "“One more gift,” she said to Teddy, “and you’ll be free from your spell.”",
+    "synonyms": "magic, charm",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-47"
+      }
+    ]
+  },
+  {
+    "book": 19,
+    "number": 47,
+    "part": 2,
+    "word": "secret",
+    "definition": "something that is kept hidden from others",
+    "pos": "n.",
+    "example": "Teddy’s eyes twinkled, as if they held many secrets.",
+    "synonyms": "mystery",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 48,
+    "part": 2,
+    "word": "twinkle",
+    "definition": "to shine with a quick, flashing light",
+    "pos": "v.",
+    "example": "Teddy’s eyes twinkled, as if they held many secrets.",
+    "synonyms": "shine, sparkle",
+    "antonyms": "fade, dim",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 49,
+    "part": 2,
+    "word": "tame",
+    "definition": "gentle, safe, and not wild",
+    "pos": "adj.",
+    "example": "The Frog Creek woods were very tame after the forest in India.",
+    "synonyms": "gentle, calm",
+    "antonyms": "wild, savage",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 19,
+    "number": 50,
+    "part": 2,
+    "word": "whisper",
+    "definition": "to speak in a very quiet voice",
+    "pos": "v.",
+    "example": "“Who are you, really?” whispered Jack.",
+    "synonyms": "murmur, mutter",
+    "antonyms": "shout, yell",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-1"
+      }
+    ]
+  }
+]

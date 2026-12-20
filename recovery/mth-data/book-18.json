@@ -1,0 +1,644 @@
+[
+  {
+    "book": 18,
+    "number": 1,
+    "part": 1,
+    "word": "mission",
+    "definition": "an important task or job",
+    "pos": "n.",
+    "example": "It was time for their second mission to help free the little dog from a spell.",
+    "synonyms": "task, duty",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 2,
+    "part": 1,
+    "word": "spell",
+    "definition": "a piece of magic words",
+    "pos": "n.",
+    "example": "“This little dog is under a spell and needs your help.”",
+    "synonyms": "magic, charm",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-47"
+      }
+    ]
+  },
+  {
+    "book": 18,
+    "number": 3,
+    "part": 1,
+    "word": "scruffy",
+    "definition": "dirty and untidy",
+    "pos": "adj.",
+    "example": "He had floppy ears and scruffy brown fur.",
+    "synonyms": "messy, dirty",
+    "antonyms": "clean, neat",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 4,
+    "part": 1,
+    "word": "sniff",
+    "definition": "to smell something by taking air in through the nose",
+    "pos": "v.",
+    "example": "Inside the tree house, Teddy sniffed a silver pocket watch on the floor.",
+    "synonyms": "smell, scent",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 5,
+    "part": 1,
+    "word": "memory",
+    "definition": "something that you remember from the past",
+    "pos": "n.",
+    "example": "Teddy’s barking brought Jack back from his memories.",
+    "synonyms": "thought, recall",
+    "antonyms": "forgetfulness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 6,
+    "part": 1,
+    "word": "magically",
+    "definition": "in a mysterious or magic way",
+    "pos": "adv.",
+    "example": "Their jeans and T-shirts had magically changed.",
+    "synonyms": "strangely, wonderfully",
+    "antonyms": "normally",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 7,
+    "part": 1,
+    "word": "vast",
+    "definition": "extremely large or huge",
+    "pos": "adj.",
+    "example": "The tree house sat in a lone tree in a vast golden prairie.",
+    "synonyms": "huge, giant",
+    "antonyms": "small, tiny",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 8,
+    "part": 1,
+    "word": "distance",
+    "definition": "a place that is far away",
+    "pos": "n.",
+    "example": "The sun was rising in the distance.",
+    "synonyms": "far away, space",
+    "antonyms": "closeness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 9,
+    "part": 1,
+    "word": "whisper",
+    "definition": "to speak or blow very softly",
+    "pos": "v.",
+    "example": "Wind whispered through the tall yellow grass.",
+    "synonyms": "murmur, mutter",
+    "antonyms": "shout, yell",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-1"
+      }
+    ]
+  },
+  {
+    "book": 18,
+    "number": 10,
+    "part": 1,
+    "word": "tickle",
+    "definition": "to touch lightly and make someone feel itchy",
+    "pos": "v.",
+    "example": "When he stepped onto the ground, the grass came all the way up to his chest. It tickled his nose.",
+    "synonyms": "itch, touch",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 11,
+    "part": 1,
+    "word": "warrior",
+    "definition": "a brave soldier or fighter",
+    "pos": "n.",
+    "example": "He found a picture of a man ... carrying a bow and arrows. Below the picture it said LAKOTA WARRIOR.",
+    "synonyms": "fighter, soldier",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 12,
+    "part": 1,
+    "word": "defeat",
+    "definition": "to win a victory over someone in a fight",
+    "pos": "v.",
+    "example": "By the end of the 1800s, the Lakota were defeated.",
+    "synonyms": "beat, win",
+    "antonyms": "lose, fail",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 13,
+    "part": 1,
+    "word": "rustle",
+    "definition": "to make a soft sound like dry leaves moving",
+    "pos": "v.",
+    "example": "The grass rustled as the warrior passed by them.",
+    "synonyms": "swish, soft sound",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 14,
+    "part": 1,
+    "word": "halt",
+    "definition": "to stop moving",
+    "pos": "v.",
+    "example": "The rider halted. Now Jack saw that he was only a boy on a pony.",
+    "synonyms": "stop, pause",
+    "antonyms": "go, start",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 15,
+    "part": 1,
+    "word": "nudge",
+    "definition": "to push gently to move forward",
+    "pos": "v.",
+    "example": "Black Hawk nudged his pony forward again.",
+    "synonyms": "push, poke",
+    "antonyms": "pull",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 16,
+    "part": 1,
+    "word": "brave",
+    "definition": "showing no fear in danger",
+    "pos": "adj.",
+    "example": "Jack wondered how to appear brave. He glanced at Annie.",
+    "synonyms": "bold, fearless",
+    "antonyms": "scared, afraid",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 17,
+    "part": 1,
+    "word": "design",
+    "definition": "a drawing or pattern on something",
+    "pos": "n.",
+    "example": "Then Black Hawk led them to a tepee. It was covered with buffalo designs.",
+    "synonyms": "pattern, drawing",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 18,
+    "part": 1,
+    "word": "center",
+    "definition": "the middle point of a space",
+    "pos": "n.",
+    "example": "A fire burned in the center. Smoke rose through a hole at the top.",
+    "synonyms": "middle, inside",
+    "antonyms": "edge, outside",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 19,
+    "part": 1,
+    "word": "wise",
+    "definition": "smart and knowing many things",
+    "pos": "adj.",
+    "example": "Jack and Annie nodded. Jack could tell she was wise.",
+    "synonyms": "smart, clever",
+    "antonyms": "foolish, stupid",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 20,
+    "part": 1,
+    "word": "strength",
+    "definition": "power or physical force",
+    "pos": "n.",
+    "example": "“The bear claws will give her the strength of the bear,” said Grandmother.",
+    "synonyms": "power, force",
+    "antonyms": "weakness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 21,
+    "part": 1,
+    "word": "hide",
+    "definition": "the skin of a wild animal",
+    "pos": "n.",
+    "example": "The fierce wolf was Black Hawk wearing a wolf’s hide!",
+    "synonyms": "skin, leather",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 22,
+    "part": 1,
+    "word": "herd",
+    "definition": "to bring together a group of animals",
+    "pos": "v.",
+    "example": "Then he herded two ponies, one black and one yellow, over to Jack and Annie.",
+    "synonyms": "gather, group",
+    "antonyms": "scatter, separate",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 23,
+    "part": 1,
+    "word": "mane",
+    "definition": "the long hair on the neck of a horse",
+    "pos": "n.",
+    "example": "He gripped the pony’s mane.",
+    "synonyms": "hair",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 24,
+    "part": 1,
+    "word": "grip",
+    "definition": "to hold something very tightly",
+    "pos": "v.",
+    "example": "“Just hold on to their manes,” she said, “and grip with your legs. Watch.”",
+    "synonyms": "hold, grasp",
+    "antonyms": "loose, release",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-4"
+      }
+    ]
+  },
+  {
+    "book": 18,
+    "number": 25,
+    "part": 1,
+    "word": "admire",
+    "definition": "to respect or look up to someone",
+    "pos": "v.",
+    "example": "Lakota people admire those who do not show fear, Jack remembered.",
+    "synonyms": "respect, praise",
+    "antonyms": "hate, dislike",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 26,
+    "part": 2,
+    "word": "certain",
+    "definition": "completely sure about something",
+    "pos": "adj.",
+    "example": "Now Jack knew for certain they’d come to the time before the white settlers and soldiers had arrived, ...",
+    "synonyms": "sure, positive",
+    "antonyms": "unsure, doubtful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 27,
+    "part": 2,
+    "word": "alarm",
+    "definition": "to make someone frightened or worried",
+    "pos": "v.",
+    "example": "If one becomes alarmed by a hunter, he might start running and set off a terrifying stampede.",
+    "synonyms": "scare, frighten",
+    "antonyms": "calm, soothe",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 28,
+    "part": 2,
+    "word": "shaggy",
+    "definition": "covered with long, untidy hair or fur",
+    "pos": "adj.",
+    "example": "A ripple went through the herd as other shaggy animals looked up.",
+    "synonyms": "hairy, messy",
+    "antonyms": "smooth, neat",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-15"
+      }
+    ]
+  },
+  {
+    "book": 18,
+    "number": 29,
+    "part": 2,
+    "word": "swerve",
+    "definition": "to change direction suddenly while moving",
+    "pos": "v.",
+    "example": "The buffalo swerved behind him.",
+    "synonyms": "turn, veer",
+    "antonyms": "stay straight",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 30,
+    "part": 2,
+    "word": "veer",
+    "definition": "to change direction quickly to one side",
+    "pos": "v.",
+    "example": "He held on to Jack as Sunlight veered away from the buffalo and ran back up the slope.",
+    "synonyms": "turn, swerve",
+    "antonyms": "stay straight",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 31,
+    "part": 2,
+    "word": "medicine",
+    "definition": "a special magic power or healing spirit",
+    "pos": "n.",
+    "example": "“She has good medicine,” said Black Hawk.",
+    "synonyms": "power, magic",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 32,
+    "part": 2,
+    "word": "amazement",
+    "definition": "a feeling of great surprise or wonder",
+    "pos": "n.",
+    "example": "On her face was a look of amazement.",
+    "synonyms": "surprise, wonder",
+    "antonyms": "boredom",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 33,
+    "part": 2,
+    "word": "escape",
+    "definition": "to get away from a dangerous place",
+    "pos": "v.",
+    "example": "I couldn’t escape. So I held up my hands and shouted, ‘Stop!’",
+    "synonyms": "run away, flee",
+    "antonyms": "stay, catch",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 34,
+    "part": 2,
+    "word": "spirit",
+    "definition": "a holy being or ghost",
+    "pos": "n.",
+    "example": "“You saw the spirit of White Buffalo Woman,” he said.",
+    "synonyms": "ghost, soul",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 35,
+    "part": 2,
+    "word": "disappear",
+    "definition": "to go out of sight so no one can see you",
+    "pos": "v.",
+    "example": "“She held up her hands, and the buffalo stopped running. Then she disappeared.”",
+    "synonyms": "vanish, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-1"
+      },
+      {
+        "book": 5,
+        "id": "mth5-1"
+      }
+    ]
+  },
+  {
+    "book": 18,
+    "number": 36,
+    "part": 2,
+    "word": "pride",
+    "definition": "a feeling of being pleased with yourself or showing off",
+    "pos": "n.",
+    "example": "“Your pride led you to show off.”",
+    "synonyms": "arrogance, vanity",
+    "antonyms": "humility, modesty",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 37,
+    "part": 2,
+    "word": "relate",
+    "definition": "to be connected to something else",
+    "pos": "v.",
+    "example": "“Everything is related.”",
+    "synonyms": "connect, link",
+    "antonyms": "separate, disconnect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 38,
+    "part": 2,
+    "word": "courage",
+    "definition": "bravery or having no fear in danger",
+    "pos": "n.",
+    "example": "“Buffalo Girl and Rides-Like-Wind showed great courage today,” she said.",
+    "synonyms": "bravery, boldness",
+    "antonyms": "fear, weakness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 39,
+    "part": 2,
+    "word": "summon",
+    "definition": "to call for someone or ask for help",
+    "pos": "v.",
+    "example": "“Sometimes courage can summon help from the beyond,” Grandmother said.",
+    "synonyms": "call, invite",
+    "antonyms": "send away",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 40,
+    "part": 2,
+    "word": "sacred",
+    "definition": "holy or very special to a group",
+    "pos": "adj.",
+    "example": "“The smoke from the sacred pipe joins all things to the Great Spirit,” Grandmother said to Jack and Annie.",
+    "synonyms": "holy, special",
+    "antonyms": "ordinary, common",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 41,
+    "part": 2,
+    "word": "load",
+    "definition": "to put a large amount of things into a vehicle or onto a platform",
+    "pos": "v.",
+    "example": "They were loading them onto wooden platforms strapped to two poles.",
+    "synonyms": "pack, fill",
+    "antonyms": "unload, empty",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 42,
+    "part": 2,
+    "word": "follow",
+    "definition": "to move behind someone or something in the same direction",
+    "pos": "v.",
+    "example": "“It is time to follow the buffalo,” said Grandmother.",
+    "synonyms": "chase, tail",
+    "antonyms": "lead, guide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 43,
+    "part": 2,
+    "word": "own",
+    "definition": "to have something that belongs to you",
+    "pos": "v.",
+    "example": "“People cannot own land,” he said.",
+    "synonyms": "have, possess",
+    "antonyms": "lose, give up",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 44,
+    "part": 2,
+    "word": "connect",
+    "definition": "to join or link two or more things together",
+    "pos": "v.",
+    "example": "“Good medicine connects you to the world of the spirits,” she said.",
+    "synonyms": "join, link",
+    "antonyms": "separate, disconnect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 45,
+    "part": 2,
+    "word": "journey",
+    "definition": "a long trip from one place to another",
+    "pos": "n.",
+    "example": "“We wish you a safe journey.”",
+    "synonyms": "trip, voyage",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 46,
+    "part": 2,
+    "word": "vanish",
+    "definition": "to disappear suddenly and completely",
+    "pos": "v.",
+    "example": "“The old way of life for the Lakota will vanish, too.”",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 18,
+    "number": 47,
+    "part": 2,
+    "word": "flood",
+    "definition": "to fill a space suddenly with a large amount of light or water",
+    "pos": "v.",
+    "example": "Bright sunlight flooded the tree house.",
+    "synonyms": "fill, overflow",
+    "antonyms": "dry up",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 48,
+    "part": 2,
+    "word": "tilt",
+    "definition": "to move your head or body to one side",
+    "pos": "v.",
+    "example": "Teddy tilted his head and gave Jack a wise look.",
+    "synonyms": "slant, lean",
+    "antonyms": "stay straight",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 49,
+    "part": 2,
+    "word": "slip",
+    "definition": "to move quietly and secretly without being noticed",
+    "pos": "v.",
+    "example": "“Oh, man, as soon as we turned our backs, he slipped away,” said Jack.",
+    "synonyms": "sneak, slide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 18,
+    "number": 50,
+    "part": 2,
+    "word": "relate",
+    "definition": "to be connected or linked to someone or something",
+    "pos": "v.",
+    "example": "Black Hawk’s grandmother is right, he thought. All things are related.",
+    "synonyms": "connect, link",
+    "antonyms": "separate, disconnect",
+    "existing_word_candidates": []
+  }
+]

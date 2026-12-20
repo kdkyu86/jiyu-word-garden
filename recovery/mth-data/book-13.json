@@ -1,0 +1,659 @@
+[
+  {
+    "book": 13,
+    "number": 1,
+    "part": 1,
+    "word": "shimmer",
+    "definition": "to shine with a soft, shaking light",
+    "pos": "v.",
+    "example": "He held the thin piece of wood and ran his finger over its shimmering letters: M L.",
+    "synonyms": "glow, gleam",
+    "antonyms": "fade, dull",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 2,
+    "part": 1,
+    "word": "long",
+    "definition": "to want something very much",
+    "pos": "v.",
+    "example": "Ever since Morgan had made them Master Librarians, he had been longing for their first mission.",
+    "synonyms": "yearn, desire",
+    "antonyms": "dislike, hate",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 3,
+    "part": 1,
+    "word": "ancient",
+    "definition": "belonging to a time thousands of years ago",
+    "pos": "adj.",
+    "example": "It’s written in Latin, the language of the ancient Romans of Italy.",
+    "synonyms": "old, historic",
+    "antonyms": "modern, new",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-14"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 4,
+    "part": 1,
+    "word": "blend",
+    "definition": "to look like the things around you so you fit in",
+    "pos": "v.",
+    "example": "“I almost forgot—I’m going to help you blend in!” Morgan shouted above the wind.",
+    "synonyms": "mix, match",
+    "antonyms": "separate, stand out",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 5,
+    "part": 1,
+    "word": "grab",
+    "definition": "to take hold of something quickly or roughly",
+    "pos": "v.",
+    "example": "He grabbed his backpack. He threw in his notebook, his pencil, and his secret library card.",
+    "synonyms": "snatch, seize",
+    "antonyms": "drop, release",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-7"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 6,
+    "part": 1,
+    "word": "lace",
+    "definition": "to tie or fasten shoes with a cord",
+    "pos": "v.",
+    "example": "Instead, he had on a white tunic with a belt, sandals that laced up, and a leather bag.",
+    "synonyms": "tie, fasten",
+    "antonyms": "untie, loosen",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 7,
+    "part": 1,
+    "word": "sparkle",
+    "definition": "to shine brightly with a lot of small points of light",
+    "pos": "v.",
+    "example": "On the other, a town sparkled in the sunlight.",
+    "synonyms": "shine, glitter",
+    "antonyms": "dull, dim",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 8,
+    "part": 1,
+    "word": "rumble",
+    "definition": "to make a deep, long sound like thunder",
+    "pos": "v.",
+    "example": "“The ground shook. I heard it rumble, too,” said Annie.",
+    "synonyms": "boom, roll",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-38"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 9,
+    "part": 1,
+    "word": "pave",
+    "definition": "to cover a path or road with flat stones",
+    "pos": "v.",
+    "example": "They crossed the bridge and stepped onto a busy street. It was paved with stone.",
+    "synonyms": "cover, surface",
+    "antonyms": "dig up, uncover",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 10,
+    "part": 1,
+    "word": "raspy",
+    "definition": "sounding rough, harsh, and dry",
+    "pos": "adj.",
+    "example": "“The end is near!” she said in a raspy voice. “Go home, strangers!”",
+    "synonyms": "hoarse, harsh",
+    "antonyms": "smooth, soft",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 11,
+    "part": 1,
+    "word": "warn",
+    "definition": "to tell someone about a possible danger in the future",
+    "pos": "v.",
+    "example": "In Roman times, there were people who could see into the future and warn others about what they saw.",
+    "synonyms": "alert, caution",
+    "antonyms": "ignore, mislead",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-32"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 12,
+    "part": 1,
+    "word": "stream",
+    "definition": "to move smoothly and continuously in a large group",
+    "pos": "v.",
+    "example": "Crowds were streaming in and out of it.",
+    "synonyms": "flow, pour",
+    "antonyms": "stop, trickle",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 13,
+    "part": 1,
+    "word": "rule",
+    "definition": "to have power or control over a place or people",
+    "pos": "v.",
+    "example": "The people of Pompeii believed that many gods and goddesses ruled the world.",
+    "synonyms": "govern, control",
+    "antonyms": "obey, follow",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 14,
+    "part": 1,
+    "word": "carry",
+    "definition": "to hold something and move it from one place to another",
+    "pos": "v.",
+    "example": "Tall warriors wore fancy helmets and carried heavy shields.",
+    "synonyms": "hold, bring",
+    "antonyms": "drop, leave",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 15,
+    "part": 1,
+    "word": "chain",
+    "definition": "to fasten or tie someone with a metal rope",
+    "pos": "v.",
+    "example": "Then he saw that the warriors’ feet were chained together, and guards walked with them.",
+    "synonyms": "bind, tie",
+    "antonyms": "free, release",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 16,
+    "part": 1,
+    "word": "force",
+    "definition": "to make someone do something they do not want to do",
+    "pos": "v.",
+    "example": "They were forced to fight each other or wild animals like lions or bears.",
+    "synonyms": "compel, make",
+    "antonyms": "allow, let",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 17,
+    "part": 1,
+    "word": "cheer",
+    "definition": "to shout loudly to show happiness or support",
+    "pos": "v.",
+    "example": "Men and women cheered as the gladiators marched inside.",
+    "synonyms": "applaud, shout",
+    "antonyms": "boo, quiet",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 18,
+    "part": 1,
+    "word": "stare",
+    "definition": "to look at something for a long time with wide open eyes",
+    "pos": "v.",
+    "example": "Jack just stared at her.",
+    "synonyms": "gaze, watch",
+    "antonyms": "glance, blink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 19,
+    "part": 1,
+    "word": "whisper",
+    "definition": "to speak very quietly using your breath",
+    "pos": "v.",
+    "example": "“Because the end is near,” she whispered hoarsely.",
+    "synonyms": "murmur, mumble",
+    "antonyms": "shout, yell",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-1"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 20,
+    "part": 1,
+    "word": "shake",
+    "definition": "to move your head from side to side to say no",
+    "pos": "v.",
+    "example": "The old woman shook her head sadly. “After today, there will be nothing left in Pompeii,” she said.",
+    "synonyms": "rock, turn",
+    "antonyms": "nod, hold still",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 21,
+    "part": 1,
+    "word": "slip",
+    "definition": "to move smoothly and quietly",
+    "pos": "v.",
+    "example": "They slipped into the main hall.",
+    "synonyms": "slide, sneak",
+    "antonyms": "stay, remain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 22,
+    "part": 1,
+    "word": "trail",
+    "definition": "to walk or move slowly behind someone",
+    "pos": "v.",
+    "example": "Jack trailed behind her.",
+    "synonyms": "follow, shadow",
+    "antonyms": "lead, guide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 23,
+    "part": 1,
+    "word": "cover",
+    "definition": "to spread over the surface of something",
+    "pos": "v.",
+    "example": "The floors were covered with tiny pieces of colored stone.",
+    "synonyms": "hide, overlay",
+    "antonyms": "uncover, expose",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 24,
+    "part": 1,
+    "word": "shelf",
+    "definition": "a flat board used for putting things on",
+    "pos": "n.",
+    "example": "Along the walls of the room were long shelves with rolls of paper on them.",
+    "synonyms": "ledge, board",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 25,
+    "part": 1,
+    "word": "section",
+    "definition": "a part or area of something",
+    "pos": "n.",
+    "example": "He found a section called WRITING.",
+    "synonyms": "part, division",
+    "antonyms": "whole, total",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 26,
+    "part": 2,
+    "word": "rush",
+    "definition": "to move or do something very quickly",
+    "pos": "v.",
+    "example": "He and Annie rushed in and ran over to the shelves.",
+    "synonyms": "hurry, dash",
+    "antonyms": "delay, slow",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 27,
+    "part": 2,
+    "word": "match",
+    "definition": "to look the same or go well with something",
+    "pos": "v.",
+    "example": "The words at the top matched the ones on their paper.",
+    "synonyms": "fit, equal",
+    "antonyms": "differ, clash",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 28,
+    "part": 2,
+    "word": "erupt",
+    "definition": "to explode and send out fire, rocks, and lava",
+    "pos": "v.",
+    "example": "In the middle of the book, he found a picture of a volcano erupting over a town.",
+    "synonyms": "explode, burst",
+    "antonyms": "calm",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 29,
+    "part": 2,
+    "word": "stutter",
+    "definition": "to speak with difficulty, repeating sounds",
+    "pos": "v.",
+    "example": "“V-v-volcano!” stuttered Jack.",
+    "synonyms": "stammer, falter",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 30,
+    "part": 2,
+    "word": "shadow",
+    "definition": "a dark shape made when something blocks light",
+    "pos": "n.",
+    "example": "The shadow on the sundial can hardly be seen at noon.",
+    "synonyms": "shade, darkness",
+    "antonyms": "light, brightness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 31,
+    "part": 2,
+    "word": "tremble",
+    "definition": "to shake slightly because of fear, cold, or earthquakes",
+    "pos": "v.",
+    "example": "The patio stones were trembling.",
+    "synonyms": "shake, shiver",
+    "antonyms": "steady, still",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-45"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 32,
+    "part": 2,
+    "word": "burst",
+    "definition": "to break open or fly out suddenly",
+    "pos": "v.",
+    "example": "Glowing rocks were bursting through the sky above Mount Vesuvius.",
+    "synonyms": "explode, pop",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 33,
+    "part": 2,
+    "word": "disaster",
+    "definition": "a very bad event that causes great damage",
+    "pos": "n.",
+    "example": "“Oh, man,” said Jack. “This is a major disaster!”",
+    "synonyms": "tragedy, catastrophe",
+    "antonyms": "blessing, success",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 34,
+    "part": 2,
+    "word": "vanish",
+    "definition": "to disappear suddenly",
+    "pos": "v.",
+    "example": "The sun vanished as the sky turned smoky gray.",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear, arrive",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 35,
+    "part": 2,
+    "word": "knock",
+    "definition": "to hit something and cause it to move or fall",
+    "pos": "v.",
+    "example": "A blast of heat and dust nearly knocked them over.",
+    "synonyms": "hit, strike",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 36,
+    "part": 2,
+    "word": "collapse",
+    "definition": "to fall down suddenly",
+    "pos": "v.",
+    "example": "Stalls had collapsed. Carts were sliding.",
+    "synonyms": "fall, break",
+    "antonyms": "build, rise",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 37,
+    "part": 2,
+    "word": "crumble",
+    "definition": "to break into small pieces",
+    "pos": "v.",
+    "example": "Its mighty columns had fallen, and its walls were crumbling.",
+    "synonyms": "decay, disintegrate",
+    "antonyms": "fix, unite",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 38,
+    "part": 2,
+    "word": "direction",
+    "definition": "the way that someone or something is moving or pointing",
+    "pos": "n.",
+    "example": "“Head in the direction of Mount Vesuvius!” he said.",
+    "synonyms": "path, route",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-32"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 39,
+    "part": 2,
+    "word": "flee",
+    "definition": "to run away from danger",
+    "pos": "v.",
+    "example": "All the shops were empty. Their owners had fled.",
+    "synonyms": "escape, run",
+    "antonyms": "stay, remain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 40,
+    "part": 2,
+    "word": "choke",
+    "definition": "to have trouble breathing because of smoke or food",
+    "pos": "v.",
+    "example": "Jack choked on the rotten fumes.",
+    "synonyms": "cough, gasp",
+    "antonyms": "breathe",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 41,
+    "part": 2,
+    "word": "cave",
+    "definition": "to fall in or collapse suddenly",
+    "pos": "v.",
+    "example": "“The bridge must have caved in!”",
+    "synonyms": "collapse, fall",
+    "antonyms": "rise, stand",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 42,
+    "part": 2,
+    "word": "drift",
+    "definition": "a large pile of snow or sand blown by the wind",
+    "pos": "n.",
+    "example": "Pumice had piled up in huge drifts, like snow.",
+    "synonyms": "pile, mound",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 43,
+    "part": 2,
+    "word": "trap",
+    "definition": "to catch and keep someone in a place they cannot escape",
+    "pos": "v.",
+    "example": "But he was trapped. “I’m stuck!” cried Annie.",
+    "synonyms": "catch, corner",
+    "antonyms": "free, release",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 44,
+    "part": 2,
+    "word": "daze",
+    "definition": "to confuse someone so they cannot think clearly",
+    "pos": "v.",
+    "example": "He was too tired and dazed.",
+    "synonyms": "confuse, shock",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 45,
+    "part": 2,
+    "word": "charge",
+    "definition": "to run forward quickly and with force",
+    "pos": "v.",
+    "example": "Together, they charged through the olive grove.",
+    "synonyms": "rush, dash",
+    "antonyms": "retreat, stop",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-33"
+      },
+      {
+        "book": 4,
+        "id": "mth4-14"
+      }
+    ]
+  },
+  {
+    "book": 13,
+    "number": 46,
+    "part": 2,
+    "word": "witness",
+    "definition": "to see something happen with your own eyes",
+    "pos": "v.",
+    "example": "“You witnessed a famous event in history.”",
+    "synonyms": "see, watch",
+    "antonyms": "ignore, miss",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 47,
+    "part": 2,
+    "word": "escape",
+    "definition": "to get away from a dangerous place",
+    "pos": "v.",
+    "example": "“But most of the people of Pompeii did escape.”",
+    "synonyms": "flee, run away",
+    "antonyms": "stay, remain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 48,
+    "part": 2,
+    "word": "rescue",
+    "definition": "to save someone or something from danger",
+    "pos": "v.",
+    "example": "“Do you think you’re up to rescuing another ancient story?”",
+    "synonyms": "save, deliver",
+    "antonyms": "endanger, harm",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 49,
+    "part": 2,
+    "word": "adopt",
+    "definition": "to take and use something as one's own",
+    "pos": "v.",
+    "example": "The Romans adopted many of Greece’s heroes and gods and goddesses.",
+    "synonyms": "accept, take in",
+    "antonyms": "reject, refuse",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 13,
+    "number": 50,
+    "part": 2,
+    "word": "explain",
+    "definition": "to make something clear or easy to understand",
+    "pos": "v.",
+    "example": "“But I have a simple explanation.”",
+    "synonyms": "clarify, describe",
+    "antonyms": "confuse, hide",
+    "existing_word_candidates": []
+  }
+]

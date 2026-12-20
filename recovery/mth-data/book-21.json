@@ -1,0 +1,669 @@
+[
+  {
+    "book": 21,
+    "number": 1,
+    "part": 1,
+    "word": "rumble",
+    "definition": "to make a low, heavy, rolling sound",
+    "pos": "v.",
+    "example": "Thunder rumbled in the distance.",
+    "synonyms": "boom, roll",
+    "antonyms": "quieten",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-38"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 2,
+    "part": 1,
+    "word": "charge",
+    "definition": "to rush forward quickly and with energy",
+    "pos": "v.",
+    "example": "She charged into Jack’s room.",
+    "synonyms": "rush, dash",
+    "antonyms": "retreat, back away",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-33"
+      },
+      {
+        "book": 4,
+        "id": "mth4-14"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 3,
+    "part": 1,
+    "word": "peek",
+    "definition": "to look quickly or secretly at something",
+    "pos": "v.",
+    "example": "Then she peeked back in.",
+    "synonyms": "glance, look",
+    "antonyms": "stare",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-38"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 4,
+    "part": 1,
+    "word": "enchantress",
+    "definition": "a woman who uses magic or spells",
+    "pos": "n.",
+    "example": "There was no sign of the enchantress.",
+    "synonyms": "witch, magician",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-45"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 5,
+    "part": 1,
+    "word": "dim",
+    "definition": "not bright or having very little light",
+    "pos": "adj.",
+    "example": "It was hard to see in the dim light.",
+    "synonyms": "dark, faint",
+    "antonyms": "bright, clear",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 6,
+    "part": 1,
+    "word": "scratchy",
+    "definition": "rough and uncomfortable against the skin",
+    "pos": "adj.",
+    "example": "Jack wore scratchy pants and a long-sleeved shirt.",
+    "synonyms": "rough, itchy",
+    "antonyms": "smooth, soft",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 7,
+    "part": 1,
+    "word": "shiver",
+    "definition": "to shake quickly because you are cold or scared",
+    "pos": "v.",
+    "example": "“There,” whispered Annie with a shiver.",
+    "synonyms": "shake, tremble",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-36"
+      },
+      {
+        "book": 5,
+        "id": "mth5-8"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 8,
+    "part": 1,
+    "word": "rag",
+    "definition": "a piece of old, torn cloth",
+    "pos": "n.",
+    "example": "His blue uniform was in rags, too.",
+    "synonyms": "scrap, cloth",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 9,
+    "part": 1,
+    "word": "bandage",
+    "definition": "a strip of cloth used to wrap and protect an injury",
+    "pos": "n.",
+    "example": "His head was bandaged.",
+    "synonyms": "dressing, wrap",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-35"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 10,
+    "part": 1,
+    "word": "weary",
+    "definition": "very tired after hard work or trouble",
+    "pos": "adj.",
+    "example": "They all looked sad and weary.",
+    "synonyms": "tired, exhausted",
+    "antonyms": "energetic, fresh",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 11,
+    "part": 1,
+    "word": "volunteer",
+    "definition": "to offer to do a job without getting paid",
+    "pos": "v.",
+    "example": "“We’d like to volunteer as nurses.”",
+    "synonyms": "offer, serve",
+    "antonyms": "force, refuse",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 12,
+    "part": 1,
+    "word": "bead",
+    "definition": "to form small, round drops of liquid like sweat",
+    "pos": "v.",
+    "example": "Her face was red and beaded with sweat.",
+    "synonyms": "drop, sweat",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 13,
+    "part": 1,
+    "word": "ladle",
+    "definition": "a large, deep spoon used to scoop water or soup",
+    "pos": "n.",
+    "example": "Next to it was a ladle and a bucket filled with water.",
+    "synonyms": "dipper, scoop",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 14,
+    "part": 1,
+    "word": "sorrow",
+    "definition": "a feeling of deep sadness",
+    "pos": "n.",
+    "example": "Lessen sorrow and give hope.",
+    "synonyms": "sadness, grief",
+    "antonyms": "joy, happiness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 15,
+    "part": 1,
+    "word": "clumsy",
+    "definition": "moving in an awkward or ungraceful way",
+    "pos": "adj.",
+    "example": "Hurrying clumsily after Annie, he tried to smile.",
+    "synonyms": "awkward, ungraceful",
+    "antonyms": "graceful, smooth",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 16,
+    "part": 1,
+    "word": "stuffy",
+    "definition": "hot and having no fresh air",
+    "pos": "adj.",
+    "example": "The tent was hot and stuffy.",
+    "synonyms": "close, airless",
+    "antonyms": "airy, fresh",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 17,
+    "part": 1,
+    "word": "moan",
+    "definition": "to make a long, low sound of pain or sadness",
+    "pos": "v.",
+    "example": "Others begged for water or just moaned.",
+    "synonyms": "groan, cry",
+    "antonyms": "laugh, cheer",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 18,
+    "part": 1,
+    "word": "elderly",
+    "definition": "looking old or advanced in years",
+    "pos": "adj.",
+    "example": "He was an elderly, silver-haired black man.",
+    "synonyms": "old, aged",
+    "antonyms": "young, youthful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 19,
+    "part": 1,
+    "word": "slave",
+    "definition": "a person who is owned by another person and forced to work",
+    "pos": "n.",
+    "example": "“All of us in this tent were once slaves,” the man said.",
+    "synonyms": "servant, captive",
+    "antonyms": "free person, master",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 20,
+    "part": 1,
+    "word": "principal",
+    "definition": "the leader or head of a school",
+    "pos": "n.",
+    "example": "They’ll be senators and generals and teachers and principals.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 21,
+    "part": 1,
+    "word": "ambulance",
+    "definition": "a special vehicle used to carry sick or hurt people to a hospital",
+    "pos": "n.",
+    "example": "She drove a horse-drawn “ambulance” right onto the battlefield to help save wounded soldiers.",
+    "synonyms": "wagon, van",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 22,
+    "part": 1,
+    "word": "stretcher",
+    "definition": "a long piece of strong cloth used for carrying a hurt person",
+    "pos": "n.",
+    "example": "Nurses, both men and women, were putting the wounded men on stretchers.",
+    "synonyms": "cot, litter",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 23,
+    "part": 1,
+    "word": "plain",
+    "definition": "simple and not decorated or beautiful",
+    "pos": "adj.",
+    "example": "She had a plain, serious face and dark hair pulled back in a bun.",
+    "synonyms": "simple, basic",
+    "antonyms": "fancy, beautiful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 24,
+    "part": 1,
+    "word": "admit",
+    "definition": "to agree or say that something is true",
+    "pos": "v.",
+    "example": "Jack didn’t want to admit he was afraid.",
+    "synonyms": "confess, accept",
+    "antonyms": "deny, hide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 25,
+    "part": 1,
+    "word": "rein",
+    "definition": "a long leather strap used to guide and control a horse",
+    "pos": "n.",
+    "example": "She snapped the reins.",
+    "synonyms": "strap, line",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 26,
+    "part": 2,
+    "word": "cannon",
+    "definition": "a very large, heavy gun that shoots big metal balls",
+    "pos": "n.",
+    "example": "The boom of cannons grew louder and louder.",
+    "synonyms": "gun, artillery",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 27,
+    "part": 2,
+    "word": "musket",
+    "definition": "a long, old-fashioned gun used by soldiers long ago",
+    "pos": "n.",
+    "example": "Jack remembered that muskets were long, old- fashioned guns.",
+    "synonyms": "rifle, gun",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 28,
+    "part": 2,
+    "word": "explode",
+    "definition": "to burst open with a very loud noise and flashes of light",
+    "pos": "v.",
+    "example": "The ground exploded over and over in flashes of light.",
+    "synonyms": "burst, blow up",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 29,
+    "part": 2,
+    "word": "ditch",
+    "definition": "a long, narrow hole cut into the ground",
+    "pos": "n.",
+    "example": "Long ditches were also cut through the fields.",
+    "synonyms": "trench, channel",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 30,
+    "part": 2,
+    "word": "panic",
+    "definition": "a sudden, strong feeling of fear that makes you stop thinking clearly",
+    "pos": "n.",
+    "example": "Jack felt a rush of panic.",
+    "synonyms": "fear, scare",
+    "antonyms": "calm, peace",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-35"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 31,
+    "part": 2,
+    "word": "wobbly",
+    "definition": "shaking from side to side and not steady",
+    "pos": "adj.",
+    "example": "Jack’s legs felt wobbly as he followed Annie to the creek.",
+    "synonyms": "shaky, unsteady",
+    "antonyms": "steady, stable",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-43"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 32,
+    "part": 2,
+    "word": "canteen",
+    "definition": "a small container used for carrying drinking water",
+    "pos": "n.",
+    "example": "Clara handed Jack and Annie each a canteen.",
+    "synonyms": "bottle, flask",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 33,
+    "part": 2,
+    "word": "limp",
+    "definition": "to walk with difficulty because one leg or foot hurts",
+    "pos": "v.",
+    "example": "She pointed to a man limping toward them and waving his arms.",
+    "synonyms": "hobble",
+    "antonyms": "run smoothly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 34,
+    "part": 2,
+    "word": "courage",
+    "definition": "bravery or having no fear in a dangerous situation",
+    "pos": "n.",
+    "example": "“I have seen courage and kindness on both sides of this war.”",
+    "synonyms": "bravery, boldness",
+    "antonyms": "fear, cowardice",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 35,
+    "part": 2,
+    "word": "enemy",
+    "definition": "a person or a group that fights against another side in a war",
+    "pos": "n.",
+    "example": "“Sometimes men are simply too sick and tired to be enemies anymore,” she said.",
+    "synonyms": "foe, opponent",
+    "antonyms": "friend, ally",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 36,
+    "part": 2,
+    "word": "fever",
+    "definition": "a high body temperature when a person is sick",
+    "pos": "n.",
+    "example": "“The other boy also has a high fever.”",
+    "synonyms": "heat, sickness",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 37,
+    "part": 2,
+    "word": "dampen",
+    "definition": "to make something slightly wet with water",
+    "pos": "v.",
+    "example": "Clara dampened two clean cloths with water from Jack’s canteen.",
+    "synonyms": "moisten, wet",
+    "antonyms": "dry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 38,
+    "part": 2,
+    "word": "alike",
+    "definition": "very similar or almost the same",
+    "pos": "adj.",
+    "example": "The two seemed far more alike than different.",
+    "synonyms": "similar, same",
+    "antonyms": "different, unlike",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 39,
+    "part": 2,
+    "word": "nightmare",
+    "definition": "a very scary or bad dream during sleep",
+    "pos": "n.",
+    "example": "The drummer boy was still asleep, but he was waving his arms as if he were having a nightmare.",
+    "synonyms": "bad dream",
+    "antonyms": "good dream",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 40,
+    "part": 2,
+    "word": "frantic",
+    "definition": "wild with fear, worry, or pain",
+    "pos": "adj.",
+    "example": "“No! No!” the boy said. He sounded frantic.",
+    "synonyms": "wild, worried",
+    "antonyms": "calm, peaceful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 41,
+    "part": 2,
+    "word": "horizon",
+    "definition": "the line where the sky seems to meet the land or sea",
+    "pos": "n.",
+    "example": "Bright lights flashed against the dark blue horizon— cannon shells exploding.",
+    "synonyms": "skyline, boundary",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 42,
+    "part": 2,
+    "word": "vanish",
+    "definition": "to disappear suddenly from sight",
+    "pos": "v.",
+    "example": "A whole world can vanish in that flash—all a young man’s joys and sorrows, all his memories.",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear, arrive",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 43,
+    "part": 2,
+    "word": "misery",
+    "definition": "a feeling of great unhappiness or pain",
+    "pos": "n.",
+    "example": "It’s about misery and terrible pain and sadness.",
+    "synonyms": "sadness, suffering",
+    "antonyms": "joy, happiness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 44,
+    "part": 2,
+    "word": "homesick",
+    "definition": "sad because you are away from your home and family",
+    "pos": "adj.",
+    "example": "Annie sounded tired and homesick.",
+    "synonyms": "lonely",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 45,
+    "part": 2,
+    "word": "cease",
+    "definition": "to stop happening or existing",
+    "pos": "v.",
+    "example": "Wishing for the war to cease…",
+    "synonyms": "stop, end",
+    "antonyms": "start, continue",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 46,
+    "part": 2,
+    "word": "comfortable",
+    "definition": "providing physical ease and relaxation",
+    "pos": "adj.",
+    "example": "They were wearing their own comfortable clothes again.",
+    "synonyms": "cozy, pleasant",
+    "antonyms": "uncomfortable, painful",
+    "pos_source": "inferred from source example; PDF omits POS",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 47,
+    "part": 2,
+    "word": "weird",
+    "definition": "very strange or unusual",
+    "pos": "adj.",
+    "example": "But you know what’s weird about getting that list? We couldn’t just have taken it home when we first got it.",
+    "synonyms": "strange, odd",
+    "antonyms": "normal, common",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 48,
+    "part": 2,
+    "word": "dash",
+    "definition": "to run or move very quickly",
+    "pos": "v.",
+    "example": "They ran to their porch and dashed into their dry, cozy house.",
+    "synonyms": "rush, run",
+    "antonyms": "walk, crawl",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-30"
+      }
+    ]
+  },
+  {
+    "book": 21,
+    "number": 49,
+    "part": 2,
+    "word": "puzzled",
+    "definition": "confused because you do not understand something",
+    "pos": "adj.",
+    "example": "“Well, we’re—we’re glad to see you, too,” their dad said, sounding a little puzzled.",
+    "synonyms": "confused, lost",
+    "antonyms": "clear, certain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 21,
+    "number": 50,
+    "part": 2,
+    "word": "whoop",
+    "definition": "to shout loudly because you are happy or excited",
+    "pos": "v.",
+    "example": "Jack and Annie whooped with joy.",
+    "synonyms": "cheer, shout",
+    "antonyms": "whisper",
+    "existing_word_candidates": []
+  }
+]

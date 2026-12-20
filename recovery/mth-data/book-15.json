@@ -1,0 +1,683 @@
+[
+  {
+    "book": 15,
+    "number": 1,
+    "part": 1,
+    "word": "raid",
+    "definition": "to attack a place suddenly to steal things",
+    "pos": "v.",
+    "example": "Morgan le Fay had told him that it was a very dangerous time, with Vikings raiding the coasts.",
+    "synonyms": "attack, invade",
+    "antonyms": "defend, protect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 2,
+    "part": 1,
+    "word": "whisper",
+    "definition": "a very quiet speaking voice",
+    "pos": "n.",
+    "example": "“You awake?” came a whisper.",
+    "synonyms": "murmur, sigh",
+    "antonyms": "shout, yell",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-1"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 3,
+    "part": 1,
+    "word": "dangle",
+    "definition": "to hang down loosely and swing",
+    "pos": "v.",
+    "example": "The rope ladder from the magic tree house dangled in front of them.",
+    "synonyms": "hang, swing",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 4,
+    "part": 1,
+    "word": "scroll",
+    "definition": "a long roll of paper or leather used for writing",
+    "pos": "n.",
+    "example": "At her feet were the scroll they’d brought back from Roman times and the bamboo book from ancient China.",
+    "synonyms": "roll, document",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-30"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 5,
+    "part": 1,
+    "word": "ancient",
+    "definition": "from a long, long time ago in history",
+    "pos": "adj.",
+    "example": "“Here’s the ancient story you must find today,” she said.",
+    "synonyms": "old, antique",
+    "antonyms": "modern, new",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-14"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 6,
+    "part": 1,
+    "word": "vanish",
+    "definition": "to disappear completely and suddenly",
+    "pos": "v.",
+    "example": "The early Middle Ages were ... “Dark Ages” because learning and culture nearly vanished throughout Europe.",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear, emerge",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 7,
+    "part": 1,
+    "word": "scholar",
+    "definition": "a clever person who studies a lot and knows a lot",
+    "pos": "n.",
+    "example": "Scholars today praise the brave Irish monks who helped keep Western civilization alive.",
+    "synonyms": "expert, student",
+    "antonyms": "ignoramus, dunce",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 8,
+    "part": 1,
+    "word": "praise",
+    "definition": "to say good things about someone's great work",
+    "pos": "v.",
+    "example": "Scholars today praise the brave Irish monks who helped keep Western civilization alive.",
+    "synonyms": "compliment, admire",
+    "antonyms": "criticize, blame",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 9,
+    "part": 1,
+    "word": "peer",
+    "definition": "to look closely at something to see it better",
+    "pos": "v.",
+    "example": "Annie was peering over the edge. Jack looked, too.",
+    "synonyms": "stare, gaze",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-5"
+      },
+      {
+        "book": 3,
+        "id": "mth3-31"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 10,
+    "part": 1,
+    "word": "slippery",
+    "definition": "smooth and wet, making it easy to slide or fall",
+    "pos": "adj.",
+    "example": "“Wait, Annie!” said Jack. “They might be slippery.”",
+    "synonyms": "slick, greasy",
+    "antonyms": "rough, dry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 11,
+    "part": 1,
+    "word": "invader",
+    "definition": "someone who enters a country by force to attack it",
+    "pos": "n.",
+    "example": "“Aha!” boomed a deep, jolly voice. “It’s another little invader!”",
+    "synonyms": "attacker, raider",
+    "antonyms": "defender, guardian",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 12,
+    "part": 1,
+    "word": "stammer",
+    "definition": "to speak with trouble, repeating sounds because of fear",
+    "pos": "v.",
+    "example": "“We—we come in peace,” stammered Jack.",
+    "synonyms": "stutter, stumble",
+    "antonyms": "speak smoothly, flow",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-11"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 13,
+    "part": 1,
+    "word": "twinkle",
+    "definition": "to shine with a quick, flashing light",
+    "pos": "v.",
+    "example": "The man’s blue eyes twinkled.",
+    "synonyms": "sparkle, gleam",
+    "antonyms": "dull, fade",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 14,
+    "part": 1,
+    "word": "puzzled",
+    "definition": "confused because you do not understand something",
+    "pos": "adj.",
+    "example": "The man looked puzzled. “Not many boats can come ashore at this dark, early hour.”",
+    "synonyms": "confused, lost",
+    "antonyms": "certain, clear",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 15,
+    "part": 1,
+    "word": "coast",
+    "definition": "the area of land that is next to the ocean",
+    "pos": "n.",
+    "example": "“You’re on an island off the coast of Ireland,” the man said.",
+    "synonyms": "shore, beach",
+    "antonyms": "inland, center",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 16,
+    "part": 1,
+    "word": "entrance",
+    "definition": "a door, gate, or opening where you can go in",
+    "pos": "n.",
+    "example": "He led them to the entrance of the first hut.",
+    "synonyms": "doorway, gate",
+    "antonyms": "exit, departure",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 17,
+    "part": 1,
+    "word": "quarter",
+    "definition": "a place where people live or sleep",
+    "pos": "n.",
+    "example": "“There are our sleeping quarters,” he said.",
+    "synonyms": "room, housing",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 18,
+    "part": 1,
+    "word": "cobble",
+    "definition": "to make or mend shoes by hand",
+    "pos": "v.",
+    "example": "“In here, we cobble our sandals.”",
+    "synonyms": "make, repair",
+    "antonyms": "break, destroy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 19,
+    "part": 1,
+    "word": "glow",
+    "definition": "to produce a soft, warm, and gentle light",
+    "pos": "v.",
+    "example": "It glowed with the golden light of many candles.",
+    "synonyms": "shine, beam",
+    "antonyms": "darken, dim",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-33"
+      },
+      {
+        "book": 5,
+        "id": "mth5-3"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 20,
+    "part": 1,
+    "word": "myth",
+    "definition": "an ancient, traditional story about gods or heroes",
+    "pos": "n.",
+    "example": "“We record Christian stories as well as the old myths of Ireland.”",
+    "synonyms": "legend, tale",
+    "antonyms": "fact, truth",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 21,
+    "part": 1,
+    "word": "complete",
+    "definition": "to finish making or doing something",
+    "pos": "v.",
+    "example": "“Indeed,” said Brother Patrick. “But alas, Brother Michael has not yet completed his work.”",
+    "synonyms": "finish, conclude",
+    "antonyms": "start, begin",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-43"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 22,
+    "part": 1,
+    "word": "inspire",
+    "definition": "to give someone a great idea or a feeling to do something",
+    "pos": "v.",
+    "example": "“It is such sights as this that inspire our bookmaking,” he said.",
+    "synonyms": "encourage, motivate",
+    "antonyms": "discourage, depress",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 23,
+    "part": 1,
+    "word": "instant",
+    "definition": "a very short moment of time",
+    "pos": "n.",
+    "example": "“Everything can change in an instant.”",
+    "synonyms": "moment, flash",
+    "antonyms": "eternity, age",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 24,
+    "part": 1,
+    "word": "clutch",
+    "definition": "to hold something tightly with your hands",
+    "pos": "v.",
+    "example": "Clutching the rope, she started down the steps.",
+    "synonyms": "grip, grasp",
+    "antonyms": "release, drop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 25,
+    "part": 1,
+    "word": "blaze",
+    "definition": "to shine or burn very brightly",
+    "pos": "v.",
+    "example": "... their bright sails were filled with wind and their serpent prows blazed in the new sunlight.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 26,
+    "part": 2,
+    "word": "scramble",
+    "definition": "to move or climb quickly using your hands and feet",
+    "pos": "v.",
+    "example": "“I’ll come, too!” cried Annie. She scrambled out of the tree house.",
+    "synonyms": "rush, hurry",
+    "antonyms": "dawdle, lag",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-20"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 27,
+    "part": 2,
+    "word": "blanket",
+    "definition": "to cover a whole area completely with a thick layer",
+    "pos": "v.",
+    "example": "The fog blanketed the whole island.",
+    "synonyms": "cover, hide",
+    "antonyms": "uncover, reveal",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 28,
+    "part": 2,
+    "word": "haste",
+    "definition": "a fast speed in doing something because of an emergency",
+    "pos": "n.",
+    "example": "“Make haste!” he said to the other monks. “Gather the books and hide.”",
+    "synonyms": "hurry, rush",
+    "antonyms": "delay, slowness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 29,
+    "part": 2,
+    "word": "certain",
+    "definition": "completely sure about something",
+    "pos": "adj.",
+    "example": "“You can come with us. But I am not certain you will be safe.”",
+    "synonyms": "sure, confident",
+    "antonyms": "unsure, doubtful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 30,
+    "part": 2,
+    "word": "hobble",
+    "definition": "to walk with difficulty or uneven steps because of injury or old age",
+    "pos": "v.",
+    "example": "It was Brother Michael. He hobbled over to them, holding out his book of Irish tales.",
+    "synonyms": "limp, shuffle",
+    "antonyms": "stride, run",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 31,
+    "part": 2,
+    "word": "screech",
+    "definition": "to make a high, loud, and sharp cry",
+    "pos": "v.",
+    "example": "At the rocks, the sea gulls still screeched.",
+    "synonyms": "scream, shriek",
+    "antonyms": "whisper, murmur",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 32,
+    "part": 2,
+    "word": "bump",
+    "definition": "to hit against something softly by accident",
+    "pos": "v.",
+    "example": "She slipped and fell forward, bumping into Jack.",
+    "synonyms": "knock, collide",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-48"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 33,
+    "part": 2,
+    "word": "jagged",
+    "definition": "having rough, sharp points on the edges",
+    "pos": "adj.",
+    "example": "Each ship had been tied to a tall jagged rock.",
+    "synonyms": "sharp, pointed",
+    "antonyms": "smooth, flat",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 34,
+    "part": 2,
+    "word": "desert",
+    "definition": "to leave a place empty without any people",
+    "pos": "v.",
+    "example": "They seemed deserted as they bobbed in the shallow waves.",
+    "synonyms": "abandon, leave",
+    "antonyms": "stay, occupy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 35,
+    "part": 2,
+    "word": "jerk",
+    "definition": "to move with a sudden, sharp tug or pull",
+    "pos": "v.",
+    "example": "The ship jerked forward. Jack looked at the shore.",
+    "synonyms": "twitch, yank",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 36,
+    "part": 2,
+    "word": "store",
+    "definition": "to keep things in a safe place for future use",
+    "pos": "v.",
+    "example": "Rowers sat on boxes that stored their belongings.",
+    "synonyms": "keep, save",
+    "antonyms": "spend, waste",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 37,
+    "part": 2,
+    "word": "nuts",
+    "definition": "crazy or very foolish",
+    "pos": "adj.",
+    "example": "“Are you nuts?” said Jack.",
+    "synonyms": "crazy, mad",
+    "antonyms": "sane, wise",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 38,
+    "part": 2,
+    "word": "groan",
+    "definition": "to make a deep, sad sound because of pain or despair",
+    "pos": "v.",
+    "example": "Jack groaned. Then he dragged an oar to the box across from Annie.",
+    "synonyms": "moan, sigh",
+    "antonyms": "laugh, cheer",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-3"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 39,
+    "part": 2,
+    "word": "current",
+    "definition": "a strong movement of water flowing in one direction",
+    "pos": "n.",
+    "example": "But the current was so strong that the oar was ripped from his hands.",
+    "synonyms": "flow, stream",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 40,
+    "part": 2,
+    "word": "gush",
+    "definition": "a sudden, large pouring out of liquid",
+    "pos": "n.",
+    "example": "The sky was black. A gush of seawater poured over the side of the ship!",
+    "synonyms": "rush, flood",
+    "antonyms": "trickle, drip",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 41,
+    "part": 2,
+    "word": "glide",
+    "definition": "to move smoothly and quietly without any effort",
+    "pos": "v.",
+    "example": "The great serpent glided closer to the ship.",
+    "synonyms": "slide, coast",
+    "antonyms": "stumble, rush",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-10"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 42,
+    "part": 2,
+    "word": "press",
+    "definition": "to push firmly against something",
+    "pos": "v.",
+    "example": "The great serpent was pressing its long neck against the back of the ship, pushing it toward the shore.",
+    "synonyms": "push, squeeze",
+    "antonyms": "pull, release",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 43,
+    "part": 2,
+    "word": "glitter",
+    "definition": "to shine with many tiny, bright flashes of light",
+    "pos": "v.",
+    "example": "Its scales glittered pink and green in the sunlight.",
+    "synonyms": "sparkle, shine",
+    "antonyms": "dull, fade",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-15"
+      }
+    ]
+  },
+  {
+    "book": 15,
+    "number": 44,
+    "part": 2,
+    "word": "rear",
+    "definition": "to rise up high on the back legs or long body",
+    "pos": "v.",
+    "example": "The great serpent was rearing its long neck into the air.",
+    "synonyms": "rise, lift",
+    "antonyms": "drop, fall",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 45,
+    "part": 2,
+    "word": "stare",
+    "definition": "to look at something for a long time with wide eyes",
+    "pos": "v.",
+    "example": "Two Vikings were staring down at them!",
+    "synonyms": "gaze, peer",
+    "antonyms": "glance, blink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 46,
+    "part": 2,
+    "word": "sparkle",
+    "definition": "to shine brightly with flashes of light like diamonds",
+    "pos": "v.",
+    "example": "She ran her hand over the sparkling cover.",
+    "synonyms": "twinkle, glitter",
+    "antonyms": "darken, dim",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 47,
+    "part": 2,
+    "word": "settle",
+    "definition": "to move to a new place and make it your permanent home",
+    "pos": "v.",
+    "example": "In fact, once the Vikings settled down, they became more than just a warrior people.",
+    "synonyms": "stay, live",
+    "antonyms": "move, leave",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 48,
+    "part": 2,
+    "word": "warrior",
+    "definition": "a brave soldier or fighter who goes to battle",
+    "pos": "n.",
+    "example": "In fact, once the Vikings settled down, they became more than just a warrior people.",
+    "synonyms": "soldier, fighter",
+    "antonyms": "pacifist, civilian",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 49,
+    "part": 2,
+    "word": "courage",
+    "definition": "the brave feeling that helps you face danger without fear",
+    "pos": "n.",
+    "example": "“Thank you also for your great courage,” Morgan said.",
+    "synonyms": "bravery, boldness",
+    "antonyms": "fear, cowardice",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 15,
+    "number": 50,
+    "part": 2,
+    "word": "thrill",
+    "definition": "to feel very excited and happy about something",
+    "pos": "v.",
+    "example": "Jack was thrilled. He had always wanted to go to ancient Greece.",
+    "synonyms": "excite, delight",
+    "antonyms": "bore, disappoint",
+    "existing_word_candidates": []
+  }
+]

@@ -1,0 +1,669 @@
+[
+  {
+    "book": 17,
+    "number": 1,
+    "part": 1,
+    "word": "tap",
+    "definition": "to hit something lightly and quickly",
+    "pos": "v.",
+    "example": "The rain tapped hard on his window pane.",
+    "synonyms": "hit, knock",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 2,
+    "part": 1,
+    "word": "nut",
+    "definition": "crazy or silly",
+    "pos": "adj.",
+    "example": "“You’re nuts,” said Jack.",
+    "synonyms": "crazy, mad",
+    "antonyms": "wise, smart",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 3,
+    "part": 1,
+    "word": "glisten",
+    "definition": "to shine with a soft light",
+    "pos": "v.",
+    "example": "The wet ground glistened in the beam of the flashlight.",
+    "synonyms": "shine, sparkle",
+    "antonyms": "fade, dim",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 4,
+    "part": 1,
+    "word": "shiver",
+    "definition": "to shake slightly because of cold or fear",
+    "pos": "v.",
+    "example": "Jack shivered. He wiped raindrops off his glasses.",
+    "synonyms": "shake, tremble",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-36"
+      },
+      {
+        "book": 5,
+        "id": "mth5-8"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 5,
+    "part": 1,
+    "word": "whimper",
+    "definition": "to make a low, crying sound from fear or pain",
+    "pos": "v.",
+    "example": "The little dog whimpered.",
+    "synonyms": "cry, whine",
+    "antonyms": "shout, bark",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 6,
+    "part": 1,
+    "word": "glitter",
+    "definition": "to shine brightly with lots of small flashes of light",
+    "pos": "v.",
+    "example": "The moonless sky glittered with stars.",
+    "synonyms": "shine, sparkle",
+    "antonyms": "darken",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-15"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 7,
+    "part": 1,
+    "word": "lap",
+    "definition": "to wash against something with a gentle sound",
+    "pos": "v.",
+    "example": "There was a soft wind and the sound of water lapping.",
+    "synonyms": "wash, splash",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 8,
+    "part": 1,
+    "word": "voyage",
+    "definition": "a long trip across the ocean by ship",
+    "pos": "n.",
+    "example": "Late at night, on April 14, 1912, an English ocean liner was making her first voyage across the Atlantic Ocean.",
+    "synonyms": "trip, journey",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 9,
+    "part": 1,
+    "word": "loom",
+    "definition": "to appear as a large, scary shape",
+    "pos": "v.",
+    "example": "Jack and Annie turned back to the window—just in time to see a huge iceberg looming out of the sea.",
+    "synonyms": "appear, emerge",
+    "antonyms": "hide, vanish",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-7"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 10,
+    "part": 1,
+    "word": "scrape",
+    "definition": "to rub hard against a rough surface",
+    "pos": "v.",
+    "example": "The ship was scraping against the mountain of ice.",
+    "synonyms": "rub, scratch",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 11,
+    "part": 1,
+    "word": "gush",
+    "definition": "to flow out quickly and in large amounts",
+    "pos": "v.",
+    "example": "Suddenly, steam gushed out of the ship’s smokestacks.",
+    "synonyms": "flow, pour",
+    "antonyms": "trickle, stop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 12,
+    "part": 1,
+    "word": "disappear",
+    "definition": "to go out of sight and become impossible to see",
+    "pos": "v.",
+    "example": "Holding Teddy, she disappeared down a small stairway.",
+    "synonyms": "vanish, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-1"
+      },
+      {
+        "book": 5,
+        "id": "mth5-1"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 13,
+    "part": 1,
+    "word": "peek",
+    "definition": "to look quickly or secretly at something",
+    "pos": "v.",
+    "example": "Near the end of the deck, they peeked through another round window.",
+    "synonyms": "look, glance",
+    "antonyms": "stare",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-38"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 14,
+    "part": 1,
+    "word": "signal",
+    "definition": "a sound, light, or sign that sends a message",
+    "pos": "n.",
+    "example": "An SOS is the international distress signal in Morse code.",
+    "synonyms": "sign, alert",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 15,
+    "part": 1,
+    "word": "trace",
+    "definition": "to follow a line or path with a finger",
+    "pos": "v.",
+    "example": "He traced a path with his finger.",
+    "synonyms": "follow, draw",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 16,
+    "part": 1,
+    "word": "glossy",
+    "definition": "smooth and shiny",
+    "pos": "adj.",
+    "example": "It was made of dark, glossy wood.",
+    "synonyms": "shiny, bright",
+    "antonyms": "dull, dark",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 17,
+    "part": 1,
+    "word": "slant",
+    "definition": "to lean or tilt to one side",
+    "pos": "v.",
+    "example": "“Hey, look,” said Annie. “The floor’s slanting down.”",
+    "synonyms": "tilt, lean",
+    "antonyms": "stay straight",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-14"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 18,
+    "part": 1,
+    "word": "stumble",
+    "definition": "to hit your foot on something and almost fall while walking",
+    "pos": "v.",
+    "example": "Men and women stumbled out of their rooms.",
+    "synonyms": "trip, slip",
+    "antonyms": "walk smoothly",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-41"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 19,
+    "part": 1,
+    "word": "plain",
+    "definition": "simple and not decorated",
+    "pos": "adj.",
+    "example": "They mostly wore plain, dark coats.",
+    "synonyms": "simple, basic",
+    "antonyms": "fancy, colorful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 20,
+    "part": 1,
+    "word": "slosh",
+    "definition": "to move around noisily inside a space like a liquid",
+    "pos": "v.",
+    "example": "The floor was really slanting down here, and water sloshed at the end of a hallway.",
+    "synonyms": "splash, flow",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 21,
+    "part": 1,
+    "word": "emergency",
+    "definition": "a serious situation that needs quick action",
+    "pos": "n.",
+    "example": "“Come out!” Annie shouted. “It’s an emergency!”",
+    "synonyms": "crisis, danger",
+    "antonyms": "safety, peace",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 22,
+    "part": 1,
+    "word": "confuse",
+    "definition": "to make someone unable to think clearly",
+    "pos": "v.",
+    "example": "Lucy looked confused.",
+    "synonyms": "mix up, puzzle",
+    "antonyms": "clear up, explain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 23,
+    "part": 1,
+    "word": "extra",
+    "definition": "more than what is usual or expected",
+    "pos": "adj.",
+    "example": "Jack didn’t feel any extra weight in his knapsack.",
+    "synonyms": "additional, spare",
+    "antonyms": "less, missing",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 24,
+    "part": 1,
+    "word": "pocket",
+    "definition": "a small bag sewn into clothes to hold things",
+    "pos": "n.",
+    "example": "When Lucy came out, Jack saw her slip something into her coat pocket.",
+    "synonyms": "pouch, bag",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 25,
+    "part": 1,
+    "word": "brush",
+    "definition": "to touch something lightly while moving past",
+    "pos": "v.",
+    "example": "Suddenly, he felt freezing water brush against his shoes.",
+    "synonyms": "touch, graze",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 26,
+    "part": 2,
+    "word": "creep",
+    "definition": "to move slowly and quietly close to the ground",
+    "pos": "v.",
+    "example": "The water was creeping up the stairs, step by step.",
+    "synonyms": "crawl, sneak",
+    "antonyms": "rush, dash",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-0"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 27,
+    "part": 2,
+    "word": "rescue",
+    "definition": "to save someone from a dangerous situation",
+    "pos": "v.",
+    "example": "“... There’s plenty of time for everyone on board to be rescued.”",
+    "synonyms": "save, help",
+    "antonyms": "hurt, abandon",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 28,
+    "part": 2,
+    "word": "soothe",
+    "definition": "to make someone feel calm and less worried",
+    "pos": "v.",
+    "example": "“Indeed. Many ships are on their way right now,” another man said in a soothing voice.",
+    "synonyms": "calm, quiet",
+    "antonyms": "upset, scare",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 29,
+    "part": 2,
+    "word": "troop",
+    "definition": "to walk together in a group",
+    "pos": "v.",
+    "example": "They came to the end and trooped up the grand staircase.",
+    "synonyms": "march, walk",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 30,
+    "part": 2,
+    "word": "streak",
+    "definition": "to move very fast in a bright line of light",
+    "pos": "v.",
+    "example": "With a hiss and rush of light, a rocket streaked into the sky.",
+    "synonyms": "flash, fly",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 31,
+    "part": 2,
+    "word": "solid",
+    "definition": "hard, strong, and safe",
+    "pos": "adj.",
+    "example": "Jack understood. The brightly lit Titanic seemed so solid and safe compared to the little lifeboat.",
+    "synonyms": "strong, firm",
+    "antonyms": "weak, soft",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 32,
+    "part": 2,
+    "word": "danger",
+    "definition": "something that can hurt or destroy you",
+    "pos": "n.",
+    "example": "“Lucy, we’re telling the truth,” said Jack. “You and William are in great danger.”",
+    "synonyms": "risk, peril",
+    "antonyms": "safety, security",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 33,
+    "part": 2,
+    "word": "voyage",
+    "definition": "a long trip across the ocean by ship",
+    "pos": "n.",
+    "example": "We carried it on the voyage for good luck.",
+    "synonyms": "trip, journey",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 34,
+    "part": 2,
+    "word": "toss",
+    "definition": "to throw something lightly or suddenly",
+    "pos": "v.",
+    "example": "And he tossed Annie into the lifeboat.",
+    "synonyms": "throw, fling",
+    "antonyms": "catch",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 35,
+    "part": 2,
+    "word": "jerk",
+    "definition": "to move with a sharp, sudden pull",
+    "pos": "v.",
+    "example": "The lifeboat jerked. It started creaking down toward the dark, cold sea.",
+    "synonyms": "twist, snap",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 36,
+    "part": 2,
+    "word": "even",
+    "definition": "at the same level or line as something else",
+    "pos": "adj.",
+    "example": "The lifeboat came even with the ship.",
+    "synonyms": "level, flat",
+    "antonyms": "uneven, slanted",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 37,
+    "part": 2,
+    "word": "dip",
+    "definition": "to move down quickly into a lower position",
+    "pos": "v.",
+    "example": "Suddenly, the front of the ship dipped down into the sea.",
+    "synonyms": "sink, drop",
+    "antonyms": "rise, climb",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 38,
+    "part": 2,
+    "word": "panic",
+    "definition": "a sudden strong feeling of fear",
+    "pos": "n.",
+    "example": "But the crowd started to panic.",
+    "synonyms": "fear, terror",
+    "antonyms": "calm, peace",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-35"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 39,
+    "part": 2,
+    "word": "dodge",
+    "definition": "to move quickly to get out of the way",
+    "pos": "v.",
+    "example": "They dodged sliding tables and chairs.",
+    "synonyms": "duck, avoid",
+    "antonyms": "hit, face",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 40,
+    "part": 2,
+    "word": "wildly",
+    "definition": "in a crazy, excited, or uncontrolled way",
+    "pos": "adv.",
+    "example": "But when they got to the smokestacks, Jack and Annie looked around wildly.",
+    "synonyms": "crazily, madly",
+    "antonyms": "calmly, quietly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 41,
+    "part": 2,
+    "word": "crash",
+    "definition": "to hit something hard and make a loud noise",
+    "pos": "v.",
+    "example": "Jack imagined everything crashing forward—all the furniture, ..., the grand clock on the staircase.",
+    "synonyms": "smash, hit",
+    "antonyms": "stay still",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 42,
+    "part": 2,
+    "word": "flood",
+    "definition": "to cover a dry place with a large amount of water",
+    "pos": "v.",
+    "example": "Jack imagined water flooding the third-class corridor, the card room, and the grand staircase.",
+    "synonyms": "fill, overflow",
+    "antonyms": "dry up",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 43,
+    "part": 2,
+    "word": "frantic",
+    "definition": "very worried or excited because of fear",
+    "pos": "adj.",
+    "example": "There was more frantic barking.",
+    "synonyms": "wild, crazy",
+    "antonyms": "calm, peaceful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 44,
+    "part": 2,
+    "word": "pitch-dark",
+    "definition": "completely dark with no light at all",
+    "pos": "adj.",
+    "example": "Suddenly, the lights on the Titanic went out. The world was pitch-dark.",
+    "synonyms": "black, unlit",
+    "antonyms": "bright, light",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 45,
+    "part": 2,
+    "word": "tilt",
+    "definition": "to lean or slope to one side",
+    "pos": "v.",
+    "example": "But the ship tilted again. Jack slipped and fell.",
+    "synonyms": "slant, lean",
+    "antonyms": "stay straight",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 46,
+    "part": 2,
+    "word": "stroke",
+    "definition": "to move your hand gently over an animal's fur",
+    "pos": "v.",
+    "example": "Jack and Annie stroked his furry head and ears.",
+    "synonyms": "pet, pat",
+    "antonyms": "hit",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 47,
+    "part": 2,
+    "word": "break",
+    "definition": "to end a magical spell or a strict rule",
+    "pos": "v.",
+    "example": "“And now we have the first gift to break the spell he’s under,” said Annie.",
+    "synonyms": "end, stop",
+    "antonyms": "keep, continue",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 48,
+    "part": 2,
+    "word": "sigh",
+    "definition": "to breathe out loudly because you are sad or tired",
+    "pos": "v.",
+    "example": "Jack was silent. Then he sighed.",
+    "synonyms": "breathe out",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-0"
+      }
+    ]
+  },
+  {
+    "book": 17,
+    "number": 49,
+    "part": 2,
+    "word": "memory",
+    "definition": "something that you remember from the past",
+    "pos": "n.",
+    "example": "“But books and memories keep the Titanic alive, don’t they? It’s a true story, but it’s also like a myth now.”",
+    "synonyms": "thought, mind",
+    "antonyms": "forgetfulness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 17,
+    "number": 50,
+    "part": 2,
+    "word": "shudder",
+    "definition": "to shake suddenly because of cold or fear",
+    "pos": "v.",
+    "example": "Staring at the starry sky, he shuddered at the memory of the sinking ship.",
+    "synonyms": "shiver, tremble",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-5"
+      },
+      {
+        "book": 3,
+        "id": "mth3-37"
+      }
+    ]
+  }
+]

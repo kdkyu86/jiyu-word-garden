@@ -1,0 +1,674 @@
+[
+  {
+    "book": 7,
+    "number": 1,
+    "part": 1,
+    "word": "mysterious",
+    "definition": "strange, unknown, or hard to understand",
+    "pos": "adj.",
+    "example": "One summer day in Frog Creek, Pennsylvania, a mysterious tree house appeared in the woods.",
+    "synonyms": "strange, secret",
+    "antonyms": "known, common",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-2"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 2,
+    "part": 1,
+    "word": "appear",
+    "definition": "to come into sight; to become visible",
+    "pos": "v.",
+    "example": "One summer day in Frog Creek, Pennsylvania, a mysterious tree house appeared in the woods.",
+    "synonyms": "show up, emerge",
+    "antonyms": "disappear, vanish",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 3,
+    "part": 1,
+    "word": "discover",
+    "definition": "to find or see something for the first time",
+    "pos": "v.",
+    "example": "Jack and Annie soon discovered that the tree house was magic.",
+    "synonyms": "find, learn",
+    "antonyms": "lose, hide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 4,
+    "part": 1,
+    "word": "gather",
+    "definition": "to collect things together; to bring together",
+    "pos": "v.",
+    "example": "She traveled through time and space, gathering books for King Arthur’s library.",
+    "synonyms": "collect, pick up",
+    "antonyms": "scatter, spread",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 5,
+    "part": 1,
+    "word": "dart",
+    "definition": "to move suddenly and rapidly",
+    "pos": "v.",
+    "example": "She darted into the woods.",
+    "synonyms": "dash, rush",
+    "antonyms": "creep, crawl",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 6,
+    "part": 1,
+    "word": "chatter",
+    "definition": "(of teeth) to click together because of cold or fear",
+    "pos": "v.",
+    "example": "Her teeth chattered.",
+    "synonyms": "click, rattle",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-38"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 7,
+    "part": 1,
+    "word": "wrap",
+    "definition": "to cover something by folding a cloth or paper around it",
+    "pos": "v.",
+    "example": "She wrapped her towel tightly around her.",
+    "synonyms": "cover, fold",
+    "antonyms": "uncover, open",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 8,
+    "part": 1,
+    "word": "mission",
+    "definition": "a special job or task to be completed",
+    "pos": "n.",
+    "example": "Not until our mission is complete.",
+    "synonyms": "task, duty",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 9,
+    "part": 1,
+    "word": "caption",
+    "definition": "words printed near a picture to explain it",
+    "pos": "n.",
+    "example": "He read the caption to Annie.",
+    "synonyms": "title, heading",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 10,
+    "part": 1,
+    "word": "trap",
+    "definition": "a device or hole used to catch animals",
+    "pos": "n.",
+    "example": "Then they drove reindeer and mammoths into the traps.",
+    "synonyms": "pitfall, snare",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 11,
+    "part": 1,
+    "word": "gasp",
+    "definition": "to catch one's breath suddenly from surprise or pain",
+    "pos": "v.",
+    "example": "He gasped.",
+    "synonyms": "pant, gulp",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 12,
+    "part": 1,
+    "word": "snore",
+    "definition": "to breathe noisily while sleeping",
+    "pos": "v.",
+    "example": "Hear him snoring?",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 13,
+    "part": 1,
+    "word": "shatter",
+    "definition": "to break into many small pieces; (of sound) to break the silence",
+    "pos": "v.",
+    "example": "A booming snore shattered the air.",
+    "synonyms": "smash, break",
+    "antonyms": "fix, mend",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 14,
+    "part": 1,
+    "word": "jagged",
+    "definition": "having rough, sharp points or edges",
+    "pos": "adj.",
+    "example": "They ran between fallen rocks and under jagged cliffs.",
+    "synonyms": "sharp, uneven",
+    "antonyms": "smooth, flat",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 15,
+    "part": 1,
+    "word": "panic",
+    "definition": "a sudden feeling of great fear",
+    "pos": "n.",
+    "example": "We just got in a panic.",
+    "synonyms": "fear, alarm",
+    "antonyms": "calm, peace",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-35"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 16,
+    "part": 1,
+    "word": "stack",
+    "definition": "to pile things neatly on top of each other",
+    "pos": "v.",
+    "example": "Animal skins were neatly stacked against the wall.",
+    "synonyms": "pile, heap",
+    "antonyms": "scatter",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-44"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 17,
+    "part": 1,
+    "word": "braid",
+    "definition": "to weave three or more strands of hair or fiber together",
+    "pos": "v.",
+    "example": "They made ropes by braiding plant fibers.",
+    "synonyms": "weave, twist",
+    "antonyms": "untwist",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 18,
+    "part": 1,
+    "word": "borrow",
+    "definition": "to take and use something with the plan to return it",
+    "pos": "v.",
+    "example": "“I hope the cave people won’t mind if we borrow their coats,” said Jack.",
+    "synonyms": "take",
+    "antonyms": "lend, return",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 19,
+    "part": 1,
+    "word": "hollow",
+    "definition": "to make an empty space inside something",
+    "pos": "v.",
+    "example": "They hollowed out a rock, filled it with animal fat.",
+    "synonyms": "dig out, empty",
+    "antonyms": "fill",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-20"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 20,
+    "part": 1,
+    "word": "squeeze",
+    "definition": "to press through a small or tight space",
+    "pos": "v.",
+    "example": "Too late—she had squeezed into the opening and was gone.",
+    "synonyms": "press, push",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-35"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 21,
+    "part": 1,
+    "word": "beast",
+    "definition": "a large and often scary animal",
+    "pos": "n.",
+    "example": "In the flickering light, the prehistoric beasts looked alive.",
+    "synonyms": "animal, creature",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 22,
+    "part": 1,
+    "word": "sorcerer",
+    "definition": "a person who practices magic; a wizard",
+    "pos": "n.",
+    "example": "“The Master of the Animals,” said Jack. “He’s a sorcerer.”",
+    "synonyms": "wizard, magician",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 23,
+    "part": 1,
+    "word": "flicker",
+    "definition": "to shine with a light that goes on and off quickly",
+    "pos": "v.",
+    "example": "Jack could see her lamp flickering at the other end.",
+    "synonyms": "flash, twinkle",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 24,
+    "part": 1,
+    "word": "cavern",
+    "definition": "a very large cave",
+    "pos": "n.",
+    "example": "At the end of the tunnel was a huge cavern with a high ceiling.",
+    "synonyms": "large cave, grotto",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 25,
+    "part": 1,
+    "word": "track",
+    "definition": "a mark or footprint left by a person or animal",
+    "pos": "n.",
+    "example": "In the snow were tiny tracks.",
+    "synonyms": "footprint, trail",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 26,
+    "part": 2,
+    "word": "vanish",
+    "definition": "to disappear suddenly",
+    "pos": "v.",
+    "example": "The mouse’s tracks had vanished.",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 27,
+    "part": 2,
+    "word": "fang",
+    "definition": "a long, sharp tooth",
+    "pos": "n.",
+    "example": "A giant tiger with two long, sharp fangs.",
+    "synonyms": "sharp tooth",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 28,
+    "part": 2,
+    "word": "distance",
+    "definition": "a point that is far away",
+    "pos": "n.",
+    "example": "They ran toward the tall, bare trees in the distance.",
+    "synonyms": "far away, space",
+    "antonyms": "closeness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 29,
+    "part": 2,
+    "word": "pit",
+    "definition": "a large, deep hole in the ground",
+    "pos": "n.",
+    "example": "The pit was too deep to climb out of.",
+    "synonyms": "hole, trap",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 30,
+    "part": 2,
+    "word": "haunting",
+    "definition": "beautiful in a sad or mysterious way",
+    "pos": "adj.",
+    "example": "Strange, haunting music.",
+    "synonyms": "spooky, ghostly",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 31,
+    "part": 2,
+    "word": "rise",
+    "definition": "to move upward",
+    "pos": "v.",
+    "example": "She rose into the air with the rope.",
+    "synonyms": "go up, lift",
+    "antonyms": "fall, sink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 32,
+    "part": 2,
+    "word": "socket",
+    "definition": "a part of the body where a bone fits in",
+    "pos": "n.",
+    "example": "His arms felt as if they were being pulled out of their sockets.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 33,
+    "part": 2,
+    "word": "giant",
+    "definition": "very large; much larger than usual",
+    "pos": "adj.",
+    "example": "The mammoth looked like a giant elephant.",
+    "synonyms": "huge, enormous",
+    "antonyms": "tiny, small",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 34,
+    "part": 2,
+    "word": "curve",
+    "definition": "to bend or move in a line that is not straight",
+    "pos": "v.",
+    "example": "Reddish hair and long, curved tusks.",
+    "synonyms": "bend, arch",
+    "antonyms": "straighten",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 35,
+    "part": 2,
+    "word": "pouch",
+    "definition": "a small bag used for carrying things",
+    "pos": "n.",
+    "example": "Then the sorcerer reached into a pouch.",
+    "synonyms": "bag, pocket",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-21"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 36,
+    "part": 2,
+    "word": "herd",
+    "definition": "a large group of animals of the same kind",
+    "pos": "n.",
+    "example": "She pointed to a herd of elk in the distance.",
+    "synonyms": "group, flock",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 37,
+    "part": 2,
+    "word": "prance",
+    "definition": "to move with high, springy steps",
+    "pos": "v.",
+    "example": "They pranced gracefully across the snow.",
+    "synonyms": "skip, dance",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 38,
+    "part": 2,
+    "word": "escort",
+    "definition": "to go with someone as a guide or protector",
+    "pos": "v.",
+    "example": "They seemed to be escorting Jack and Annie back.",
+    "synonyms": "lead, guide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 39,
+    "part": 2,
+    "word": "slink",
+    "definition": "to move quietly and secretly, often to hide",
+    "pos": "v.",
+    "example": "Behind them the sabertooth was slinking across the snow!",
+    "synonyms": "sneak, creep",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-9"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 40,
+    "part": 2,
+    "word": "charge",
+    "definition": "to run forward quickly and attack",
+    "pos": "v.",
+    "example": "The mammoth charged to the grove of trees.",
+    "synonyms": "attack, rush",
+    "antonyms": "retreat",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-33"
+      },
+      {
+        "book": 4,
+        "id": "mth4-14"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 41,
+    "part": 2,
+    "word": "horror",
+    "definition": "a very strong feeling of fear or shock",
+    "pos": "n.",
+    "example": "Jack stared in horror.",
+    "synonyms": "terror, fear",
+    "antonyms": "delight, comfort",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 42,
+    "part": 2,
+    "word": "freeze",
+    "definition": "to stop moving and stay very still (often from fear)",
+    "pos": "v.",
+    "example": "The tiger froze.",
+    "synonyms": "stop, chill",
+    "antonyms": "move, melt",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 43,
+    "part": 2,
+    "word": "snarl",
+    "definition": "to make an angry sound while showing teeth",
+    "pos": "v.",
+    "example": "The tiger snarled.",
+    "synonyms": "growl, snap",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 44,
+    "part": 2,
+    "word": "lumber",
+    "definition": "to move in a slow, heavy, and awkward way",
+    "pos": "v.",
+    "example": "Then she lumbered over to the tallest tree.",
+    "synonyms": "trudge, stump",
+    "antonyms": "glide, run",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 45,
+    "part": 2,
+    "word": "prehistoric",
+    "definition": "relating to the time before written history",
+    "pos": "adj.",
+    "example": "He wanted to take one last look at the prehistoric world.",
+    "synonyms": "ancient, primitive",
+    "antonyms": "modern",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 46,
+    "part": 2,
+    "word": "positive",
+    "definition": "completely sure about something",
+    "pos": "adj.",
+    "example": "Now he was positive they had found the third M thing.",
+    "synonyms": "sure, certain",
+    "antonyms": "unsure, doubtful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 47,
+    "part": 2,
+    "word": "mission",
+    "definition": "a special task or job that someone is given to do",
+    "pos": "n.",
+    "example": "Their mission was complete.",
+    "synonyms": "task, goal",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 48,
+    "part": 2,
+    "word": "spell",
+    "definition": "a piece of magic that can control people or things",
+    "pos": "n.",
+    "example": "Then Morgan will be free from her spell.",
+    "synonyms": "charm, magic",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-47"
+      }
+    ]
+  },
+  {
+    "book": 7,
+    "number": 49,
+    "part": 2,
+    "word": "gather",
+    "definition": "to bring together or pick up things",
+    "pos": "v.",
+    "example": "Jack gathered his things.",
+    "synonyms": "collect, pick up",
+    "antonyms": "scatter",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 7,
+    "number": 50,
+    "part": 2,
+    "word": "starve",
+    "definition": "to be very hungry (often used as \"I'm starving\")",
+    "pos": "v.",
+    "example": "“Hurry, I’m starving,” said Jack.",
+    "synonyms": "hungry, famished",
+    "antonyms": "full, feed",
+    "existing_word_candidates": []
+  }
+]

@@ -1,0 +1,647 @@
+[
+  {
+    "book": 25,
+    "number": 1,
+    "part": 1,
+    "word": "twilight",
+    "definition": "the soft light in the sky just after the sun goes down",
+    "pos": "n.",
+    "example": "Lightning bugs blinked in the warm summer twilight.",
+    "synonyms": "dusk, sunset",
+    "antonyms": "dawn, sunrise",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-18"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 2,
+    "part": 1,
+    "word": "hover",
+    "definition": "to stay floating in the air in one place",
+    "pos": "v.",
+    "example": "The light hovered above the Frog Creek woods.",
+    "synonyms": "float, hang",
+    "antonyms": "fall, drop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 3,
+    "part": 1,
+    "word": "adventure",
+    "definition": "an exciting and unusual journey or experience",
+    "pos": "n.",
+    "example": "“You’ll find a special magic on each of your next four adventures.”",
+    "synonyms": "trip, journey",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 4,
+    "part": 1,
+    "word": "magician",
+    "definition": "a person who performs magical tricks or uses magic powers",
+    "pos": "n.",
+    "example": "“Oh, wow,” said Annie. “Are we going to become magicians?\"",
+    "synonyms": "wizard, sorcerer",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 5,
+    "part": 1,
+    "word": "streak",
+    "definition": "a long, thin line or flash of light or color",
+    "pos": "n.",
+    "example": "Jack looked up, just in time to see a streak of light flash through the sky.",
+    "synonyms": "flash, line",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 6,
+    "part": 1,
+    "word": "apron",
+    "definition": "a piece of clothing worn over the front to keep clothes clean",
+    "pos": "n.",
+    "example": "Annie was wearing a long dress with an apron.",
+    "synonyms": "pinafore, smock",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 7,
+    "part": 1,
+    "word": "glide",
+    "definition": "to move smoothly and easily through water or air",
+    "pos": "v.",
+    "example": "Ferryboats, sailing ships, and white swans glided across the water.",
+    "synonyms": "slide, float",
+    "antonyms": "stumble, bump",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-10"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 8,
+    "part": 1,
+    "word": "tights",
+    "definition": "close-fitting clothes that cover the legs and lower body",
+    "pos": "n.",
+    "example": "Jack was wearing a shirt with puffy sleeves, knee- length pants, and tights.",
+    "synonyms": "stockings, leggings",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 9,
+    "part": 1,
+    "word": "ferryboat",
+    "definition": "a boat used to carry people or goods across water",
+    "pos": "n.",
+    "example": "People were cheerfully piling into ferryboats or heading for the bridge.",
+    "synonyms": "ferry, water taxi",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 10,
+    "part": 1,
+    "word": "squint",
+    "definition": "to look at something with your eyes partly closed",
+    "pos": "v.",
+    "example": "Jack squinted up at the sky. It was very blue, without even a cloud.",
+    "synonyms": "peer, gaze",
+    "antonyms": "stare wide",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-23"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 11,
+    "part": 1,
+    "word": "cobblestone",
+    "definition": "a small, rounded stone used long ago to make roads",
+    "pos": "n.",
+    "example": "Wagon wheels rumbled like thunder over the cobblestones.",
+    "synonyms": "paving stone",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 12,
+    "part": 1,
+    "word": "shout",
+    "definition": "to speak or cry out in a very loud voice",
+    "pos": "v.",
+    "example": "Shopkeepers shouted. “Good pies!” “Hot peas!” “New pins!”",
+    "synonyms": "yell, scream",
+    "antonyms": "whisper, murmur",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 13,
+    "part": 1,
+    "word": "hunch",
+    "definition": "to bend your body forward and down",
+    "pos": "v.",
+    "example": "She pointed at huge black birds sitting hunched at the edges of the rooftops.",
+    "synonyms": "crouch, bend",
+    "antonyms": "stand straight",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-31"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 14,
+    "part": 1,
+    "word": "entertainment",
+    "definition": "fun shows, games, or events that people enjoy watching",
+    "pos": "n.",
+    "example": "London Bridge connected London to the south bank ..., an area where Londoners went for entertainment.",
+    "synonyms": "fun, show, amusement",
+    "antonyms": "boredom",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 15,
+    "part": 1,
+    "word": "arena",
+    "definition": "a large open area surrounded by seats used for shows or sports",
+    "pos": "n.",
+    "example": "At an arena called the Bear Garden, people watched bears fight with dogs.",
+    "synonyms": "stadium, ring",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 16,
+    "part": 1,
+    "word": "slump",
+    "definition": "to sit or lean down heavily with a tired body",
+    "pos": "v.",
+    "example": "The bear was slumped over, his head still down.",
+    "synonyms": "slouch, drop",
+    "antonyms": "sit upright",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 17,
+    "part": 1,
+    "word": "theater",
+    "definition": "a building where plays, movies, or shows are performed",
+    "pos": "n.",
+    "example": "A man stood at the door of the theater. He was holding a box.",
+    "synonyms": "playhouse, auditorium",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 18,
+    "part": 1,
+    "word": "audience",
+    "definition": "a group of people who gather to watch or listen to a show",
+    "pos": "n.",
+    "example": "Seating for the audience depended on how much was paid.",
+    "synonyms": "crowd, spectators",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 19,
+    "part": 1,
+    "word": "gallery",
+    "definition": "an upper floor or balcony with seats in a theater",
+    "pos": "n.",
+    "example": "The people who could afford the higher prices sat in galleries above the stage.",
+    "synonyms": "balcony, upper level",
+    "antonyms": "ground floor",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 20,
+    "part": 1,
+    "word": "brilliant",
+    "definition": "extremely smart, clever, or skillful",
+    "pos": "adj.",
+    "example": "“No, you are simply brilliant!” the man said. “And I am in great need of a boy who is a brilliant reader!”",
+    "synonyms": "clever, smart, outstanding",
+    "antonyms": "dull, foolish",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 21,
+    "part": 1,
+    "word": "fright",
+    "definition": "a sudden feeling of fear or shock",
+    "pos": "n.",
+    "example": "He always got stage fright.",
+    "synonyms": "anxiety, fear",
+    "antonyms": "confidence",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 22,
+    "part": 1,
+    "word": "player",
+    "definition": "an actor who performs in a play or theater show",
+    "pos": "n.",
+    "example": "“So, Jack? Will you join our players?”",
+    "synonyms": "actor, performer",
+    "antonyms": "audience, spectator",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 23,
+    "part": 1,
+    "word": "law",
+    "definition": "an official rule set by a government that people must follow",
+    "pos": "n.",
+    "example": "“Surely you know it’s against the law for girls to go on the stage,” he said.",
+    "synonyms": "rule, order",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 24,
+    "part": 1,
+    "word": "disappoint",
+    "definition": "to fail to meet the hopes or expectations of someone",
+    "pos": "v.",
+    "example": "“We cannot disappoint them, can we?”",
+    "synonyms": "let down, upset",
+    "antonyms": "please, satisfy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 25,
+    "part": 1,
+    "word": "memorize",
+    "definition": "to learn something by heart so you remember it perfectly",
+    "pos": "v.",
+    "example": "“You get to read your part. You don’t have to memorize it.”",
+    "synonyms": "learn, remember",
+    "antonyms": "forget",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 26,
+    "part": 2,
+    "word": "costume",
+    "definition": "special clothes worn by an actor in a show or play",
+    "pos": "n.",
+    "example": "“I’ll find your costumes,” said Will.",
+    "synonyms": "outfit, dress",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 27,
+    "part": 2,
+    "word": "tunic",
+    "definition": "a loose, sleeveless piece of clothing reaching to the knees",
+    "pos": "n.",
+    "example": "He handed them green tunics, hats, and slippers.",
+    "synonyms": "robe, gown",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 28,
+    "part": 2,
+    "word": "scroll",
+    "definition": "a long roll of paper or parchment used for writing",
+    "pos": "n.",
+    "example": "When they came out, Will handed them each a small scroll.",
+    "synonyms": "roll, document",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-30"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 29,
+    "part": 2,
+    "word": "groundling",
+    "definition": "a poor theater visitor who stood on the ground floor to watch",
+    "pos": "n.",
+    "example": "“The groundlings get a bit wild,” said Puck.",
+    "synonyms": "spectator, standing audience",
+    "antonyms": "gallery spectator",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 30,
+    "part": 2,
+    "word": "frantic",
+    "definition": "feeling very worried, wild, or hurried with fear",
+    "pos": "adj.",
+    "example": "“For goodness’ sakes, Will!” he said in a frantic whisper.",
+    "synonyms": "panicked, excited",
+    "antonyms": "calm, peaceful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 31,
+    "part": 2,
+    "word": "perform",
+    "definition": "to act, dance, or sing in front of an audience",
+    "pos": "v.",
+    "example": "I couldn’t believe he’d just performed, acted, in front of all those people!",
+    "synonyms": "act, play",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 32,
+    "part": 2,
+    "word": "blush",
+    "definition": "to become red in the face because of shyness or embarrassment",
+    "pos": "v.",
+    "example": "Jack blushed as he gave Will his scroll back.",
+    "synonyms": "flush, redden",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 33,
+    "part": 2,
+    "word": "wander",
+    "definition": "to walk or travel around softly without a fixed path",
+    "pos": "v.",
+    "example": "“I do wander everywhere, Swifter than the moon’s sphere; And I serve the Fairy Queen . . . .”",
+    "synonyms": "roam, stroll",
+    "antonyms": "stay put",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-37"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 34,
+    "part": 2,
+    "word": "vision",
+    "definition": "a wonderful image, dream, or sight in one's mind",
+    "pos": "n.",
+    "example": "“I have had a most rare vision.”",
+    "synonyms": "dream, sight",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 35,
+    "part": 2,
+    "word": "bow",
+    "definition": "to bend the upper body forward to show thanks or respect",
+    "pos": "n./v.",
+    "example": "“Get Andy! It’s almost time for our bow.”",
+    "synonyms": "curtsy, bend",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-26"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 36,
+    "part": 2,
+    "word": "presence",
+    "definition": "the state of being in a place, especially a royal person",
+    "pos": "n.",
+    "example": "“She has graced us with her presence today.”",
+    "synonyms": "attendance, appearance",
+    "antonyms": "absence",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 37,
+    "part": 2,
+    "word": "veil",
+    "definition": "a thin piece of cloth worn to cover the face or head",
+    "pos": "n.",
+    "example": "The woman stood up and slowly lifted the veil.",
+    "synonyms": "cover, mask",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 38,
+    "part": 2,
+    "word": "gasp",
+    "definition": "a sudden intake of breath caused by shock or surprise",
+    "pos": "n./v.",
+    "example": "The audience members let out a gasp.",
+    "synonyms": "pant, gulp",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 39,
+    "part": 2,
+    "word": "tame",
+    "definition": "gentle and trained to live with or around humans",
+    "pos": "adj.",
+    "example": "“She’s right!” said Jack. “He’s a tame bear!”",
+    "synonyms": "gentle, trained",
+    "antonyms": "wild, fierce",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 40,
+    "part": 2,
+    "word": "thief",
+    "definition": "a person who steals something from another person",
+    "pos": "n.",
+    "example": "“Thieves!” he yelled. “Give him back! I’m selling him to the fights!”",
+    "synonyms": "robber, burglar",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 41,
+    "part": 2,
+    "word": "stable",
+    "definition": "a building where horses or animals are kept safely",
+    "pos": "n.",
+    "example": "“Take our new player to the stables.”",
+    "synonyms": "barn, shed",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 42,
+    "part": 2,
+    "word": "rowboat",
+    "definition": "a small boat moved through water by using wooden oars",
+    "pos": "n.",
+    "example": "Soon they came to a small rowboat docked on the Thames.",
+    "synonyms": "boat, canoe",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-10"
+      }
+    ]
+  },
+  {
+    "book": 25,
+    "number": 43,
+    "part": 2,
+    "word": "memory",
+    "definition": "something that you remember in your mind from the past",
+    "pos": "n.",
+    "example": "“Ah, and I’ll note you both in my book of memory,” said Will.",
+    "synonyms": "recollection, thought",
+    "antonyms": "forgetfulness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 44,
+    "part": 2,
+    "word": "grateful",
+    "definition": "feeling or showing thanks for a kind act",
+    "pos": "adj.",
+    "example": "He had a grateful look in his eyes.",
+    "synonyms": "thankful, appreciative",
+    "antonyms": "ungrateful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 45,
+    "part": 2,
+    "word": "farewell",
+    "definition": "a word used to say goodbye to someone",
+    "pos": "n./interj.",
+    "example": "“Farewell!” said Will.",
+    "synonyms": "goodbye, parting",
+    "antonyms": "welcome, hello",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 46,
+    "part": 2,
+    "word": "sonnet",
+    "definition": "a special poem that has exactly fourteen lines",
+    "pos": "n.",
+    "example": "He wrote thirty-seven plays and many sonnets and other poems.",
+    "synonyms": "poem, verse",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 47,
+    "part": 2,
+    "word": "autograph",
+    "definition": "a famous person's signature written in their own hand",
+    "pos": "n.",
+    "example": "He stared in amazement at William Shakespeare’s autograph.",
+    "synonyms": "signature, mark",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 48,
+    "part": 2,
+    "word": "prove",
+    "definition": "to show that something is true using facts or evidence",
+    "pos": "v.",
+    "example": "“It’ll prove to her we found a special magic.”",
+    "synonyms": "show, confirm",
+    "antonyms": "disprove, hide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 49,
+    "part": 2,
+    "word": "amazement",
+    "definition": "a feeling of great surprise, wonder, or shock",
+    "pos": "n.",
+    "example": "He stared in amazement at William Shakespeare’s autograph.",
+    "synonyms": "wonder, surprise",
+    "antonyms": "boredom",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 25,
+    "number": 50,
+    "part": 2,
+    "word": "enchanted",
+    "definition": "under a magical spell or full of magical charm",
+    "pos": "adj.",
+    "example": "“Remember the enchanted woods?” Annie said in a hushed voice.",
+    "synonyms": "magical, charmed",
+    "antonyms": "ordinary, normal",
+    "existing_word_candidates": []
+  }
+]

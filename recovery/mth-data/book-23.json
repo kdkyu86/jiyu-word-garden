@@ -1,0 +1,688 @@
+[
+  {
+    "book": 23,
+    "number": 1,
+    "part": 1,
+    "word": "whisper",
+    "definition": "to speak very softly and quietly",
+    "pos": "v.",
+    "example": "“Tuesday!” he whispered.",
+    "synonyms": "murmur, mumble",
+    "antonyms": "shout, scream",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-1"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 2,
+    "part": 1,
+    "word": "scramble",
+    "definition": "to move quickly using your hands and feet",
+    "pos": "v.",
+    "example": "Jack scrambled out of bed.",
+    "synonyms": "rush, hurry",
+    "antonyms": "dawdle, linger",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-20"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 3,
+    "part": 1,
+    "word": "bump",
+    "definition": "to hit against something by accident",
+    "pos": "v.",
+    "example": "Jack bumped into Annie.",
+    "synonyms": "knock, hit",
+    "antonyms": "avoid",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-48"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 4,
+    "part": 1,
+    "word": "shake",
+    "definition": "to move back and forth gently",
+    "pos": "v.",
+    "example": "A warm wind gently shook the trees as Jack and Annie headed into the Frog Creek woods.",
+    "synonyms": "sway, tremble",
+    "antonyms": "stay still",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 5,
+    "part": 1,
+    "word": "follow",
+    "definition": "to go after or obey something",
+    "pos": "v.",
+    "example": "“Okay,” said Jack. “We have the first writing: something to follow.”",
+    "synonyms": "obey, pursue",
+    "antonyms": "lead",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 6,
+    "part": 1,
+    "word": "roll",
+    "definition": "to fold up the edge of a sleeve or pants",
+    "pos": "v.",
+    "example": "He was wearing pants with suspenders and a shirt with the sleeves rolled up.",
+    "synonyms": "fold, turn up",
+    "antonyms": "unroll",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 7,
+    "part": 1,
+    "word": "sway",
+    "definition": "to move slowly from side to side",
+    "pos": "v.",
+    "example": "Green grass and wildflowers swayed in a chilly wind.",
+    "synonyms": "swing, wave",
+    "antonyms": "stand still",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-39"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 8,
+    "part": 1,
+    "word": "billow",
+    "definition": "to fill with air and swell outward like smoke or clouds",
+    "pos": "v.",
+    "example": "Huge clouds of black smoke billowed into the gray sky.",
+    "synonyms": "swell, wave",
+    "antonyms": "shrink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 9,
+    "part": 1,
+    "word": "vanish",
+    "definition": "to disappear completely from view",
+    "pos": "v.",
+    "example": "Panting, they watched the wagon train vanish over the horizon.",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 10,
+    "part": 1,
+    "word": "stick",
+    "definition": "to push out or project from something",
+    "pos": "v.",
+    "example": "She pointed to a rusty pipe sticking out from the top of a small hill.",
+    "synonyms": "poke, project",
+    "antonyms": "hide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 11,
+    "part": 1,
+    "word": "study",
+    "definition": "to look at something carefully to learn about it",
+    "pos": "v.",
+    "example": "He studied their research book until he found a black- and-white photograph.",
+    "synonyms": "examine, inspect",
+    "antonyms": "ignore",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-14"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 12,
+    "part": 1,
+    "word": "dig",
+    "definition": "to break up and move earth with a tool or hands",
+    "pos": "v.",
+    "example": "Sometimes a sod house was dug out of the side of a hill.",
+    "synonyms": "scoop, excavate",
+    "antonyms": "fill",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 13,
+    "part": 1,
+    "word": "beneath",
+    "definition": "under or lower than something",
+    "pos": "prep.",
+    "example": "It also had a storm cellar beneath it.",
+    "synonyms": "under, below",
+    "antonyms": "above, over",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-29"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 14,
+    "part": 1,
+    "word": "peek",
+    "definition": "to look quickly and secretively",
+    "pos": "v.",
+    "example": "A girl peeked out.",
+    "synonyms": "glance, peer",
+    "antonyms": "stare openly",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-38"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 15,
+    "part": 1,
+    "word": "creak",
+    "definition": "to make a sharp, squeaking sound when moving",
+    "pos": "v.",
+    "example": "A moment later, the door creaked open.",
+    "synonyms": "squeak, groan",
+    "antonyms": "move silently",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-15"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 16,
+    "part": 1,
+    "word": "peer",
+    "definition": "to look closely or carefully at something",
+    "pos": "v.",
+    "example": "Jack and Annie peered around the room.",
+    "synonyms": "gaze, look",
+    "antonyms": "ignore",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-5"
+      },
+      {
+        "book": 3,
+        "id": "mth3-31"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 17,
+    "part": 1,
+    "word": "modestly",
+    "definition": "in a quiet and humble way without boasting",
+    "pos": "adv.",
+    "example": "“Not exactly the best,” Jack said modestly.",
+    "synonyms": "humbly, quietly",
+    "antonyms": "proudly, boastfully",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 18,
+    "part": 1,
+    "word": "hand",
+    "definition": "to pass or give something to someone",
+    "pos": "v.",
+    "example": "Miss Neely handed Jack a book.",
+    "synonyms": "give, pass",
+    "antonyms": "take, keep",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 19,
+    "part": 1,
+    "word": "clear",
+    "definition": "to make a throat-clearing sound to speak",
+    "pos": "v.",
+    "example": "The older boy cleared his throat and stared at the page.",
+    "synonyms": "cough gently",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 20,
+    "part": 1,
+    "word": "confused",
+    "definition": "unable to think clearly or understand something",
+    "pos": "adj.",
+    "example": "“Oh!” said Miss Neely. She looked confused.",
+    "synonyms": "puzzled, lost",
+    "antonyms": "clear, certain",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-31"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 21,
+    "part": 1,
+    "word": "hover",
+    "definition": "to stay in one place in the air",
+    "pos": "v.",
+    "example": "The dark clouds still hovered in the distance.",
+    "synonyms": "float, hang",
+    "antonyms": "fall, drop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 22,
+    "part": 1,
+    "word": "frown",
+    "definition": "to make an unhappy or confused face",
+    "pos": "v.",
+    "example": "“One what?” asked Annie, frowning.",
+    "synonyms": "scowl, pout",
+    "antonyms": "smile, grin",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 23,
+    "part": 1,
+    "word": "bite",
+    "definition": "to use your teeth to cut into food",
+    "pos": "v.",
+    "example": "“Just bite!” she said. “Like this—”",
+    "synonyms": "chew, nip",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 24,
+    "part": 1,
+    "word": "warn",
+    "definition": "to tell someone about a danger or trouble",
+    "pos": "v.",
+    "example": "“I’m warning you. Do that one more time, and I’ll fight you.”",
+    "synonyms": "caution, alert",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-32"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 25,
+    "part": 1,
+    "word": "embarrass",
+    "definition": "to make someone feel shy, foolish, or awkward",
+    "pos": "v.",
+    "example": "“Oh, so he’s embarrassed,” said Annie.",
+    "synonyms": "shame, confuse",
+    "antonyms": "comfort, honor",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 26,
+    "part": 2,
+    "word": "heed",
+    "definition": "to pay careful attention to advice or a lesson",
+    "pos": "v.",
+    "example": "’Tis a lesson you should heed,",
+    "synonyms": "listen, mind",
+    "antonyms": "ignore, neglect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 27,
+    "part": 2,
+    "word": "slate",
+    "definition": "a small chalkboard used by students in the past",
+    "pos": "n.",
+    "example": "“I’m going to give you each a slate and a pen.”",
+    "synonyms": "chalkboard, board",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 28,
+    "part": 2,
+    "word": "thump",
+    "definition": "a heavy, dull sound made by striking something",
+    "pos": "n.",
+    "example": "Suddenly, loud thumping sounds came from overhead.",
+    "synonyms": "bang, thud",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 29,
+    "part": 2,
+    "word": "attack",
+    "definition": "a sudden and violent act to cause harm",
+    "pos": "n.",
+    "example": "“Oh no! Grasshopper attack!” screamed Kate.",
+    "synonyms": "assault, raid",
+    "antonyms": "defense, protect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 30,
+    "part": 2,
+    "word": "replant",
+    "definition": "to plant seeds or crops again in the ground",
+    "pos": "v.",
+    "example": "“But remember how we replanted and everyone helped everyone else?” said Miss Neely.",
+    "synonyms": "regrow, restore",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 31,
+    "part": 2,
+    "word": "dip",
+    "definition": "to move down or drop lower suddenly",
+    "pos": "v.",
+    "example": "The greenish clouds had dipped down close to the prairie.",
+    "synonyms": "drop, sink",
+    "antonyms": "rise, climb",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 32,
+    "part": 2,
+    "word": "swirl",
+    "definition": "to spin around quickly in circles",
+    "pos": "v.",
+    "example": "They were swirling into a funnel shape.",
+    "synonyms": "spin, twist",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-43"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 33,
+    "part": 2,
+    "word": "chest",
+    "definition": "the front part of a person's body above the stomach",
+    "pos": "n.",
+    "example": "Jack’s heart nearly jumped out of his chest.",
+    "synonyms": "breast, torso",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 34,
+    "part": 2,
+    "word": "budge",
+    "definition": "to move even a tiny bit",
+    "pos": "v.",
+    "example": "They tried to open the door, but it wouldn’t budge.",
+    "synonyms": "shift, move",
+    "antonyms": "stay fixed",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 35,
+    "part": 2,
+    "word": "drown",
+    "definition": "to overwhelm or cover up a sound completely",
+    "pos": "v.",
+    "example": "But the sound of the twister drowned out his voice.",
+    "synonyms": "overpower, muffle",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 36,
+    "part": 2,
+    "word": "hinge",
+    "definition": "a metal joint that allows a door to swing open and shut",
+    "pos": "n.",
+    "example": "Suddenly, the schoolhouse door blew off its hinges!",
+    "synonyms": "joint, swivel",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 37,
+    "part": 2,
+    "word": "whip",
+    "definition": "to move or blow very fast and hard",
+    "pos": "v.",
+    "example": "Kate and Will screamed as the winds whipped around the room.",
+    "synonyms": "lash, blow",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 38,
+    "part": 2,
+    "word": "uncover",
+    "definition": "to remove a cover or rug from something",
+    "pos": "v.",
+    "example": "Together, Jack and Annie pulled the rug off the floor and uncovered the cellar door.",
+    "synonyms": "reveal, expose",
+    "antonyms": "cover, hide",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 39,
+    "part": 2,
+    "word": "barrel",
+    "definition": "to move very fast and recklessly",
+    "pos": "v.",
+    "example": "It sounded like a train barreling right through the schoolhouse!",
+    "synonyms": "rush, charge",
+    "antonyms": "crawl, linger",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 40,
+    "part": 2,
+    "word": "disappear",
+    "definition": "to vanish or stop being seen or heard",
+    "pos": "v.",
+    "example": "Then, just as Jack felt he would disappear in the roar of the twister, the noise died down.",
+    "synonyms": "vanish, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-1"
+      },
+      {
+        "book": 5,
+        "id": "mth5-1"
+      }
+    ]
+  },
+  {
+    "book": 23,
+    "number": 41,
+    "part": 2,
+    "word": "shock",
+    "definition": "a sudden surprise or upset feeling",
+    "pos": "n.",
+    "example": "They all stared in shock at the empty space.",
+    "synonyms": "surprise, stun",
+    "antonyms": "calm, peace",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 42,
+    "part": 2,
+    "word": "destruction",
+    "definition": "the act of destroying or ruining something",
+    "pos": "n.",
+    "example": "The twister had cut a wide path of dirt and destruction across the prairie.",
+    "synonyms": "ruin, damage",
+    "antonyms": "creation, repair",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 43,
+    "part": 2,
+    "word": "brave",
+    "definition": "showing no fear in dangerous situations",
+    "pos": "adj.",
+    "example": "Jack thought Miss Neely was one of the bravest people he’d ever met.",
+    "synonyms": "courageous, bold",
+    "antonyms": "afraid, cowardly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 44,
+    "part": 2,
+    "word": "threaten",
+    "definition": "to state an intention to harm or hurt someone",
+    "pos": "v.",
+    "example": "Was Jeb about to threaten him again?",
+    "synonyms": "warn, endanger",
+    "antonyms": "protect, defend",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 45,
+    "part": 2,
+    "word": "rescue",
+    "definition": "to save someone from danger or harm",
+    "pos": "v.",
+    "example": "“Thanks for coming back to rescue us,” he said to both Jack and Annie.",
+    "synonyms": "save, free",
+    "antonyms": "harm, trap",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 46,
+    "part": 2,
+    "word": "lawn",
+    "definition": "an area of green grass near a house",
+    "pos": "n.",
+    "example": "He saw their nice, cozy house in the distance, their lawn, their sidewalk, their paved street.",
+    "synonyms": "yard, grass",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 47,
+    "part": 2,
+    "word": "mystery",
+    "definition": "something that is strange and difficult to explain",
+    "pos": "n.",
+    "example": "“It’s a mystery,” she said.",
+    "synonyms": "puzzle, secret",
+    "antonyms": "fact, truth",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 48,
+    "part": 2,
+    "word": "recover",
+    "definition": "to get back to a normal state after trouble",
+    "pos": "v.",
+    "example": "“Not much time to recover,” said Jack, pulling on his backpack.",
+    "synonyms": "heal, revive",
+    "antonyms": "worsen, weaken",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 49,
+    "part": 2,
+    "word": "fade",
+    "definition": "to slowly disappear or lose color and memory",
+    "pos": "v.",
+    "example": "Actually, the nightmare of the twister was fading from his memory, too.",
+    "synonyms": "vanish, dim",
+    "antonyms": "brighten, grow",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 23,
+    "number": 50,
+    "part": 2,
+    "word": "forget",
+    "definition": "to fail to remember something",
+    "pos": "v.",
+    "example": "The kindness of Will and Kate, making friends with Jeb, the courage of Miss Neely ... he would never forget.",
+    "synonyms": "lose track",
+    "antonyms": "remember, recall",
+    "existing_word_candidates": []
+  }
+]

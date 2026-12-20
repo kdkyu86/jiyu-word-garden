@@ -1,0 +1,660 @@
+[
+  {
+    "book": 9,
+    "number": 1,
+    "part": 1,
+    "word": "stare",
+    "definition": "to look at something for a long time",
+    "pos": "v.",
+    "example": "Jack stared out the kitchen window.",
+    "synonyms": "gaze",
+    "antonyms": "glance",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 2,
+    "part": 1,
+    "word": "appear",
+    "definition": "to come into sight; to show up",
+    "pos": "v.",
+    "example": "Annie appeared in the doorway.",
+    "synonyms": "show",
+    "antonyms": "disappear, vanish",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 3,
+    "part": 1,
+    "word": "exclaim",
+    "definition": "to cry out or speak suddenly and loudly",
+    "pos": "v.",
+    "example": "“I had a dream about Morgan!” exclaimed Annie.",
+    "synonyms": "shout, yell",
+    "antonyms": "whisper",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 4,
+    "part": 1,
+    "word": "race",
+    "definition": "to move or go very fast",
+    "pos": "v.",
+    "example": "He raced up the stairs.",
+    "synonyms": "rush, dash",
+    "antonyms": "crawl, stroll",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 5,
+    "part": 1,
+    "word": "research",
+    "definition": "a careful study of a subject to find facts",
+    "pos": "n.",
+    "example": "“You must show that you know how to do research.”",
+    "synonyms": "study, investigation",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 6,
+    "part": 1,
+    "word": "breeze",
+    "definition": "a gentle, light wind",
+    "pos": "n.",
+    "example": "A breeze blew through the window.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 7,
+    "part": 1,
+    "word": "lap",
+    "definition": "(of water) to wash against something with a gentle sound",
+    "pos": "v.",
+    "example": "Waves lapped the shore.",
+    "synonyms": "splash, wash",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 8,
+    "part": 1,
+    "word": "plain",
+    "definition": "simple; not decorated",
+    "pos": "adj.",
+    "example": "I’m plain as plain can be.",
+    "synonyms": "simple",
+    "antonyms": "fancy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 9,
+    "part": 1,
+    "word": "skeleton",
+    "definition": "the frame of bones supporting a human or animal body",
+    "pos": "n.",
+    "example": "After they die, their skeletons remain.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 10,
+    "part": 1,
+    "word": "hatch",
+    "definition": "a small door or opening in a ship or submarine",
+    "pos": "n.",
+    "example": "Annie turned the handle on the hatch of the mini-sub.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 11,
+    "part": 1,
+    "word": "light",
+    "definition": "to make something bright",
+    "pos": "v.",
+    "example": "The screen lit up",
+    "synonyms": "brighten",
+    "antonyms": "darken",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 12,
+    "part": 1,
+    "word": "relief",
+    "definition": "a feeling of comfort when something painful or worrying stops",
+    "pos": "n.",
+    "example": "“Great!” said Jack with relief.",
+    "synonyms": "comfort",
+    "antonyms": "worry, stress",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 13,
+    "part": 1,
+    "word": "steer",
+    "definition": "to control the direction of a vehicle",
+    "pos": "v.",
+    "example": "“You press the arrows to steer the mini-sub.”",
+    "synonyms": "guide, drive",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-42"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 14,
+    "part": 1,
+    "word": "world",
+    "definition": "the earth; a particular environment",
+    "pos": "n.",
+    "example": "Outside the glass was a strange world of bright moving color.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 15,
+    "part": 1,
+    "word": "planet",
+    "definition": "a large round object in space that moves around a star",
+    "pos": "n.",
+    "example": "It looked like another planet.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 16,
+    "part": 1,
+    "word": "float",
+    "definition": "to stay on top of a liquid",
+    "pos": "v.",
+    "example": "The sub floated past a huge starfish.",
+    "synonyms": "drift",
+    "antonyms": "sink",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-29"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 17,
+    "part": 1,
+    "word": "peep",
+    "definition": "to look quickly and secretly",
+    "pos": "v.",
+    "example": "Peeping out of coral caves.",
+    "synonyms": "peek",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 18,
+    "part": 1,
+    "word": "species",
+    "definition": "a group of living things that are similar",
+    "pos": "n.",
+    "example": "Nearly 5,000 different species of fish live around coral reefs.",
+    "synonyms": "kind, type",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 19,
+    "part": 1,
+    "word": "peer",
+    "definition": "to look closely or curiously at something",
+    "pos": "v.",
+    "example": "Two dolphins were peering in the window.",
+    "synonyms": "stare, peep",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-5"
+      },
+      {
+        "book": 3,
+        "id": "mth3-31"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 20,
+    "part": 1,
+    "word": "flip",
+    "definition": "to move something with a quick, sudden movement",
+    "pos": "v.",
+    "example": "The dolphins flipped their tails.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 21,
+    "part": 1,
+    "word": "log",
+    "definition": "an official record of a trip or a ship’s journey",
+    "pos": "n.",
+    "example": "The words SHIP’S LOG flashed onto the screen.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 22,
+    "part": 1,
+    "word": "defective",
+    "definition": "having a flaw or problem; broken",
+    "pos": "adj.",
+    "example": "“Defective means broken, right?” said Annie.",
+    "synonyms": "broken, faulty",
+    "antonyms": "perfect, working",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 23,
+    "part": 1,
+    "word": "rise",
+    "definition": "to move upward",
+    "pos": "v.",
+    "example": "The mini-sub began to rise slowly.",
+    "synonyms": "ascend",
+    "antonyms": "fall, sink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 24,
+    "part": 1,
+    "word": "gasp",
+    "definition": "to breathe in suddenly from surprise or fear",
+    "pos": "v.",
+    "example": "Jack gasped, too.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 25,
+    "part": 1,
+    "word": "octopus",
+    "definition": "a sea animal with a soft body and eight long arms",
+    "pos": "n.",
+    "example": "Jack and Annie stared in horror at a giant octopus.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 26,
+    "part": 2,
+    "word": "sucker",
+    "definition": "a small, round part on an octopus arm that can stick to things",
+    "pos": "n.",
+    "example": "Each of its eight arms had two rows of suckers.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 27,
+    "part": 2,
+    "word": "curious",
+    "definition": "wanting to know or learn about something",
+    "pos": "adj.",
+    "example": "“I don’t think it wants to hurt us. It’s just curious.”",
+    "synonyms": "interested",
+    "antonyms": "bored, indifferent",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 28,
+    "part": 2,
+    "word": "strength",
+    "definition": "the quality of being strong",
+    "pos": "n.",
+    "example": "But the octopus has huge strength.",
+    "synonyms": "power, might",
+    "antonyms": "weakness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 29,
+    "part": 2,
+    "word": "impossible",
+    "definition": "not able to occur, exist, or be done",
+    "pos": "adj.",
+    "example": "It is nearly impossible to free an object from their grasp.",
+    "synonyms": "hopeless",
+    "antonyms": "possible, easy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 30,
+    "part": 2,
+    "word": "drip",
+    "definition": "to fall in small drops",
+    "pos": "v.",
+    "example": "Water dripped from the cracks.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-40"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 31,
+    "part": 2,
+    "word": "spurt",
+    "definition": "to gush or shoot out suddenly",
+    "pos": "v.",
+    "example": "The water wasn’t dripping now—it was spurting.",
+    "synonyms": "spray, gush",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 32,
+    "part": 2,
+    "word": "bob",
+    "definition": "to move up and down quickly",
+    "pos": "v.",
+    "example": "It bobbed on the waves like a cork.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 33,
+    "part": 2,
+    "word": "ankle",
+    "definition": "the joint between the foot and the leg",
+    "pos": "n.",
+    "example": "The water was up to their ankles now.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 34,
+    "part": 2,
+    "word": "blank",
+    "definition": "empty; having no information or pictures",
+    "pos": "adj.",
+    "example": "Suddenly, the screen went blank.",
+    "synonyms": "empty",
+    "antonyms": "full",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 35,
+    "part": 2,
+    "word": "calm",
+    "definition": "peaceful and quiet; not excited or upset",
+    "pos": "adj.",
+    "example": "“Be calm,” Annie said.",
+    "synonyms": "quiet, peaceful",
+    "antonyms": "excited, angry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 36,
+    "part": 2,
+    "word": "zigzag",
+    "definition": "to move in a line that looks like the letter Z",
+    "pos": "v.",
+    "example": "A dark fin was zigzagging through the water.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-26"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 37,
+    "part": 2,
+    "word": "struggle",
+    "definition": "to try very hard to do something difficult",
+    "pos": "v.",
+    "example": "Annie was struggling, too.",
+    "synonyms": "fight",
+    "antonyms": "give up",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-21"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 38,
+    "part": 2,
+    "word": "sink",
+    "definition": "to go down below the surface of water",
+    "pos": "v.",
+    "example": "He started to sink.",
+    "synonyms": "go down",
+    "antonyms": "float, rise",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 39,
+    "part": 2,
+    "word": "slippery",
+    "definition": "smooth or wet and difficult to hold",
+    "pos": "adj.",
+    "example": "It was slippery and alive.",
+    "synonyms": "slick",
+    "antonyms": "rough, dry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 40,
+    "part": 2,
+    "word": "cling",
+    "definition": "to hold on tightly to someone or something",
+    "pos": "v.",
+    "example": "She was clinging to the fin of another dolphin!",
+    "synonyms": "stick, grip",
+    "antonyms": "let go",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 41,
+    "part": 2,
+    "word": "nuzzle",
+    "definition": "to rub or touch someone gently with the nose or mouth",
+    "pos": "v.",
+    "example": "But Sam nuzzled Jack’s head.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 42,
+    "part": 2,
+    "word": "resist",
+    "definition": "to stop yourself from doing something that you want to do",
+    "pos": "v.",
+    "example": "Jack couldn’t resist.",
+    "synonyms": "avoid, refrain",
+    "antonyms": "give in, surrender",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 43,
+    "part": 2,
+    "word": "disappear",
+    "definition": "to go away suddenly so that you cannot be seen",
+    "pos": "v.",
+    "example": "Jack and Annie watched the dolphins until they disappeared.",
+    "synonyms": "vanish",
+    "antonyms": "appear",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-1"
+      },
+      {
+        "book": 5,
+        "id": "mth5-1"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 44,
+    "part": 2,
+    "word": "soak",
+    "definition": "to make something completely wet",
+    "pos": "v.",
+    "example": "It was soaked.",
+    "synonyms": "drench",
+    "antonyms": "dry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 45,
+    "part": 2,
+    "word": "plain",
+    "definition": "simple; not having any decoration or beauty",
+    "pos": "adj.",
+    "example": "“And plain as plain can be!” whispered Jack.",
+    "synonyms": "simple, ordinary",
+    "antonyms": "fancy, beautiful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 46,
+    "part": 2,
+    "word": "treasure",
+    "definition": "something very valuable or important",
+    "pos": "n.",
+    "example": "The pearl’s natural beauty makes it a treasure.",
+    "synonyms": "prize, fortune",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-20"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 47,
+    "part": 2,
+    "word": "irritate",
+    "definition": "to make a part of your body painful or sore",
+    "pos": "v.",
+    "example": "This irritates the oyster.",
+    "synonyms": "annoy, bother",
+    "antonyms": "soothe",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 48,
+    "part": 2,
+    "word": "surround",
+    "definition": "to be everywhere around something",
+    "pos": "v.",
+    "example": "It makes a pearly material to surround the grain of sand.",
+    "synonyms": "encircle, cover",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-42"
+      }
+    ]
+  },
+  {
+    "book": 9,
+    "number": 49,
+    "part": 2,
+    "word": "fade",
+    "definition": "to lose color or brightness; to disappear slowly",
+    "pos": "v.",
+    "example": "The riddle had faded away.",
+    "synonyms": "dim, pale",
+    "antonyms": "brighten",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 9,
+    "number": 50,
+    "part": 2,
+    "word": "shimmer",
+    "definition": "to shine with a soft, trembling light",
+    "pos": "v.",
+    "example": "In its place was one shimmering silver word.",
+    "synonyms": "glow, gleam",
+    "antonyms": "",
+    "existing_word_candidates": []
+  }
+]

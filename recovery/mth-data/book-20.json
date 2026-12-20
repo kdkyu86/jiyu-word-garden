@@ -1,0 +1,689 @@
+[
+  {
+    "book": 20,
+    "number": 1,
+    "part": 1,
+    "word": "stare",
+    "definition": "to look at someone or something for a long time",
+    "pos": "v.",
+    "example": "Annie sat on the porch steps. She stared down the street at the Frog Creek woods.",
+    "synonyms": "gaze, look",
+    "antonyms": "glance, blink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 2,
+    "part": 1,
+    "word": "faint",
+    "definition": "not clear or very quiet to hear",
+    "pos": "adj.",
+    "example": "A faint bark came from the distance. Arf! Arf!",
+    "synonyms": "quiet, soft",
+    "antonyms": "loud, clear",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 3,
+    "part": 1,
+    "word": "grab",
+    "definition": "to take hold of something quickly",
+    "pos": "v.",
+    "example": "He stood up and grabbed his backpack.",
+    "synonyms": "take, seize",
+    "antonyms": "drop, release",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-7"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 4,
+    "part": 1,
+    "word": "wag",
+    "definition": "to move quickly from side to side",
+    "pos": "v.",
+    "example": "A small dog sat in a circle of afternoon sunshine. His tail wagged.",
+    "synonyms": "shake, swing",
+    "antonyms": "stay still",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 5,
+    "part": 1,
+    "word": "spell",
+    "definition": "a piece of magic words",
+    "pos": "n.",
+    "example": "This little dog is under a spell and needs your help.",
+    "synonyms": "magic, charm",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-47"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 6,
+    "part": 1,
+    "word": "flood",
+    "definition": "to fill a space suddenly with a lot of light",
+    "pos": "v.",
+    "example": "Jack opened his eyes. Glaring hot sunlight flooded into the tree house.",
+    "synonyms": "fill, overflow",
+    "antonyms": "dry up",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 7,
+    "part": 1,
+    "word": "protect",
+    "definition": "to keep someone or something safe from harm",
+    "pos": "v.",
+    "example": "“I think they will protect us from the sun,” said Jack.",
+    "synonyms": "guard, save",
+    "antonyms": "hurt, attack",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 8,
+    "part": 1,
+    "word": "drought",
+    "definition": "a long period of time when there is no rain",
+    "pos": "n.",
+    "example": "Australia’s forests go through times of drought (say DROWT).",
+    "synonyms": "dryness",
+    "antonyms": "flood",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 9,
+    "part": 1,
+    "word": "scrawny",
+    "definition": "very thin and not looking strong",
+    "pos": "adj.",
+    "example": "They passed bushes and scrawny trees.",
+    "synonyms": "thin, skinny",
+    "antonyms": "fat, thick",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 10,
+    "part": 1,
+    "word": "nestle",
+    "definition": "to lie down comfortably in a safe place",
+    "pos": "v.",
+    "example": "The “live teddy bear” was nestled in the fork of the tree.",
+    "synonyms": "snuggle, rest",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 11,
+    "part": 1,
+    "word": "cackle",
+    "definition": "a loud, harsh laugh or bird cry",
+    "pos": "n.",
+    "example": "Suddenly, there was a loud, harsh cackle.",
+    "synonyms": "laugh, cry",
+    "antonyms": "whisper",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 12,
+    "part": 1,
+    "word": "weird",
+    "definition": "very strange or unusual",
+    "pos": "adj.",
+    "example": "It stared down at Jack and Annie. Then it let out another cackle. “Weird,” said Jack.",
+    "synonyms": "strange, odd",
+    "antonyms": "normal, common",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 13,
+    "part": 1,
+    "word": "peer",
+    "definition": "to look closely out of a small place",
+    "pos": "v.",
+    "example": "Just then, a small head peered out of its stomach.",
+    "synonyms": "look, peek",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-5"
+      },
+      {
+        "book": 3,
+        "id": "mth3-31"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 14,
+    "part": 1,
+    "word": "graceful",
+    "definition": "moving in a smooth and beautiful way",
+    "pos": "adj.",
+    "example": "Jack couldn’t believe how graceful the kangaroo was.",
+    "synonyms": "beautiful, smooth",
+    "antonyms": "clumsy, awkward",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 15,
+    "part": 1,
+    "word": "creep",
+    "definition": "to move slowly and quietly close to the ground",
+    "pos": "v.",
+    "example": "A moment later, three dogs crept silently into the clearing.",
+    "synonyms": "sneak, crawl",
+    "antonyms": "run, rush",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-0"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 16,
+    "part": 1,
+    "word": "scatter",
+    "definition": "to spread far apart in different directions",
+    "pos": "v.",
+    "example": "He ran over the dry, cracked ground, past scrubby bushes and scattered gum trees.",
+    "synonyms": "spread, separate",
+    "antonyms": "gather, collect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 17,
+    "part": 1,
+    "word": "tremble",
+    "definition": "to shake quickly because you are afraid",
+    "pos": "v.",
+    "example": "Jack reached Annie. Beside her in the grass was the baby kangaroo. It was trembling.",
+    "synonyms": "shake, shiver",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-45"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 18,
+    "part": 1,
+    "word": "escape",
+    "definition": "to get away from a dangerous animal",
+    "pos": "v.",
+    "example": "If she escapes the dingoes, she returns to the joey.",
+    "synonyms": "flee, run away",
+    "antonyms": "stay, catch",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 19,
+    "part": 1,
+    "word": "dive",
+    "definition": "to jump headfirst or quickly into a place",
+    "pos": "v.",
+    "example": "The baby kangaroo took a giant leap and dived headfirst into the pack!",
+    "synonyms": "jump, plunge",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 20,
+    "part": 1,
+    "word": "munch",
+    "definition": "to chew or eat something with a loud crunching sound",
+    "pos": "v.",
+    "example": "He munched the grass, keeping his big eyes on Annie.",
+    "synonyms": "chew, eat",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 21,
+    "part": 1,
+    "word": "choice",
+    "definition": "the act of picking between two or more things",
+    "pos": "n.",
+    "example": "“We don’t have a choice,” said Jack.",
+    "synonyms": "option, pick",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 22,
+    "part": 1,
+    "word": "spread",
+    "definition": "to move and cover a larger area quickly",
+    "pos": "v.",
+    "example": "The fire was spreading quickly!",
+    "synonyms": "grow, extend",
+    "antonyms": "shrink, stop",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-41"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 23,
+    "part": 1,
+    "word": "choke",
+    "definition": "to have trouble breathing because of smoke or food",
+    "pos": "v.",
+    "example": "Jack choked on the smoke. He coughed and rubbed his eyes.",
+    "synonyms": "cough, gasp",
+    "antonyms": "breathe",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 24,
+    "part": 1,
+    "word": "stumble",
+    "definition": "to trip or walk in a clumsy way",
+    "pos": "v.",
+    "example": "He stumbled blindly through the brush. All he could do was follow the sound of Teddy’s barking.",
+    "synonyms": "trip, slip",
+    "antonyms": "stand straight",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-41"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 25,
+    "part": 1,
+    "word": "ledge",
+    "definition": "a narrow, flat shelf of rock",
+    "pos": "n.",
+    "example": "Teddy was standing on a ledge. Behind him was the mouth of a cave.",
+    "synonyms": "shelf, edge",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-33"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 26,
+    "part": 2,
+    "word": "darkness",
+    "definition": "a state of having no light",
+    "pos": "n.",
+    "example": "Jack and Annie walked into the darkness.",
+    "synonyms": "blackness, shade",
+    "antonyms": "light, brightness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 27,
+    "part": 2,
+    "word": "glow",
+    "definition": "to shine with a soft, warm light",
+    "pos": "v.",
+    "example": "A white line began to glow in the air. The glowing line grew until it looked like a giant snake.",
+    "synonyms": "shine, beam",
+    "antonyms": "fade, dim",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-33"
+      },
+      {
+        "book": 5,
+        "id": "mth5-3"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 28,
+    "part": 2,
+    "word": "handprint",
+    "definition": "a mark left by a person's hand",
+    "pos": "n.",
+    "example": "Then glowing handprints appeared below the snake.",
+    "synonyms": "mark, print",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 29,
+    "part": 2,
+    "word": "gasp",
+    "definition": "to breathe in suddenly because you are surprised or scared",
+    "pos": "v.",
+    "example": "Suddenly, Jack felt something thump against his leg. He stopped and gasped.",
+    "synonyms": "pant, blow",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 30,
+    "part": 2,
+    "word": "pour",
+    "definition": "to rain very heavily",
+    "pos": "v.",
+    "example": "Annie pulled Jack toward the mouth of the cave and out, into a pouring rain.",
+    "synonyms": "flood, stream",
+    "antonyms": "drizzle, dry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 31,
+    "part": 2,
+    "word": "char",
+    "definition": "to burn something until it becomes black wood",
+    "pos": "v.",
+    "example": "When Jack looked back at the woods, misty steam was rising from the charred ground and burning bushes.",
+    "synonyms": "burn, scorch",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 32,
+    "part": 2,
+    "word": "disturb",
+    "definition": "to break someone's peace or sleep",
+    "pos": "v.",
+    "example": "Then he closed his eyes and went to sleep, as if he’d never been disturbed at all.",
+    "synonyms": "bother, trouble",
+    "antonyms": "calm, soothe",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 33,
+    "part": 2,
+    "word": "stir",
+    "definition": "to move slightly",
+    "pos": "v.",
+    "example": "Joey stirred in his pack. Suddenly, Jack remembered something.",
+    "synonyms": "move, wake",
+    "antonyms": "stay still",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 34,
+    "part": 2,
+    "word": "muddy",
+    "definition": "covered with thick, wet dirt",
+    "pos": "adj.",
+    "example": "Without even a bark, the little dog took off across the wet, muddy ground.",
+    "synonyms": "dirty, wet",
+    "antonyms": "clean, dry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 35,
+    "part": 2,
+    "word": "drizzle",
+    "definition": "a very light, soft rain",
+    "pos": "n.",
+    "example": "The rain turned to a drizzle. Then the drizzle turned to a light sprinkle.",
+    "synonyms": "mist, light rain",
+    "antonyms": "heavy rain, downpour",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 36,
+    "part": 2,
+    "word": "relief",
+    "definition": "a warm feeling of happiness when danger stops",
+    "pos": "n.",
+    "example": "They laughed and clapped with relief.",
+    "synonyms": "comfort, calm",
+    "antonyms": "worry, fear",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 37,
+    "part": 2,
+    "word": "graceful",
+    "definition": "moving in a smooth, beautiful way",
+    "pos": "adj.",
+    "example": "She bounded gracefully away through the charred forest.",
+    "synonyms": "beautiful, smooth",
+    "antonyms": "clumsy, awkward",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 38,
+    "part": 2,
+    "word": "myth",
+    "definition": "an ancient story that explains how the world began",
+    "pos": "n.",
+    "example": "In Aborigine myth, the Rainbow Serpent not only brings rain but also helped create the world.",
+    "synonyms": "story, tale",
+    "antonyms": "fact, truth",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 39,
+    "part": 2,
+    "word": "ceremony",
+    "definition": "a special formal act or event to honor a tradition",
+    "pos": "n.",
+    "example": "In special ceremonies, they honor the Rainbow Serpent by painting their handprints on the magic snake.",
+    "synonyms": "event, show",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 40,
+    "part": 2,
+    "word": "shiver",
+    "definition": "to shake quickly because you are cold or scared",
+    "pos": "v.",
+    "example": "Though the air was warm again, he shivered.",
+    "synonyms": "shake, tremble",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-36"
+      },
+      {
+        "book": 5,
+        "id": "mth5-8"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 41,
+    "part": 2,
+    "word": "enchantress",
+    "definition": "a woman who uses magic or spells",
+    "pos": "n.",
+    "example": "She threw her arms around the enchantress.",
+    "synonyms": "witch, magician",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-45"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 42,
+    "part": 2,
+    "word": "precious",
+    "definition": "very valuable or special",
+    "pos": "adj.",
+    "example": "This watch teaches him that time is very precious.",
+    "synonyms": "valuable, dear",
+    "antonyms": "worthless, cheap",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 43,
+    "part": 2,
+    "word": "ancient",
+    "definition": "from a very long time ago",
+    "pos": "adj.",
+    "example": "This painting teaches him there is mystery, magic, and wisdom in the traditions of ancient peoples.",
+    "synonyms": "old, historic",
+    "antonyms": "modern, new",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-14"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 44,
+    "part": 2,
+    "word": "lesson",
+    "definition": "something that you learn from experience or school",
+    "pos": "n.",
+    "example": "“Thank you,” she said, “for helping this boy learn his lessons.”",
+    "synonyms": "class, moral",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 45,
+    "part": 2,
+    "word": "spell",
+    "definition": "a piece of magic words or a curse",
+    "pos": "n.",
+    "example": "“Thank you for breaking the spell.”",
+    "synonyms": "magic, charm",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-47"
+      }
+    ]
+  },
+  {
+    "book": 20,
+    "number": 46,
+    "part": 2,
+    "word": "freckle",
+    "definition": "a small brown spot on the skin",
+    "pos": "n.",
+    "example": "He had a friendly freckled face and twinkly dark eyes.",
+    "synonyms": "spot, dot",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 47,
+    "part": 2,
+    "word": "sheepish",
+    "definition": "feeling silly or embarrassed",
+    "pos": "adj.",
+    "example": "The boy grinned sheepishly.",
+    "synonyms": "shy, embarrassed",
+    "antonyms": "bold, confident",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 48,
+    "part": 2,
+    "word": "accidental",
+    "definition": "happening by chance or mistake",
+    "pos": "adj.",
+    "example": "“I accidentally changed myself into a dog,” he said.",
+    "synonyms": "chance, unintended",
+    "antonyms": "planned, intentional",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 49,
+    "part": 2,
+    "word": "library",
+    "definition": "a place where books are kept for people to read",
+    "pos": "n.",
+    "example": "“Ted is training to work in my library at Camelot,” said Morgan.",
+    "synonyms": "bookroom",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 20,
+    "number": 50,
+    "part": 2,
+    "word": "dazed",
+    "definition": "confused and unable to think clearly",
+    "pos": "adj.",
+    "example": "He felt dazed as they walked silently through the Frog Creek woods.",
+    "synonyms": "confused, shocked",
+    "antonyms": "clear, alert",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-45"
+      }
+    ]
+  }
+]

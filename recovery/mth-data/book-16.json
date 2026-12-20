@@ -1,0 +1,641 @@
+[
+  {
+    "book": 16,
+    "number": 1,
+    "part": 1,
+    "word": "awake",
+    "definition": "not sleeping",
+    "pos": "adj.",
+    "example": "“You awake?” Annie’s voice came out of the dark.",
+    "synonyms": "conscious, alert",
+    "antonyms": "asleep, sleeping",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 2,
+    "part": 1,
+    "word": "sunrise",
+    "definition": "the time in the morning when the sun first appears",
+    "pos": "n.",
+    "example": "“We have to get to the tree house before sunrise.”",
+    "synonyms": "dawn, daybreak",
+    "antonyms": "sunset, dusk",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 3,
+    "part": 1,
+    "word": "waste",
+    "definition": "to use something carelessly or without need",
+    "pos": "v.",
+    "example": "“I didn’t want to waste any time,” said Jack.",
+    "synonyms": "spend, misuse",
+    "antonyms": "save, protect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 4,
+    "part": 1,
+    "word": "mission",
+    "definition": "an important job or task that someone is sent to do",
+    "pos": "n.",
+    "example": "“Are you ready for your next mission?”",
+    "synonyms": "task, duty",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 5,
+    "part": 1,
+    "word": "shiver",
+    "definition": "to shake slightly because you are cold or excited",
+    "pos": "v.",
+    "example": "Jack shivered with excitement as he pointed at the book’s cover.",
+    "synonyms": "shake, tremble",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-36"
+      },
+      {
+        "book": 5,
+        "id": "mth5-8"
+      }
+    ]
+  },
+  {
+    "book": 16,
+    "number": 6,
+    "part": 1,
+    "word": "stream",
+    "definition": "to flow or shine in a continuous bright line",
+    "pos": "v.",
+    "example": "Warm sunshine streamed into the tree house.",
+    "synonyms": "flow, pour",
+    "antonyms": "trickle, stop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 7,
+    "part": 1,
+    "word": "similar",
+    "definition": "looking or being almost the same, but not exactly",
+    "pos": "adj.",
+    "example": "His clothes were similar to the ones he’d worn in the Roman town of Pompeii: a tunic and sandals.",
+    "synonyms": "like, alike",
+    "antonyms": "different, unlike",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 8,
+    "part": 1,
+    "word": "column",
+    "definition": "a tall, thick stone post used to support a building",
+    "pos": "n.",
+    "example": "Beyond the field were red-brick buildings with columns and huge crowds of people.",
+    "synonyms": "pillar, post",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 9,
+    "part": 1,
+    "word": "festival",
+    "definition": "a special day or time with a lot of fun events or games",
+    "pos": "n.",
+    "example": "... more than 40,000 people traveled to Olympia, the town where the festival of athletic games took place.",
+    "synonyms": "celebration, fair",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 10,
+    "part": 1,
+    "word": "nudge",
+    "definition": "to push someone gently with your elbow to get attention",
+    "pos": "v.",
+    "example": "He nudged Annie to move along.",
+    "synonyms": "poke, push",
+    "antonyms": "pull",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 11,
+    "part": 1,
+    "word": "philosopher",
+    "definition": "a wise thinker who studies life, truth, and wisdom",
+    "pos": "n.",
+    "example": "“You may have heard of me,” the man said. “I am a philosopher.”",
+    "synonyms": "thinker, scholar",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 12,
+    "part": 1,
+    "word": "wisdom",
+    "definition": "great knowledge that comes from learning and experience",
+    "pos": "n.",
+    "example": "“A lover of wisdom,” said Plato.",
+    "synonyms": "intelligence, knowledge",
+    "antonyms": "foolishness, ignorance",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 13,
+    "part": 1,
+    "word": "puzzle",
+    "definition": "to make someone feel confused or unsure",
+    "pos": "v.",
+    "example": "Plato looked puzzled.",
+    "synonyms": "confuse, baffle",
+    "antonyms": "clear up, explain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 14,
+    "part": 1,
+    "word": "brilliant",
+    "definition": "extremely clever, smart, or talented",
+    "pos": "adj.",
+    "example": "“This was written by a brilliant poet—a friend of mine, in fact.”",
+    "synonyms": "smart, intelligent",
+    "antonyms": "stupid, foolish",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 15,
+    "part": 1,
+    "word": "scroll",
+    "definition": "a long roll of paper used for writing stories",
+    "pos": "n.",
+    "example": "With him was a young woman dressed in a long tunic with a colored border. She was holding a scroll.",
+    "synonyms": "roll, document",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-30"
+      }
+    ]
+  },
+  {
+    "book": 16,
+    "number": 16,
+    "part": 1,
+    "word": "anonymous",
+    "definition": "made or written by someone whose name is hidden",
+    "pos": "adj.",
+    "example": "“No, anonymous means that no one knows who wrote it,” said Plato.",
+    "synonyms": "unknown, nameless",
+    "antonyms": "known, named",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 17,
+    "part": 1,
+    "word": "risk",
+    "definition": "the danger of something bad or hurtful happening",
+    "pos": "n.",
+    "example": "“I’m afraid the risk is too great,” said Plato.",
+    "synonyms": "danger, peril",
+    "antonyms": "safety, security",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 18,
+    "part": 1,
+    "word": "promise",
+    "definition": "to say certainly that you will do something",
+    "pos": "v.",
+    "example": "“They will,” said Jack. “I promise.”",
+    "synonyms": "swear, vow",
+    "antonyms": "break trust",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 19,
+    "part": 1,
+    "word": "democracy",
+    "definition": "a system of government where citizens choose rulers",
+    "pos": "n.",
+    "example": "“I’m sorry,” said Plato. “My country is a democracy.”",
+    "synonyms": "republic, free country",
+    "antonyms": "dictatorship",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 20,
+    "part": 1,
+    "word": "citizen",
+    "definition": "a person who belongs to a country and has rights there",
+    "pos": "n.",
+    "example": "“We believe in freedom for our citizens. But I’m afraid right now that only means men.”",
+    "synonyms": "national, resident",
+    "antonyms": "foreigner, alien",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 21,
+    "part": 1,
+    "word": "invent",
+    "definition": "to make or design something for the first time",
+    "pos": "v.",
+    "example": "Ancient Greeks invented gyms.",
+    "synonyms": "create, design",
+    "antonyms": "copy, destroy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 22,
+    "part": 1,
+    "word": "sacred",
+    "definition": "very holy and connected to a god",
+    "pos": "adj.",
+    "example": "“The olive tree is our sacred tree,” he said.",
+    "synonyms": "holy, divine",
+    "antonyms": "secular, unholy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 23,
+    "part": 1,
+    "word": "victory",
+    "definition": "success in winning a game or a war",
+    "pos": "n.",
+    "example": "“She’s Nike, the goddess of victory,” said Plato.",
+    "synonyms": "win, triumph",
+    "antonyms": "defeat, loss",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 24,
+    "part": 1,
+    "word": "temple",
+    "definition": "a special building where people worship a god",
+    "pos": "n.",
+    "example": "They stepped through the door. It was a temple.",
+    "synonyms": "shrine, holy place",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 25,
+    "part": 1,
+    "word": "obey",
+    "definition": "to do what a law, rule, or person tells you to do",
+    "pos": "v.",
+    "example": "And they promised to obey the rules of the games.",
+    "synonyms": "follow, mind",
+    "antonyms": "disobey, break",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 26,
+    "part": 2,
+    "word": "shout",
+    "definition": "to speak or cry out in a very loud voice",
+    "pos": "v.",
+    "example": "Everyone was shouting and cheering.",
+    "synonyms": "yell, scream",
+    "antonyms": "whisper, murmur",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 27,
+    "part": 2,
+    "word": "march",
+    "definition": "to walk with regular, even steps like a soldier",
+    "pos": "v.",
+    "example": "Behind them marched the Olympic athletes—the best in all of Greece.",
+    "synonyms": "walk, parade",
+    "antonyms": "crawl, stumble",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 28,
+    "part": 2,
+    "word": "event",
+    "definition": "a specific race or contest in a sports program",
+    "pos": "n.",
+    "example": "“Foot races are the oldest event of the Olympics”.",
+    "synonyms": "contest, race",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 29,
+    "part": 2,
+    "word": "armor",
+    "definition": "a heavy metal clothing worn by soldiers to protect their bodies",
+    "pos": "n.",
+    "example": "“They race wearing full armor,” said Plato.",
+    "synonyms": "shield, protection",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-10"
+      }
+    ]
+  },
+  {
+    "book": 16,
+    "number": 30,
+    "part": 2,
+    "word": "gasp",
+    "definition": "to breathe in suddenly because you are surprised or shocked",
+    "pos": "v.",
+    "example": "Jack gasped. It was Annie’s hand waving!",
+    "synonyms": "pant, catch breath",
+    "antonyms": "exhale",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 16,
+    "number": 31,
+    "part": 2,
+    "word": "horror",
+    "definition": "a strong feeling of shock, fear, or dread",
+    "pos": "n.",
+    "example": "Jack stared in horror at Annie.",
+    "synonyms": "shock, terror",
+    "antonyms": "delight, joy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 32,
+    "part": 2,
+    "word": "serious",
+    "definition": "very important and needing quiet, careful thought",
+    "pos": "adj.",
+    "example": "“Of course not,” said Plato. “We take the games very seriously”.",
+    "synonyms": "earnest, grave",
+    "antonyms": "playful, funny",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 33,
+    "part": 2,
+    "word": "wild",
+    "definition": "extremely excited, loud, or uncontrolled",
+    "pos": "adj.",
+    "example": "The crowd went wild.",
+    "synonyms": "crazy, frantic",
+    "antonyms": "calm, quiet",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 34,
+    "part": 2,
+    "word": "notice",
+    "definition": "to see, hear, or become aware of something",
+    "pos": "v.",
+    "example": "Annie was too busy cheering to notice anything.",
+    "synonyms": "see, spot",
+    "antonyms": "ignore, miss",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 35,
+    "part": 2,
+    "word": "guard",
+    "definition": "a person whose job is to watch and protect a place or capture lawbreakers",
+    "pos": "n.",
+    "example": "But two big guards got to Annie first.",
+    "synonyms": "watchman, officer",
+    "antonyms": "intruder",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 36,
+    "part": 2,
+    "word": "angry",
+    "definition": "feeling or showing strong displeasure or rage",
+    "pos": "adj.",
+    "example": "Annie looked surprised. Then she looked angry.",
+    "synonyms": "mad, furious",
+    "antonyms": "happy, calm",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 37,
+    "part": 2,
+    "word": "rush",
+    "definition": "to move or run with great speed",
+    "pos": "v.",
+    "example": "Jack rushed down the steps of the viewing stand.",
+    "synonyms": "dash, hurry",
+    "antonyms": "dawdle, slow down",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 38,
+    "part": 2,
+    "word": "arrest",
+    "definition": "to catch a person and hold them by the power of law",
+    "pos": "v.",
+    "example": "The crowd began to shout, “Arrest her! Arrest her!”",
+    "synonyms": "catch, capture",
+    "antonyms": "release, free",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 39,
+    "part": 2,
+    "word": "stare",
+    "definition": "to look at something for a long time with wide, open eyes",
+    "pos": "v.",
+    "example": "The guards stared in awe at the horse.",
+    "synonyms": "gaze, glare",
+    "antonyms": "glance, peek",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 40,
+    "part": 2,
+    "word": "murmur",
+    "definition": "to make a low, continuous, and quiet sound",
+    "pos": "v.",
+    "example": "The crowd murmured with excitement and wonder.",
+    "synonyms": "whisper, mutter",
+    "antonyms": "shout, roar",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 41,
+    "part": 2,
+    "word": "awe",
+    "definition": "a strong feeling of respect and wonder",
+    "pos": "n.",
+    "example": "The guards stared in awe at the horse.",
+    "synonyms": "wonder, amazement",
+    "antonyms": "boredom, contempt",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 42,
+    "part": 2,
+    "word": "dash",
+    "definition": "to run or move somewhere very quickly",
+    "pos": "v.",
+    "example": "Annie broke free and dashed over to Jack.",
+    "synonyms": "rush, sprint",
+    "antonyms": "walk, linger",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-30"
+      }
+    ]
+  },
+  {
+    "book": 16,
+    "number": 43,
+    "part": 2,
+    "word": "climb",
+    "definition": "to go up or get into something using your hands and feet",
+    "pos": "v.",
+    "example": "Jack and Annie had already climbed over the wall and into the waiting chariot.",
+    "synonyms": "mount, scale",
+    "antonyms": "descend, drop",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-4"
+      }
+    ]
+  },
+  {
+    "book": 16,
+    "number": 44,
+    "part": 2,
+    "word": "rear",
+    "definition": "to rise up on the back legs",
+    "pos": "v.",
+    "example": "The horse reared and pawed the air.",
+    "synonyms": "rise, lift",
+    "antonyms": "fall, sink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 45,
+    "part": 2,
+    "word": "crouch",
+    "definition": "to lower your body close to the ground by bending your knees",
+    "pos": "v.",
+    "example": "He squeezed them shut and crouched down in the chariot.",
+    "synonyms": "duck, kneel",
+    "antonyms": "stand, straighten",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-16"
+      }
+    ]
+  },
+  {
+    "book": 16,
+    "number": 46,
+    "part": 2,
+    "word": "wistful",
+    "definition": "sad and thinking about something happy in the past",
+    "pos": "adj.",
+    "example": "“I did one fun thing,” Annie said wistfully.",
+    "synonyms": "longing, thoughtful",
+    "antonyms": "happy, joyful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 47,
+    "part": 2,
+    "word": "addition",
+    "definition": "a new thing that is added to something else",
+    "pos": "n.",
+    "example": "“Her story will be a great addition to my Camelot library.”",
+    "synonyms": "inclusion, extra",
+    "antonyms": "subtraction, removal",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 48,
+    "part": 2,
+    "word": "thinker",
+    "definition": "a clever person who spends a lot of time thinking deeply",
+    "pos": "n.",
+    "example": "“He was one of the greatest thinkers who ever lived.”",
+    "synonyms": "philosopher, scholar",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 49,
+    "part": 2,
+    "word": "character",
+    "definition": "a person or magical animal in a story book",
+    "pos": "n.",
+    "example": "“In the night, you can see all the story characters that saved you on your last four missions,” said Morgan.",
+    "synonyms": "figure, person",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 16,
+    "number": 50,
+    "part": 2,
+    "word": "constellation",
+    "definition": "a group of stars that forms a shape and has a name",
+    "pos": "n.",
+    "example": "“Hercules is a constellation,” said Morgan.",
+    "synonyms": "star group, cluster",
+    "antonyms": "",
+    "existing_word_candidates": []
+  }
+]

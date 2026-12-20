@@ -1,0 +1,660 @@
+[
+  {
+    "book": 11,
+    "number": 1,
+    "part": 1,
+    "word": "delicate",
+    "definition": "small, thin, and beautiful in a gentle way",
+    "pos": "adj.",
+    "example": "In the shadows stood a small, delicate animal.",
+    "synonyms": "gentle, fragile",
+    "antonyms": "rough, strong",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 2,
+    "part": 1,
+    "word": "sway",
+    "definition": "to move slowly from side to side",
+    "pos": "v.",
+    "example": "Its rope ladder swayed in the shadows below.",
+    "synonyms": "swing, wave",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-39"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 3,
+    "part": 1,
+    "word": "whirl",
+    "definition": "to turn around very quickly",
+    "pos": "v.",
+    "example": "Jack and Annie whirled around.",
+    "synonyms": "spin, turn",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-18"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 4,
+    "part": 1,
+    "word": "appear",
+    "definition": "to suddenly come into sight",
+    "pos": "v.",
+    "example": "Morgan le Fay had appeared out of nowhere.",
+    "synonyms": "show up",
+    "antonyms": "vanish, disappear",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 5,
+    "part": 1,
+    "word": "squeeze",
+    "definition": "to press something tightly together",
+    "pos": "v.",
+    "example": "Jack squeezed his eyes shut.",
+    "synonyms": "press, shut",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-35"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 6,
+    "part": 1,
+    "word": "peek",
+    "definition": "to look quickly or secretly at something",
+    "pos": "v.",
+    "example": "Annie peeked out and laughed. “Hey, there,” she said.",
+    "synonyms": "look, peep",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-38"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 7,
+    "part": 1,
+    "word": "imagine",
+    "definition": "to form a picture or idea in your mind",
+    "pos": "v.",
+    "example": "He saw ... tons of birds and animals—more than he had ever imagined in one place.",
+    "synonyms": "think, picture",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 8,
+    "part": 1,
+    "word": "migrate",
+    "definition": "(of animals) to travel to another place for food or warmer weather",
+    "pos": "v.",
+    "example": "Every year, in late spring, thousands of zebras and gazelles ... wildebeests migrate from Tanzania to Kenya.",
+    "synonyms": "move, travel",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 9,
+    "part": 1,
+    "word": "rush",
+    "definition": "moving or flowing very fast",
+    "pos": "adj./v.",
+    "example": "They stared down nervously at the rushing water.",
+    "synonyms": "fast, flowing",
+    "antonyms": "slow, calm",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 10,
+    "part": 1,
+    "word": "unroll",
+    "definition": "to open something up that was rolled into a tube",
+    "pos": "v.",
+    "example": "Jack unrolled the ancient scroll and read aloud.",
+    "synonyms": "open, spread",
+    "antonyms": "roll up",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 11,
+    "part": 1,
+    "word": "avoid",
+    "definition": "to stay away from someone or something",
+    "pos": "v.",
+    "example": "For this reason, lions tend to avoid giraffes.",
+    "synonyms": "dodge, shun",
+    "antonyms": "meet, face",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 12,
+    "part": 1,
+    "word": "dizzy",
+    "definition": "feeling like everything is spinning around you",
+    "pos": "adj.",
+    "example": "But in the hazy afternoon light, all the stripes made him dizzy.",
+    "synonyms": "shaky, spinning",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 13,
+    "part": 1,
+    "word": "depend",
+    "definition": "to need the help of someone or something to live or work",
+    "pos": "v.",
+    "example": "Wow, thought Jack. Each animal depends on the one that goes before.",
+    "synonyms": "rely on, trust",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 14,
+    "part": 1,
+    "word": "jog",
+    "definition": "to run at a slow, steady pace",
+    "pos": "v.",
+    "example": "Then he jogged toward the river.",
+    "synonyms": "trot, run",
+    "antonyms": "sprint, walk",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 15,
+    "part": 1,
+    "word": "vanish",
+    "definition": "to disappear suddenly and completely",
+    "pos": "v.",
+    "example": "She had vanished. “Annie?” he called.",
+    "synonyms": "disappear",
+    "antonyms": "appear",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 16,
+    "part": 1,
+    "word": "slip",
+    "definition": "to slide accidentally and lose your balance",
+    "pos": "v.",
+    "example": "“I slipped,” she said. “It feels like quicksand.”",
+    "synonyms": "slide, fall",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 17,
+    "part": 1,
+    "word": "sink",
+    "definition": "to go down slowly below the surface of water or mud",
+    "pos": "v.",
+    "example": "“I’m sinking.” She was sinking. The mud was up to her neck.",
+    "synonyms": "go down",
+    "antonyms": "float, rise",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 18,
+    "part": 1,
+    "word": "wail",
+    "definition": "to cry out loudly because of sadness or fear",
+    "pos": "v.",
+    "example": "“I’m still sinking!” Annie wailed.",
+    "synonyms": "cry, scream",
+    "antonyms": "laugh, cheer",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 19,
+    "part": 1,
+    "word": "concentrate",
+    "definition": "to give all your attention to what you are doing",
+    "pos": "v.",
+    "example": "“Concentrate, Annie,” said Jack, trying not to slip down the bank.",
+    "synonyms": "focus",
+    "antonyms": "ignore, daydream",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 20,
+    "part": 1,
+    "word": "lunge",
+    "definition": "to make a sudden, powerful move forward to grab something",
+    "pos": "v.",
+    "example": "In a burst of fury, she let go of the branch. She lunged for the roots.",
+    "synonyms": "leap, dive",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 21,
+    "part": 1,
+    "word": "trample",
+    "definition": "to step on something very hard and crush it",
+    "pos": "v.",
+    "example": "“Annie,” he cried, “let’s go before we get trampled!”",
+    "synonyms": "crush, stomp",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 22,
+    "part": 1,
+    "word": "scramble",
+    "definition": "to move or climb quickly using hands and feet",
+    "pos": "v.",
+    "example": "The wildebeests were scrambling safely over the riverbank.",
+    "synonyms": "rush",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-20"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 23,
+    "part": 1,
+    "word": "predator",
+    "definition": "an animal that hunts and eats other animals",
+    "pos": "n.",
+    "example": "On the African plains, the hyena is the ruling predator after the lion.",
+    "synonyms": "hunter",
+    "antonyms": "prey",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 24,
+    "part": 1,
+    "word": "coward",
+    "definition": "a person or animal that is easily scared and not brave",
+    "pos": "n.",
+    "example": "The hyena has a reputation for being a thief and a coward.",
+    "synonyms": "",
+    "antonyms": "hero, warrior",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 25,
+    "part": 1,
+    "word": "scurry",
+    "definition": "to run with quick, short steps",
+    "pos": "v.",
+    "example": "The hyenas yelped and scurried off.",
+    "synonyms": "rush, dash",
+    "antonyms": "stroll, crawl",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 26,
+    "part": 2,
+    "word": "freeze",
+    "definition": "to stand completely still from fear or surprise",
+    "pos": "v.",
+    "example": "Jack and Annie stood frozen as an elephant stepped out of the shadows.",
+    "synonyms": "stop",
+    "antonyms": "move",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 27,
+    "part": 2,
+    "word": "wade",
+    "definition": "to walk through water that is not very deep",
+    "pos": "v.",
+    "example": "It waded into the pond and dipped its trunk into the water.",
+    "synonyms": "paddle, walk",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-6"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 28,
+    "part": 2,
+    "word": "sidetrack",
+    "definition": "to turn away from the main plan or path",
+    "pos": "v.",
+    "example": "He was tired of Annie getting sidetracked.",
+    "synonyms": "distract",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 29,
+    "part": 2,
+    "word": "grunt",
+    "definition": "a short, deep sound made by a person or animal",
+    "pos": "n./v.",
+    "example": "When Jack was clean, the elephant let out a grunt.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 30,
+    "part": 2,
+    "word": "flutter",
+    "definition": "to flap wings quickly without flying far",
+    "pos": "v.",
+    "example": "The bird kept fluttering around them.",
+    "synonyms": "flap, wave",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 31,
+    "part": 2,
+    "word": "dapple",
+    "definition": "marked with spots of light and shadow",
+    "pos": "adj./v.",
+    "example": "Green leaves and vines swayed in the dappled light.",
+    "synonyms": "spotted",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 32,
+    "part": 2,
+    "word": "warrior",
+    "definition": "a person who fights in a battle; a brave soldier",
+    "pos": "n.",
+    "example": "And there it was: a little gray bird, a beehive, and a tall, painted warrior with a spear.",
+    "synonyms": "soldier, fighter",
+    "antonyms": "coward",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 33,
+    "part": 2,
+    "word": "scatter",
+    "definition": "to move away quickly in different directions",
+    "pos": "v.",
+    "example": "They waved them near the tree, and the bees scattered.",
+    "synonyms": "separate, spread",
+    "antonyms": "gather, collect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 34,
+    "part": 2,
+    "word": "jiggle",
+    "definition": "to move back and forth with quick, short shakes",
+    "pos": "v.",
+    "example": "Next, Jack grabbed the tree branch and jiggled it.",
+    "synonyms": "shake, wiggle",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 35,
+    "part": 2,
+    "word": "beware",
+    "definition": "to be very careful of danger or a threat",
+    "pos": "v.",
+    "example": "But beware of the danger that’s all around me.",
+    "synonyms": "watch out, look out",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-28"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 36,
+    "part": 2,
+    "word": "trespass",
+    "definition": "to go onto someone else's land without permission",
+    "pos": "v.",
+    "example": "“I’m sorry we were trespassing,” said Jack.",
+    "synonyms": "intrude",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 37,
+    "part": 2,
+    "word": "unwrap",
+    "definition": "to remove the paper or cloth covering from something",
+    "pos": "v.",
+    "example": "As Jack unwrapped the bread, his hands shook.",
+    "synonyms": "open",
+    "antonyms": "wrap, cover",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 38,
+    "part": 2,
+    "word": "dignified",
+    "definition": "calm, serious, and deserving of respect",
+    "pos": "adj.",
+    "example": "He had a kind, dignified smile.",
+    "synonyms": "noble, proud",
+    "antonyms": "silly, rude",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 39,
+    "part": 2,
+    "word": "gracefully",
+    "definition": "moving in a beautiful, smooth, and controlled way",
+    "pos": "adv.",
+    "example": "Then the warrior turned gracefully and vanished into the trees.",
+    "synonyms": "elegantly",
+    "antonyms": "clumsily",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 40,
+    "part": 2,
+    "word": "distance",
+    "definition": "a place that is far away",
+    "pos": "n.",
+    "example": "As they walked back toward the tree house, they saw the wildebeests in the distance",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 41,
+    "part": 2,
+    "word": "crouch",
+    "definition": "to lower your body close to the ground by bending your knees",
+    "pos": "v.",
+    "example": "Jack and Annie crouched in the tall grass.",
+    "synonyms": "duck, bend",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-16"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 42,
+    "part": 2,
+    "word": "pride",
+    "definition": "a group of lions that live and hunt together",
+    "pos": "n.",
+    "example": "After a pride of lions has eaten, they rest for a few hours.",
+    "synonyms": "herd",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 43,
+    "part": 2,
+    "word": "flick",
+    "definition": "to move something with a short, quick movement",
+    "pos": "v.",
+    "example": "The lion flicked his tail.",
+    "synonyms": "twitch, wave",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 44,
+    "part": 2,
+    "word": "pierce",
+    "definition": "looking very sharp, bright, and powerful",
+    "pos": "adj./v.",
+    "example": "His piercing yellow eyes met Jack’s.",
+    "synonyms": "sharp, intense",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 45,
+    "part": 2,
+    "word": "dash",
+    "definition": "to run or move somewhere very quickly",
+    "pos": "v.",
+    "example": "When the rope ladder was just a few feet away, Jack and Annie dashed out ... to the rope ladder.",
+    "synonyms": "rush, sprint",
+    "antonyms": "stroll, walk",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-30"
+      }
+    ]
+  },
+  {
+    "book": 11,
+    "number": 46,
+    "part": 2,
+    "word": "shimmer",
+    "definition": "to shine with a soft, trembling light",
+    "pos": "v.",
+    "example": "In its place was one shimmering word: HONEY.",
+    "synonyms": "shine, glow",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 47,
+    "part": 2,
+    "word": "calm",
+    "definition": "to become quiet, peaceful, and relaxed",
+    "pos": "v. / adj.",
+    "example": "Jack took another moment to calm down.",
+    "synonyms": "relax",
+    "antonyms": "panic, worry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 48,
+    "part": 2,
+    "word": "full",
+    "definition": "containing as much as possible; having no more room for food",
+    "pos": "adj.",
+    "example": "“I’m full from our picnic,” said Annie.",
+    "synonyms": "hungry, empty",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 49,
+    "part": 2,
+    "word": "scare",
+    "definition": "to make someone or something afraid",
+    "pos": "v.",
+    "example": "“And we scared off two hyenas.”",
+    "synonyms": "frighten, terrify",
+    "antonyms": "comfort",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 11,
+    "number": 50,
+    "part": 2,
+    "word": "migrate",
+    "definition": "to travel a long way to find food, water, or warmer weather",
+    "pos": "v.",
+    "example": "\"... because you were helping a million wildebeests migrate across a river.”",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  }
+]

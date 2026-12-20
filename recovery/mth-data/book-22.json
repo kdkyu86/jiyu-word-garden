@@ -1,0 +1,685 @@
+[
+  {
+    "book": 22,
+    "number": 1,
+    "part": 1,
+    "word": "whisper",
+    "definition": "to speak in a very quiet and soft voice",
+    "pos": "v.",
+    "example": "“Wake up, Jack!” Annie whispered.",
+    "synonyms": "murmur, mumble",
+    "antonyms": "shout, scream",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-1"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 2,
+    "part": 1,
+    "word": "scramble",
+    "definition": "to move or climb quickly using hands and feet",
+    "pos": "v.",
+    "example": "“I know, I know,” said Jack, scrambling out of bed.",
+    "synonyms": "rush, hurry",
+    "antonyms": "walk slowly",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-20"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 3,
+    "part": 1,
+    "word": "journey",
+    "definition": "a long trip from one place to another",
+    "pos": "n.",
+    "example": "They had met her on their journey to the Civil War.",
+    "synonyms": "trip, travel",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 4,
+    "part": 1,
+    "word": "frown",
+    "definition": "to bring your eyebrows together because you are worried or angry",
+    "pos": "v.",
+    "example": "Jack frowned. “Uh-oh,” said Annie.",
+    "synonyms": "scowl",
+    "antonyms": "smile, grin",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 5,
+    "part": 1,
+    "word": "sigh",
+    "definition": "to let out a long, deep breath because you are sad or tired",
+    "pos": "v.",
+    "example": "“Another war,” said Jack, sighing.",
+    "synonyms": "gasp, groan",
+    "antonyms": "laugh",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-0"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 6,
+    "part": 1,
+    "word": "shiver",
+    "definition": "to shake quickly because you are cold or scared",
+    "pos": "v.",
+    "example": "Jack shivered. The wind blew hard.",
+    "synonyms": "tremble, shake",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-36"
+      },
+      {
+        "book": 5,
+        "id": "mth5-8"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 7,
+    "part": 1,
+    "word": "independence",
+    "definition": "freedom from being ruled or controlled by another country",
+    "pos": "n.",
+    "example": "From 1775 until 1782, American “patriots” fought for independence from Britain.",
+    "synonyms": "freedom, liberty",
+    "antonyms": "control, slavery",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 8,
+    "part": 1,
+    "word": "misty",
+    "definition": "covered with tiny drops of water in the air; foggy",
+    "pos": "adj.",
+    "example": "In the misty distance was a campfire.",
+    "synonyms": "foggy, cloudy",
+    "antonyms": "clear, bright",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-9"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 9,
+    "part": 1,
+    "word": "musket",
+    "definition": "a long, heavy, old-fashioned gun used by soldiers long ago",
+    "pos": "n.",
+    "example": "Several men sat around the fire. They all held muskets.",
+    "synonyms": "rifle, gun",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 10,
+    "part": 1,
+    "word": "sneak",
+    "definition": "to move silently and secretly so no one can see you",
+    "pos": "v.",
+    "example": "“Let’s sneak closer and get a better look at their uniforms.”",
+    "synonyms": "creep, slip",
+    "antonyms": "run openly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 11,
+    "part": 1,
+    "word": "swirl",
+    "definition": "to move quickly in a twisting or spinning circle",
+    "pos": "v.",
+    "example": "More snow flurries swirled in the twilight.",
+    "synonyms": "spin, twist",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-43"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 12,
+    "part": 1,
+    "word": "tattered",
+    "definition": "torn and looking old and ragged",
+    "pos": "adj.",
+    "example": "Some even had their feet wrapped in tattered cloth.",
+    "synonyms": "ragged, torn",
+    "antonyms": "new, neat",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 13,
+    "part": 1,
+    "word": "crouch",
+    "definition": "to bend your knees and get very close to the ground",
+    "pos": "v.",
+    "example": "But Annie took off again. She crouched behind a rock.",
+    "synonyms": "duck, bend",
+    "antonyms": "stand up",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-16"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 14,
+    "part": 1,
+    "word": "serious",
+    "definition": "not joking; thinking deeply about dangerous things",
+    "pos": "adj.",
+    "example": "“It’s not a game, Annie,” Jack whispered back. “It’s war. Be serious.”",
+    "synonyms": "grave, solemn",
+    "antonyms": "playful, silly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 15,
+    "part": 1,
+    "word": "disappear",
+    "definition": "to go away suddenly so that you cannot be seen",
+    "pos": "v.",
+    "example": "Soon they all disappeared into the cold mist.",
+    "synonyms": "vanish, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-1"
+      },
+      {
+        "book": 5,
+        "id": "mth5-1"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 16,
+    "part": 1,
+    "word": "hiss",
+    "definition": "to make a sharp, soft \"s\" sound",
+    "pos": "v.",
+    "example": "Wet snowflakes hissed in the dark.",
+    "synonyms": "fizz, sizzle",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 17,
+    "part": 1,
+    "word": "gather",
+    "definition": "to come together in one place",
+    "pos": "v.",
+    "example": "He and Annie soon came upon hundreds and hundreds of soldiers gathered near the dark river.",
+    "synonyms": "collect, meet",
+    "antonyms": "scatter, separate",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 18,
+    "part": 1,
+    "word": "weary",
+    "definition": "very tired after hard work or long journeys",
+    "pos": "adj.",
+    "example": "Ragged and weary, many were ready to give up.",
+    "synonyms": "tired, exhausted",
+    "antonyms": "energetic, fresh",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 19,
+    "part": 1,
+    "word": "dignity",
+    "definition": "a calm, serious, and respectful behavior",
+    "pos": "n.",
+    "example": "He sat calmly and with dignity on the back of his horse.",
+    "synonyms": "respect, grace",
+    "antonyms": "silliness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 20,
+    "part": 1,
+    "word": "triumph",
+    "definition": "a great victory or success",
+    "pos": "n.",
+    "example": "“ ‘The harder the conflict, the more glorious the triumph,’ ” the commander-in-chief read on.",
+    "synonyms": "victory, win",
+    "antonyms": "defeat, loss",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 21,
+    "part": 1,
+    "word": "shove",
+    "definition": "to push something quickly or roughly",
+    "pos": "v.",
+    "example": "Jack shoved the Revolutionary War book and his notebook into his bag.",
+    "synonyms": "push, press",
+    "antonyms": "pull",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 22,
+    "part": 1,
+    "word": "relieve",
+    "definition": "to make a worry or pain go away",
+    "pos": "v.",
+    "example": "When he looked over his shoulder, he was relieved. The bearded man was nowhere in sight.",
+    "synonyms": "calm, ease",
+    "antonyms": "worry, trouble",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 23,
+    "part": 1,
+    "word": "stern",
+    "definition": "very serious, strict, or harsh",
+    "pos": "adj.",
+    "example": "“I told you to go home, Jack,” the captain said sternly.",
+    "synonyms": "strict, serious",
+    "antonyms": "gentle, kind",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 24,
+    "part": 1,
+    "word": "farewell",
+    "definition": "a goodbye or parting word",
+    "pos": "n.",
+    "example": "“This is my letter to my children,” he said. “It’s a farewell letter.”",
+    "synonyms": "goodbye, parting",
+    "antonyms": "greeting, hello",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 25,
+    "part": 1,
+    "word": "panic",
+    "definition": "to feel a sudden, sharp fear",
+    "pos": "v.",
+    "example": "Jack started to panic. “Annie!” he called.",
+    "synonyms": "fear, scare",
+    "antonyms": "calm down",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-35"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 26,
+    "part": 2,
+    "word": "jolt",
+    "definition": "to move or shake suddenly and roughly",
+    "pos": "v.",
+    "example": "Just then, the boat jolted forward. Jack nearly lost his balance.",
+    "synonyms": "shake, bump",
+    "antonyms": "slide smoothly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 27,
+    "part": 2,
+    "word": "cling",
+    "definition": "to hold on tightly to something",
+    "pos": "v.",
+    "example": "Jack clung to the wooden side. He hoped they wouldn’t turn over.",
+    "synonyms": "hold, hug",
+    "antonyms": "let go, release",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 28,
+    "part": 2,
+    "word": "survive",
+    "definition": "to stay alive during a dangerous time",
+    "pos": "v.",
+    "example": "Nobody could survive in this icy water, he thought.",
+    "synonyms": "live, escape",
+    "antonyms": "die, perish",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 29,
+    "part": 2,
+    "word": "glitter",
+    "definition": "to shine with bright, sparkling points of light",
+    "pos": "v.",
+    "example": "Light from oil lamps shone on the water, making the ice chunks behind them glow like huge, glittering jewels.",
+    "synonyms": "sparkle, shine",
+    "antonyms": "dim, fade",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-15"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 30,
+    "part": 2,
+    "word": "caption",
+    "definition": "a short title or explanation printed below a picture",
+    "pos": "n.",
+    "example": "They each read the caption silently.",
+    "synonyms": "title, note",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 31,
+    "part": 2,
+    "word": "invisible",
+    "definition": "impossible to see",
+    "pos": "adj.",
+    "example": "He closed his eyes, as if that would make him invisible.",
+    "synonyms": "hidden, unseen",
+    "antonyms": "visible, clear",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-48"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 32,
+    "part": 2,
+    "word": "furious",
+    "definition": "extremely angry",
+    "pos": "adj.",
+    "example": "George Washington asked. The commander-in-chief sounded furious.",
+    "synonyms": "angry, mad",
+    "antonyms": "happy, calm",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 33,
+    "part": 2,
+    "word": "embarrass",
+    "definition": "to make someone feel shy, foolish, or self-conscious",
+    "pos": "v.",
+    "example": "“Yes, sir,” said Jack. He felt very embarrassed.",
+    "synonyms": "shame, confuse",
+    "antonyms": "proud",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 34,
+    "part": 2,
+    "word": "miserable",
+    "definition": "very unhappy, sad, or uncomfortable",
+    "pos": "adj.",
+    "example": "Jack was miserable. They had caused trouble for George Washington.",
+    "synonyms": "sad, unhappy",
+    "antonyms": "happy, cheerful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 35,
+    "part": 2,
+    "word": "seize",
+    "definition": "to grab or take hold of someone or something quickly and with force",
+    "pos": "v.",
+    "example": "“Seize them!” the major shouted. “They’re spies!”",
+    "synonyms": "grab, catch",
+    "antonyms": "free, release",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 36,
+    "part": 2,
+    "word": "whirl",
+    "definition": "to turn around very quickly",
+    "pos": "v.",
+    "example": "He whirled around to face George Washington.",
+    "synonyms": "spin, turn",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-18"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 37,
+    "part": 2,
+    "word": "yank",
+    "definition": "to pull something quickly with a lot of force",
+    "pos": "v.",
+    "example": "Jack yanked the captain’s letter from his bag.",
+    "synonyms": "pull, jerk",
+    "antonyms": "push, shove",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-8"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 38,
+    "part": 2,
+    "word": "triumph",
+    "definition": "a great success or victory",
+    "pos": "n.",
+    "example": "“The harder the conflict, the more glorious the triumph.”",
+    "synonyms": "victory, win",
+    "antonyms": "defeat, loss",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 39,
+    "part": 2,
+    "word": "stare",
+    "definition": "to look at someone or something for a long time with wide eyes",
+    "pos": "v.",
+    "example": "As the wet snow hissed about them, George Washington stared a long moment at Jack and Annie.",
+    "synonyms": "gaze, look",
+    "antonyms": "blink, glance",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 40,
+    "part": 2,
+    "word": "grateful",
+    "definition": "feeling or showing thanks to someone",
+    "pos": "adj.",
+    "example": "Jack felt very grateful to George Washington and his whole army.",
+    "synonyms": "thankful",
+    "antonyms": "ungrateful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 41,
+    "part": 2,
+    "word": "hurry",
+    "definition": "to move or do something very quickly",
+    "pos": "v.",
+    "example": "Jack and Annie hurried down the steep riverbank.",
+    "synonyms": "rush, speed",
+    "antonyms": "slow, delay",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 42,
+    "part": 2,
+    "word": "churn",
+    "definition": "to stir or shake water violently",
+    "pos": "v.",
+    "example": "The boat started back through the icy, churning waters of the Delaware River.",
+    "synonyms": "stir, swirl",
+    "antonyms": "calm",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 43,
+    "part": 2,
+    "word": "confident",
+    "definition": "feeling sure about your own abilities or success",
+    "pos": "adj.",
+    "example": "He felt very confident now, after meeting George Washington.",
+    "synonyms": "sure, certain",
+    "antonyms": "doubtful, shy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 44,
+    "part": 2,
+    "word": "zigzag",
+    "definition": "to move in a line that has sharp, quick turns",
+    "pos": "v.",
+    "example": "Lightning zigzagged over the woods.",
+    "synonyms": "twist, weave",
+    "antonyms": "straighten",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-26"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 45,
+    "part": 2,
+    "word": "sway",
+    "definition": "to swing slowly from side to side",
+    "pos": "v.",
+    "example": "They climbed up the swaying ladder and scrambled into the tree house.",
+    "synonyms": "swing, rock",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-39"
+      }
+    ]
+  },
+  {
+    "book": 22,
+    "number": 46,
+    "part": 2,
+    "word": "spill",
+    "definition": "to flow over the edge of a container, or to fill an area with light",
+    "pos": "v.",
+    "example": "Gray early light spilled into the tree house.",
+    "synonyms": "pour, flow",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 47,
+    "part": 2,
+    "word": "comfort",
+    "definition": "to make someone feel better when they are sad or worried",
+    "pos": "v.",
+    "example": "Annie whispered, as if she could send comforting words back through time.",
+    "synonyms": "soothe, cheer",
+    "antonyms": "hurt, upset",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 48,
+    "part": 2,
+    "word": "place",
+    "definition": "to put something carefully in a particular spot",
+    "pos": "v.",
+    "example": "Jack placed the special writing from the Revolutionary War next to the writing from the Civil War.",
+    "synonyms": "put, set",
+    "antonyms": "remove, take",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 49,
+    "part": 2,
+    "word": "slosh",
+    "definition": "the splashing sound or movement of a liquid",
+    "pos": "n.",
+    "example": "He remembered the hiss of the wet snow and the slosh of the icy waves.",
+    "synonyms": "splash",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 22,
+    "number": 50,
+    "part": 2,
+    "word": "triumph",
+    "definition": "a great success, victory, or joy",
+    "pos": "n.",
+    "example": "“The harder the conflict, the more glorious the triumph,” Jack whispered.",
+    "synonyms": "victory, win",
+    "antonyms": "defeat, loss",
+    "existing_word_candidates": []
+  }
+]

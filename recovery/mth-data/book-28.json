@@ -1,0 +1,657 @@
+[
+  {
+    "book": 28,
+    "number": 1,
+    "part": 1,
+    "word": "sunset",
+    "definition": "the time in the evening when the sun disappears below the horizon",
+    "pos": "n.",
+    "example": "She looked up into the sunset.",
+    "synonyms": "dusk, evening",
+    "antonyms": "sunrise, dawn",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 2,
+    "part": 1,
+    "word": "scroll",
+    "definition": "a long roll of paper or parchment used for writing or painting",
+    "pos": "n.",
+    "example": "They saw the scrolls they’d brought back from Shakespeare’s theater.",
+    "synonyms": "roll, document",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-30"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 3,
+    "part": 1,
+    "word": "rhyme",
+    "definition": "a short poem with words that end with the same sound",
+    "pos": "n.",
+    "example": "This secret rhyme will guide you:",
+    "synonyms": "poem, verse",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 4,
+    "part": 1,
+    "word": "journey",
+    "definition": "an act of traveling from one place to another over a distance",
+    "pos": "n.",
+    "example": "Good luck on your fourth journey to find a special magic.",
+    "synonyms": "trip, adventure",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 5,
+    "part": 1,
+    "word": "shrug",
+    "definition": "to raise one's shoulders briefly to express doubt or lack of knowledge",
+    "pos": "v.",
+    "example": "She shrugged. “Yep. I guess we have to build a ship.”",
+    "synonyms": "gesture",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-46"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 6,
+    "part": 1,
+    "word": "volcano",
+    "definition": "a mountain with a large opening through which hot melted rock erupts",
+    "pos": "n.",
+    "example": "The islands were formed millions of years ago by volcanoes.",
+    "synonyms": "crater, peak",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 7,
+    "part": 1,
+    "word": "erupt",
+    "definition": "to burst out suddenly with force and noise, like hot lava",
+    "pos": "v.",
+    "example": "The volcanoes erupted under the ocean.",
+    "synonyms": "explode, burst",
+    "antonyms": "calm down, stop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 8,
+    "part": 1,
+    "word": "wreath",
+    "definition": "an arrangement of flowers, leaves, or stems fastened in a ring",
+    "pos": "n.",
+    "example": "They were all barefoot and wore wreaths of flowers around their necks.",
+    "synonyms": "garland, lei, ring",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 9,
+    "part": 1,
+    "word": "chant",
+    "definition": "to sing or shout words rhythmically over and over",
+    "pos": "v./n.",
+    "example": "A woman was chanting. Her words rose and fell like waves.",
+    "synonyms": "sing, intone",
+    "antonyms": "whisper",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 10,
+    "part": 1,
+    "word": "barefoot",
+    "definition": "wearing nothing on one's feet",
+    "pos": "adj./adv.",
+    "example": "They were all barefoot and wore wreaths of flowers around their necks.",
+    "synonyms": "shoeless, unshod",
+    "antonyms": "shod, booted",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 11,
+    "part": 1,
+    "word": "gooey",
+    "definition": "soft, wet, and sticky to the touch",
+    "pos": "adj.",
+    "example": "The gooey mixture felt like peanut butter.",
+    "synonyms": "sticky, slimy",
+    "antonyms": "dry, hard",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 12,
+    "part": 1,
+    "word": "twilight",
+    "definition": "the soft diffused light from the sky when the sun is below the horizon",
+    "pos": "n.",
+    "example": "In the gray twilight, they followed Kama and Boka through the village.",
+    "synonyms": "dusk, evening glow",
+    "antonyms": "daylight, noon",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-18"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 13,
+    "part": 1,
+    "word": "hut",
+    "definition": "a small simple shelter or house made of wood, grass, or mud",
+    "pos": "n.",
+    "example": "They wove between small huts with steep roofs until Kama stopped in front of one.",
+    "synonyms": "cabin, shack, shelter",
+    "antonyms": "palace, mansion",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 14,
+    "part": 1,
+    "word": "entrance",
+    "definition": "a door, gate, or opening through which you enter a building",
+    "pos": "n.",
+    "example": "The hut had no door—just a wide entrance that opened into one large room.",
+    "synonyms": "doorway, entry, opening",
+    "antonyms": "exit",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 15,
+    "part": 1,
+    "word": "rustle",
+    "definition": "a soft dry sound made by leaves or paper moving together",
+    "pos": "n./v.",
+    "example": "The warm wind rustled the palm leaves outside.",
+    "synonyms": "swish, crackle",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 16,
+    "part": 1,
+    "word": "tapa",
+    "definition": "a traditional cloth made from beaten tree bark in Pacific islands",
+    "pos": "n.",
+    "example": "“I’m making tapa,” said Boka.",
+    "synonyms": "bark cloth",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 17,
+    "part": 1,
+    "word": "taro",
+    "definition": "a tropical plant with edible starchy root tubers used for food",
+    "pos": "n.",
+    "example": "“This is the root of a taro plant,” said Kama.",
+    "synonyms": "root vegetable",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 18,
+    "part": 1,
+    "word": "chore",
+    "definition": "a routine task or small job that must be done regularly around the house",
+    "pos": "n.",
+    "example": "“We’ve finished our chores,” said Kama.",
+    "synonyms": "job, task, duty",
+    "antonyms": "play, rest",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 19,
+    "part": 1,
+    "word": "whack",
+    "definition": "to strike or hit something with a sharp or resounding blow",
+    "pos": "v.",
+    "example": "Then they found rocks and began to whack the hard shells.",
+    "synonyms": "hit, strike, smash",
+    "antonyms": "stroke, pat",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 20,
+    "part": 1,
+    "word": "paradise",
+    "definition": "an extremely beautiful or pleasant place that feels perfect",
+    "pos": "n.",
+    "example": "Hawaii is like a garden paradise, Jack thought.",
+    "synonyms": "heaven, garden",
+    "antonyms": "hell",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 21,
+    "part": 1,
+    "word": "surfboard",
+    "definition": "a long narrow board used for riding waves in the ocean",
+    "pos": "n.",
+    "example": "Boka picked out a long surfboard and lugged it over to Jack.",
+    "synonyms": "wave board, riding board",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 22,
+    "part": 1,
+    "word": "shore",
+    "definition": "the land along the edge of a sea, lake, or broad river",
+    "pos": "n.",
+    "example": "“When I say go, paddle fast back toward the shore!” said Kama.",
+    "synonyms": "beach, coast, waterfront",
+    "antonyms": "deep sea, ocean",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 23,
+    "part": 1,
+    "word": "shallow",
+    "definition": "measuring a short distance from the top to the bottom",
+    "pos": "adj.",
+    "example": "Together they waded into the cool, shallow water.",
+    "synonyms": "low, shoaly",
+    "antonyms": "deep, profound",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-20"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 24,
+    "part": 1,
+    "word": "paddle",
+    "definition": "to move through water using hands, arms, or a paddle blade",
+    "pos": "v.",
+    "example": "They lay on their bellies and began paddling with their hands out to sea.",
+    "synonyms": "stroke, row, pull",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 25,
+    "part": 1,
+    "word": "balance",
+    "definition": "an even distribution of weight enabling someone to remain upright",
+    "pos": "n.",
+    "example": "Stretch out your arms to keep your balance!",
+    "synonyms": "stability, steadiness",
+    "antonyms": "instability, unsteadiness",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-23"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 26,
+    "part": 2,
+    "word": "drown",
+    "definition": "to die or nearly die through submersion in water",
+    "pos": "v.",
+    "example": "It’s not funny, thought Jack. I nearly drowned!",
+    "synonyms": "sink, go under",
+    "antonyms": "float, swim",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 27,
+    "part": 2,
+    "word": "earthquake",
+    "definition": "a sudden violent shaking of the ground caused by earth movements",
+    "pos": "n.",
+    "example": "It’s an earthquake! thought Jack.",
+    "synonyms": "tremor, quake, shock",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 28,
+    "part": 2,
+    "word": "tsunami",
+    "definition": "a long high sea wave caused by an earthquake underwater",
+    "pos": "n.",
+    "example": "Oh, man! thought Jack. A tsunami might be coming!",
+    "synonyms": "tidal wave, giant wave",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 29,
+    "part": 2,
+    "word": "gigantic",
+    "definition": "extremely huge or enormous in size",
+    "pos": "adj.",
+    "example": "Then it returns in a gigantic wave that crashes over the land and washes everything away.",
+    "synonyms": "huge, massive, giant",
+    "antonyms": "tiny, small",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 30,
+    "part": 2,
+    "word": "rumble",
+    "definition": "a continuous deep resonant sound like thunder or shaking earth",
+    "pos": "n./v.",
+    "example": "Suddenly Jack heard a rumbling from under the sand.",
+    "synonyms": "roar, boom, growl",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-38"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 31,
+    "part": 2,
+    "word": "strength",
+    "definition": "the quality or state of being physically strong or powerful",
+    "pos": "n.",
+    "example": "It depends on the strength of the earthquake and where it took place.",
+    "synonyms": "power, force, energy",
+    "antonyms": "weakness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 32,
+    "part": 2,
+    "word": "frantically",
+    "definition": "in an uncontrolled or desperate way with wild fear or hurry",
+    "pos": "adv.",
+    "example": "I have to get them to come to me! Jack thought frantically.",
+    "synonyms": "desperately, wildly, wildly",
+    "antonyms": "calmly, quietly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 33,
+    "part": 2,
+    "word": "swell",
+    "definition": "a slow, regular movement of the sea up and down in long rolling waves",
+    "pos": "n./v.",
+    "example": "The wave swells grew as he paddled.",
+    "synonyms": "surge, rolling wave",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 34,
+    "part": 2,
+    "word": "grip",
+    "definition": "to hold tightly with your hands",
+    "pos": "v.",
+    "example": "Jack gripped the sides of his board as he zoomed along with the others.",
+    "synonyms": "hold, grasp, clutch",
+    "antonyms": "release, let go",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-4"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 35,
+    "part": 2,
+    "word": "snatch",
+    "definition": "to quickly seize or grab something in a sudden way",
+    "pos": "v.",
+    "example": "He snatched up his board and ran onto the sand.",
+    "synonyms": "grab, seize, take",
+    "antonyms": "drop, give",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 36,
+    "part": 2,
+    "word": "hiss",
+    "definition": "a sharp, sibilant sound made by rushing air or water",
+    "pos": "n./v.",
+    "example": "The water drew away from the beach, and a loud hissing sound came from the sea.",
+    "synonyms": "sizzle, whiz, rush",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 37,
+    "part": 2,
+    "word": "scramble",
+    "definition": "to climb or move quickly using hands and feet over rough ground",
+    "pos": "v.",
+    "example": "Then they scrambled up the path, too.",
+    "synonyms": "climb, clamber, hurry",
+    "antonyms": "stroll, linger",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-20"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 38,
+    "part": 2,
+    "word": "surge",
+    "definition": "a sudden powerful forward or upward movement of water",
+    "pos": "v./n.",
+    "example": "It came surging toward the shore, growing even taller!",
+    "synonyms": "rush, gush, swell",
+    "antonyms": "recede, ebb",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 39,
+    "part": 2,
+    "word": "bolt",
+    "definition": "to move or run away suddenly and very quickly",
+    "pos": "v.",
+    "example": "The four of them bolted back from the edge of the rocky slope.",
+    "synonyms": "dash, run, sprint",
+    "antonyms": "walk, slow down",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-44"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 40,
+    "part": 2,
+    "word": "surround",
+    "definition": "to be all around someone or something on all sides",
+    "pos": "v.",
+    "example": "Soon Jack and Annie were surrounded by villagers.",
+    "synonyms": "encircle, enclose",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-42"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 41,
+    "part": 2,
+    "word": "hula",
+    "definition": "a traditional Hawaiian dance using rhythmic bodily movements and gestures",
+    "pos": "n.",
+    "example": "\"Now we should do the hula,\" Boka said to Annie, Kama, and Jack, \"and tell our story.\"",
+    "synonyms": "island dance, Hawaiian dance",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 42,
+    "part": 2,
+    "word": "friendship",
+    "definition": "a relationship between people who are friends and care for each other",
+    "pos": "n.",
+    "example": "\"Our mother says friendship is like riding the waves,\" said Kama.",
+    "synonyms": "fellowship, bond, closeness",
+    "antonyms": "enmity, hostility",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 43,
+    "part": 2,
+    "word": "sway",
+    "definition": "to move slowly or rhythmically back and forth or side to side",
+    "pos": "v.",
+    "example": "The tall grasses swayed.",
+    "synonyms": "swing, wave, rock",
+    "antonyms": "stay still",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-39"
+      }
+    ]
+  },
+  {
+    "book": 28,
+    "number": 44,
+    "part": 2,
+    "word": "greet",
+    "definition": "to give a polite word or sign of welcome when meeting someone",
+    "pos": "v.",
+    "example": "\"We say aloha when we greet our friends.\"",
+    "synonyms": "welcome, hail",
+    "antonyms": "ignore, leave",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 45,
+    "part": 2,
+    "word": "clap",
+    "definition": "to strike the palms of your hands together repeatedly with loud sound",
+    "pos": "v.",
+    "example": "When the story ended, everyone clapped.",
+    "synonyms": "applaud, cheer",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 46,
+    "part": 2,
+    "word": "magician",
+    "definition": "a person who performs magic tricks or possesses special magical skills",
+    "pos": "n.",
+    "example": "\"You are now Magicians of Everyday Magic,\" said Morgan.",
+    "synonyms": "wizard, sorcerer",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 47,
+    "part": 2,
+    "word": "encounter",
+    "definition": "to meet or come across someone or something unexpectedly",
+    "pos": "v.",
+    "example": "\"You have learned to find the magic in things you encounter on earth every day.\"",
+    "synonyms": "meet, face, come across",
+    "antonyms": "avoid, miss",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 48,
+    "part": 2,
+    "word": "fantasy",
+    "definition": "an imagined or magical world that is not real",
+    "pos": "n.",
+    "example": "\"Soon you will be called upon to use your knowledge of Everyday Magic in the realm of fantasy.\"",
+    "synonyms": "imagination, illusion",
+    "antonyms": "reality, fact",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 49,
+    "part": 2,
+    "word": "challenge",
+    "definition": "a new or difficult task that tests someone's ability and courage",
+    "pos": "n.",
+    "example": "\"Your most exciting challenges are yet to come.\"",
+    "synonyms": "task, trial, test",
+    "antonyms": "ease, comfort",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 28,
+    "number": 50,
+    "part": 2,
+    "word": "proof",
+    "definition": "evidence or an object showing that a statement or fact is true",
+    "pos": "n.",
+    "example": "\"It’s proof that we found the special magic,\" said Jack.",
+    "synonyms": "evidence, sign",
+    "antonyms": "guess, doubt",
+    "existing_word_candidates": []
+  }
+]

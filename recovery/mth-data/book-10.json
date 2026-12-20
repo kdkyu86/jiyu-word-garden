@@ -1,0 +1,697 @@
+[
+  {
+    "book": 10,
+    "number": 1,
+    "part": 1,
+    "word": "gaze",
+    "definition": "to look at something for a long time",
+    "pos": "v.",
+    "example": "Annie was gazing down the street at the Frog Creek woods.",
+    "synonyms": "stare, look",
+    "antonyms": "glance",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-24"
+      },
+      {
+        "book": 3,
+        "id": "mth3-0"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 2,
+    "part": 1,
+    "word": "head",
+    "definition": "to move toward a certain place",
+    "pos": "v.",
+    "example": "Soon the rabbit left the sidewalk and headed into the woods.",
+    "synonyms": "go, travel",
+    "antonyms": "retreat",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 3,
+    "part": 1,
+    "word": "vanish",
+    "definition": "to disappear suddenly from sight",
+    "pos": "v.",
+    "example": "Jack and Annie followed the rabbit until he vanished behind the tallest tree.",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear, show up",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 4,
+    "part": 1,
+    "word": "solve",
+    "definition": "to find the answer to a problem or riddle",
+    "pos": "v.",
+    "example": "“Are you ready to solve another riddle?” asked Morgan.",
+    "synonyms": "answer, figure out",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 5,
+    "part": 1,
+    "word": "squeeze",
+    "definition": "to press something tightly together",
+    "pos": "v.",
+    "example": "Jack squeezed his eyes shut.",
+    "synonyms": "press, pinch",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-35"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 6,
+    "part": 1,
+    "word": "peek",
+    "definition": "to look quickly or secretly at something",
+    "pos": "v.",
+    "example": "Jack and Annie peeked outside.",
+    "synonyms": "peep, glance",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-38"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 7,
+    "part": 1,
+    "word": "whistle",
+    "definition": "to make a high, clear sound by blowing air",
+    "pos": "v.",
+    "example": "There were no human sounds at all—only the buzzing of flies and the whistling of the dry wind.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-43"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 8,
+    "part": 1,
+    "word": "hop",
+    "definition": "to move by jumping on one or both feet",
+    "pos": "v.",
+    "example": "But it was just a rabbit—a lone, long-legged rabbit hopping past them.",
+    "synonyms": "jump, leap",
+    "antonyms": "crawl",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 9,
+    "part": 1,
+    "word": "coil",
+    "definition": "to wind around into circles or rings",
+    "pos": "v.",
+    "example": "It was coiled up and rattling.",
+    "synonyms": "twist, curl",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 10,
+    "part": 1,
+    "word": "creak",
+    "definition": "to make a sharp, squeaking sound when moving",
+    "pos": "v.",
+    "example": "The wooden boards creaked loudly.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-15"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 11,
+    "part": 1,
+    "word": "tiptoe",
+    "definition": "to walk quietly on the tips of your toes",
+    "pos": "v.",
+    "example": "He and Annie tiptoed into the store.",
+    "synonyms": "sneak",
+    "antonyms": "stomp",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 12,
+    "part": 1,
+    "word": "sneeze",
+    "definition": "to suddenly blast air out through your nose and mouth",
+    "pos": "v.",
+    "example": "A cloud of dust rose up. Jack sneezed.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 13,
+    "part": 1,
+    "word": "hobble",
+    "definition": "to walk with difficulty or uneven steps",
+    "pos": "v.",
+    "example": "Jack threw his sneakers into his backpack and hobbled after Annie.",
+    "synonyms": "limp",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 14,
+    "part": 1,
+    "word": "limp",
+    "definition": "to walk unevenly because one leg or foot hurts",
+    "pos": "v.",
+    "example": "The fading daylight lit a piano in the corner of the room. Jack limped after her.",
+    "synonyms": "hobble",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 15,
+    "part": 1,
+    "word": "scramble",
+    "definition": "to move quickly using both hands and feet",
+    "pos": "v.",
+    "example": "Jack grabbed hers and threw it. Then he scrambled back into the barrel.",
+    "synonyms": "climb, rush",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-20"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 16,
+    "part": 1,
+    "word": "gallop",
+    "definition": "(of a horse) to run very fast",
+    "pos": "v.",
+    "example": "The ground rang from the pounding of hooves as they galloped off.",
+    "synonyms": "rush, sprint",
+    "antonyms": "stroll",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 17,
+    "part": 1,
+    "word": "wander",
+    "definition": "to walk or move around with no clear direction",
+    "pos": "v.",
+    "example": "At the end of the 1800s, over a million wild horses, called mustangs, wandered the West.",
+    "synonyms": "roam, drift",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-37"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 18,
+    "part": 1,
+    "word": "capture",
+    "definition": "to catch and hold a person or animal",
+    "pos": "v.",
+    "example": "Mustang herders captured them and sold them to ranchers.",
+    "synonyms": "catch, trap",
+    "antonyms": "free, release",
+    "existing_word_candidates": [
+      {
+        "book": 5,
+        "id": "mth5-17"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 19,
+    "part": 1,
+    "word": "dart",
+    "definition": "to move suddenly and quickly",
+    "pos": "v.",
+    "example": "Annie was trying to get close to the young mustang, but he kept darting away.",
+    "synonyms": "dash, fly",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 20,
+    "part": 1,
+    "word": "groan",
+    "definition": "to make a deep, sad sound from pain or worry",
+    "pos": "v.",
+    "example": "Jack groaned. He looked at Sunset.",
+    "synonyms": "moan, sigh",
+    "antonyms": "laugh, cheer",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-3"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 21,
+    "part": 1,
+    "word": "reckon",
+    "definition": "to think, believe, or suppose something",
+    "pos": "v.",
+    "example": "“I reckon you’re the smallest horse thieves I’ve ever come across,” he said.",
+    "synonyms": "think, guess",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 22,
+    "part": 1,
+    "word": "rescue",
+    "definition": "to save someone or something from danger",
+    "pos": "v.",
+    "example": "“Well, you’re pretty brave to try and rescue him, Smiley,” he said.",
+    "synonyms": "save, free",
+    "antonyms": "endanger",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 23,
+    "part": 1,
+    "word": "nickname",
+    "definition": "an informal, fun name given to a person instead of their real name",
+    "pos": "n.",
+    "example": "“Every cowpoke’s got to have a nickname,” said the cowboy.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 24,
+    "part": 1,
+    "word": "explain",
+    "definition": "to make something clear or easy to understand by giving details",
+    "pos": "v.",
+    "example": "Jack caught his breath. He didn’t know how to explain it.",
+    "synonyms": "describe",
+    "antonyms": "confuse",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 25,
+    "part": 1,
+    "word": "yonder",
+    "definition": "over there; in a place that can be seen at a distance",
+    "pos": "adv.",
+    "example": "“Hmm, must be over yonder,” said Slim. He looked at a low rise in the distance.",
+    "synonyms": "away, over there",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 26,
+    "part": 2,
+    "word": "camp",
+    "definition": "to set up a tent or stay in a place outdoors for a short time",
+    "pos": "v.",
+    "example": "“They’re camped down there,” Slim said in a low voice. “In that patch of trees.”",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 27,
+    "part": 2,
+    "word": "guard",
+    "definition": "to watch and protect a person, place, or thing",
+    "pos": "v.",
+    "example": "“Smiley, you stay here and guard Sunset,” said Slim.",
+    "synonyms": "protect, watch",
+    "antonyms": "attack",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 28,
+    "part": 2,
+    "word": "grip",
+    "definition": "to hold something very tightly",
+    "pos": "v.",
+    "example": "Jack gripped the reins and held his breath.",
+    "synonyms": "hold, clutch",
+    "antonyms": "release, let go",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-4"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 29,
+    "part": 2,
+    "word": "clutch",
+    "definition": "to hold onto something tightly because of fear or worry",
+    "pos": "v.",
+    "example": "He clutched the reins in one hand and the saddle horn in the other.",
+    "synonyms": "grip, hug",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 30,
+    "part": 2,
+    "word": "escape",
+    "definition": "to get away from a dangerous place or situation",
+    "pos": "v.",
+    "example": "He knew it might be his only chance to escape.",
+    "synonyms": "flee, run away",
+    "antonyms": "stay, capture",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 31,
+    "part": 2,
+    "word": "corral",
+    "definition": "to drive or gather horses or cattle into a fenced area",
+    "pos": "v.",
+    "example": "“We’ll corral the mustangs here in Blue Canyon,” Slim said.",
+    "synonyms": "gather, pen",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 32,
+    "part": 2,
+    "word": "wobbly",
+    "definition": "moving unsteadily from side to side; weak",
+    "pos": "adj.",
+    "example": "As Jack carried the saddlebags, his boots felt stiff and tight. His legs were sore and wobbly.",
+    "synonyms": "shaky",
+    "antonyms": "steady, strong",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-43"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 33,
+    "part": 2,
+    "word": "lonesome",
+    "definition": "sad because you are alone; lonely",
+    "pos": "adj.",
+    "example": "Jack lay back down and listened to the lonesome tune.",
+    "synonyms": "lonely, solitary",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 34,
+    "part": 2,
+    "word": "vanish",
+    "definition": "to disappear completely and suddenly",
+    "pos": "v.",
+    "example": "“Then one night he just vanished into the prairie and was never seen alive again.”",
+    "synonyms": "disappear, fade",
+    "antonyms": "appear",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-12"
+      },
+      {
+        "book": 3,
+        "id": "mth3-7"
+      },
+      {
+        "book": 5,
+        "id": "mth5-40"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 35,
+    "part": 2,
+    "word": "stir",
+    "definition": "to move slightly or wake up a little bit",
+    "pos": "v.",
+    "example": "A coyote howled in the distance. The horses stirred in the dark.",
+    "synonyms": "move, wake",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 36,
+    "part": 2,
+    "word": "bitter",
+    "definition": "having a sharp, strong, and unpleasant taste; cold",
+    "pos": "adj.",
+    "example": "“And bitter as muddy river water. But a cowboy takes what he can get.”",
+    "synonyms": "sharp",
+    "antonyms": "sweet",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 37,
+    "part": 2,
+    "word": "grazing",
+    "definition": "eating grass that is growing in a field",
+    "pos": "adj.",
+    "example": "They looked at the grazing wild horse.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 38,
+    "part": 2,
+    "word": "prance",
+    "definition": "to move quickly with high, proud steps like a happy horse",
+    "pos": "v.",
+    "example": "The mustangs pranced playfully, their coats shining in the hazy light.",
+    "synonyms": "dance, skip",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 39,
+    "part": 2,
+    "word": "echo",
+    "definition": "a sound that is repeated because it bounces off a wall or mountain",
+    "pos": "n.",
+    "example": "“Nope,” said Jack. “It’s just an echo. It’s caused by sound bouncing off the canyon walls.”",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 40,
+    "part": 2,
+    "word": "settle",
+    "definition": "to move to a new place and make it your permanent home",
+    "pos": "v.",
+    "example": "“I could settle in Laramie and write there. Wouldn’t have to chase after rustlers anymore.”",
+    "synonyms": "stay, live",
+    "antonyms": "leave, move",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 41,
+    "part": 2,
+    "word": "visit",
+    "definition": "to go to see a person or a place",
+    "pos": "v.",
+    "example": "“I hope you’ll come to Laramie and visit me,” said Slim.",
+    "synonyms": "drop by, stop by",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 42,
+    "part": 2,
+    "word": "wink",
+    "definition": "to close and open one eye quickly as a friendly signal",
+    "pos": "v.",
+    "example": "“I might be needing some help on my book.” He winked.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 43,
+    "part": 2,
+    "word": "courage",
+    "definition": "the bravery to do something scary or dangerous",
+    "pos": "n.",
+    "example": "“Your great courage is nothing to smile about.”",
+    "synonyms": "bravery, boldness",
+    "antonyms": "fear, cowardice",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 44,
+    "part": 2,
+    "word": "steer",
+    "definition": "to guide or guide someone in the right direction",
+    "pos": "v.",
+    "example": "“I’m grateful to you both for steering me straight,” said Slim.",
+    "synonyms": "guide, lead",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-42"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 45,
+    "part": 2,
+    "word": "wiggle",
+    "definition": "to move up and down or from side to side with short, quick movements",
+    "pos": "v.",
+    "example": "He wiggled his toes. He took his sneakers out of his pack and put them on.",
+    "synonyms": "shake, twist",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 46,
+    "part": 2,
+    "word": "stare",
+    "definition": "to look at something for a long time with eyes wide open",
+    "pos": "v.",
+    "example": "Annie was staring at the books. Her mouth dropped open.",
+    "synonyms": "gaze",
+    "antonyms": "glance",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 47,
+    "part": 2,
+    "word": "gasp",
+    "definition": "to breathe in suddenly from surprise or shock",
+    "pos": "v.",
+    "example": "Jack gasped. His mouth dropped open.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-15"
+      }
+    ]
+  },
+  {
+    "book": 10,
+    "number": 48,
+    "part": 2,
+    "word": "dedicate",
+    "definition": "to give a book or a song to someone as a sign of love or respect",
+    "pos": "v.",
+    "example": "“Slim dedicated his book to us,” he said.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 49,
+    "part": 2,
+    "word": "peaceful",
+    "definition": "quiet and calm; free from trouble or violence",
+    "pos": "adj.",
+    "example": "“Frog Creek seems so peaceful,” said Jack.",
+    "synonyms": "calm, quiet",
+    "antonyms": "noisy, chaotic",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 10,
+    "number": 50,
+    "part": 2,
+    "word": "shadow",
+    "definition": "a dark shape made when something blocks the light",
+    "pos": "n.",
+    "example": "Then they ran all the way home, through the long shadows of the setting sun.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  }
+]

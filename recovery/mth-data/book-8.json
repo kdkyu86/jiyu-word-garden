@@ -1,0 +1,645 @@
+[
+  {
+    "book": 8,
+    "number": 1,
+    "part": 1,
+    "word": "shimmer",
+    "definition": "to shine with a soft, trembling light",
+    "pos": "v.",
+    "example": "It shone on the letter M that shimmered on the wooden floor.",
+    "synonyms": "shine, glisten",
+    "antonyms": "dull, dark",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 2,
+    "part": 1,
+    "word": "squint",
+    "definition": "to look with eyes partly closed",
+    "pos": "v.",
+    "example": "Jack squinted at them.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-23"
+      }
+    ]
+  },
+  {
+    "book": 8,
+    "number": 3,
+    "part": 1,
+    "word": "impossible",
+    "definition": "something that cannot happen or be done",
+    "pos": "adj.",
+    "example": "It’s impossible to go to the moon without tons of equipment.",
+    "synonyms": "hopeless, unreachable",
+    "antonyms": "possible, easy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 4,
+    "part": 1,
+    "word": "structure",
+    "definition": "something that has been built, such as a building or a bridge",
+    "pos": "n.",
+    "example": "He pointed to a picture of a dome-shaped structure.",
+    "synonyms": "building, construction",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 5,
+    "part": 1,
+    "word": "silent",
+    "definition": "making no sound; completely quiet",
+    "pos": "adj.",
+    "example": "Absolutely silent. As quiet and still as silence could be.",
+    "synonyms": "quiet, still",
+    "antonyms": "noisy, loud",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 6,
+    "part": 1,
+    "word": "pound",
+    "definition": "to hit or beat hard and fast",
+    "pos": "v.",
+    "example": "Jack’s heart pounded with excitement.",
+    "synonyms": "beat, throb",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-21"
+      }
+    ]
+  },
+  {
+    "book": 8,
+    "number": 7,
+    "part": 1,
+    "word": "forward",
+    "definition": "toward the front or the future",
+    "pos": "adv.",
+    "example": "Morgan must have gone forward in time to borrow it.",
+    "synonyms": "ahead",
+    "antonyms": "backward",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 8,
+    "part": 1,
+    "word": "period",
+    "definition": "a length of time",
+    "pos": "n.",
+    "example": "When scientists visit the moon for short periods.",
+    "synonyms": "time, term",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 9,
+    "part": 1,
+    "word": "chamber",
+    "definition": "a small room or enclosed space",
+    "pos": "n.",
+    "example": "The small base has a landing chamber.",
+    "synonyms": "room, cell",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 10,
+    "part": 1,
+    "word": "peer",
+    "definition": "to look closely or curiously at something",
+    "pos": "v.",
+    "example": "She peered out a window in a giant door.",
+    "synonyms": "stare, look",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-5"
+      },
+      {
+        "book": 3,
+        "id": "mth3-31"
+      }
+    ]
+  },
+  {
+    "book": 8,
+    "number": 11,
+    "part": 1,
+    "word": "surface",
+    "definition": "the outside or top layer of something",
+    "pos": "n.",
+    "example": "He found a page that showed the surface of the moon.",
+    "synonyms": "top, face",
+    "antonyms": "bottom, inside",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 12,
+    "part": 1,
+    "word": "protect",
+    "definition": "to keep something safe from harm",
+    "pos": "v.",
+    "example": "No air protects the moon from the sun’s rays.",
+    "synonyms": "guard, save",
+    "antonyms": "harm, attack",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 13,
+    "part": 1,
+    "word": "bulky",
+    "definition": "large and taking up a lot of space",
+    "pos": "adj.",
+    "example": "Bulky white suits hung from hangers.",
+    "synonyms": "heavy, huge",
+    "antonyms": "small, light",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 14,
+    "part": 1,
+    "word": "visor",
+    "definition": "a movable part of a helmet that covers the face",
+    "pos": "n.",
+    "example": "They both closed their see-through visors.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-21"
+      }
+    ]
+  },
+  {
+    "book": 8,
+    "number": 15,
+    "part": 1,
+    "word": "radio",
+    "definition": "a device used to send or receive sounds through the air",
+    "pos": "n.",
+    "example": "We have two-way radios inside our helmets.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 16,
+    "part": 1,
+    "word": "powder",
+    "definition": "a solid substance made of very tiny, dry pieces",
+    "pos": "n.",
+    "example": "He was standing in a layer of gray dust as fine as powder.",
+    "synonyms": "dust, flour",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 17,
+    "part": 1,
+    "word": "naturally",
+    "definition": "in a way that happens by itself, not by people",
+    "pos": "adv.",
+    "example": "So footprints will never wear away naturally.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 18,
+    "part": 1,
+    "word": "gravity",
+    "definition": "the force that pulls things toward the ground",
+    "pos": "n.",
+    "example": "A person weighs less on the moon because of the moon’s low gravity.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 19,
+    "part": 1,
+    "word": "gracefully",
+    "definition": "in a smooth and beautiful way",
+    "pos": "adv.",
+    "example": "Moondust gracefully sprayed into space.",
+    "synonyms": "elegantly",
+    "antonyms": "clumsily",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 20,
+    "part": 1,
+    "word": "lurch",
+    "definition": "to make a sudden, unsteady movement",
+    "pos": "v.",
+    "example": "The moon buggy lurched backward.",
+    "synonyms": "jerk, stumble",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 21,
+    "part": 1,
+    "word": "hollow",
+    "definition": "a small valley or a low spot on the ground",
+    "pos": "n.",
+    "example": "Annie drove the moon buggy over bumps and hollows.",
+    "synonyms": "Hole, pit",
+    "antonyms": "bump, hill",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-20"
+      }
+    ]
+  },
+  {
+    "book": 8,
+    "number": 22,
+    "part": 1,
+    "word": "barren",
+    "definition": "(of land) having no plants or life; empty",
+    "pos": "adj.",
+    "example": "He had never been to such a colorless, barren place.",
+    "synonyms": "empty, lifeless",
+    "antonyms": "fertile, green",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 23,
+    "part": 1,
+    "word": "message",
+    "definition": "a short piece of information sent to someone",
+    "pos": "n.",
+    "example": "“That’s a good message,” said Jack.",
+    "synonyms": "note, word",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 24,
+    "part": 1,
+    "word": "forever",
+    "definition": "for all time; without end",
+    "pos": "adv.",
+    "example": "It would be there forever, unless someone moved it.",
+    "synonyms": "always, eternally",
+    "antonyms": "briefly, temporarily",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 25,
+    "part": 1,
+    "word": "distance",
+    "definition": "the amount of space between two places",
+    "pos": "n.",
+    "example": "In the distance, something was flying above the ground.",
+    "synonyms": "gap, space",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 26,
+    "part": 2,
+    "word": "friendly",
+    "definition": "kind and pleasant",
+    "pos": "adj.",
+    "example": "“We don’t know if he’s friendly or mean or what.”",
+    "synonyms": "kind, nice",
+    "antonyms": "mean, unfriendly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 27,
+    "part": 2,
+    "word": "meteorite",
+    "definition": "a piece of rock from outer space that hits the ground",
+    "pos": "n.",
+    "example": "These rocks are called meteorites.",
+    "synonyms": "meteor, space rock",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 28,
+    "part": 2,
+    "word": "lucky",
+    "definition": "having good things happen by chance",
+    "pos": "adj.",
+    "example": "“We’re lucky that meteorite didn’t land on us,” said Jack.",
+    "synonyms": "fortunate",
+    "antonyms": "unlucky, unfortunate",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 29,
+    "part": 2,
+    "word": "disappear",
+    "definition": "to go away suddenly; to vanish",
+    "pos": "v.",
+    "example": "Then she flew through space and disappeared behind the meteorite.",
+    "synonyms": "vanish, fade",
+    "antonyms": "appear, show",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-1"
+      },
+      {
+        "book": 5,
+        "id": "mth5-1"
+      }
+    ]
+  },
+  {
+    "book": 8,
+    "number": 30,
+    "part": 2,
+    "word": "fail",
+    "definition": "to not succeed in doing something",
+    "pos": "v.",
+    "example": "And failed.",
+    "synonyms": "flop",
+    "antonyms": "succeed, win",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 31,
+    "part": 2,
+    "word": "refrigerator",
+    "definition": "a large box that keeps food cold",
+    "pos": "n.",
+    "example": "It was as big as a refrigerator.",
+    "synonyms": "fridge, cooler",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 32,
+    "part": 2,
+    "word": "jet pack",
+    "definition": "a device worn on the back to fly",
+    "pos": "n.",
+    "example": "“That’s a jet pack!” said Jack.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 33,
+    "part": 2,
+    "word": "tiny",
+    "definition": "very small",
+    "pos": "adj.",
+    "example": "They looked tiny in his big hands.",
+    "synonyms": "small, minute",
+    "antonyms": "huge, giant",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-28"
+      }
+    ]
+  },
+  {
+    "book": 8,
+    "number": 34,
+    "part": 2,
+    "word": "carefully",
+    "definition": "in a way that shows close attention",
+    "pos": "adv.",
+    "example": "He was writing something very carefully.",
+    "synonyms": "cautiously",
+    "antonyms": "carelessly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 35,
+    "part": 2,
+    "word": "map",
+    "definition": "a drawing that shows where places or stars are",
+    "pos": "n.",
+    "example": "“Maybe it’s a space map,” said Jack.",
+    "synonyms": "chart, guide",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 36,
+    "part": 2,
+    "word": "burst",
+    "definition": "to break open suddenly; to feel very full",
+    "pos": "v.",
+    "example": "By the time they got to the white dome, he was ready to burst.",
+    "synonyms": "explode, pop",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 37,
+    "part": 2,
+    "word": "clumsy",
+    "definition": "moving in an awkward or heavy way",
+    "pos": "adj.",
+    "example": "As they moved clumsily into the spacesuit storeroom.",
+    "synonyms": "awkward",
+    "antonyms": "graceful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 38,
+    "part": 2,
+    "word": "definitely",
+    "definition": "without any doubt; certainly",
+    "pos": "adv.",
+    "example": "“It’s definitely not here,” said Annie.",
+    "synonyms": "surely, certainly",
+    "antonyms": "possibly, maybe",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 39,
+    "part": 2,
+    "word": "connect",
+    "definition": "to join two or more things together",
+    "pos": "v.",
+    "example": "“You connect all the stars.”",
+    "synonyms": "join, link",
+    "antonyms": "separate, disconnect",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 40,
+    "part": 2,
+    "word": "constellation",
+    "definition": "a group of stars that forms a shape",
+    "pos": "n.",
+    "example": "“Is there such a thing as a mouse constellation?”",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 41,
+    "part": 2,
+    "word": "free",
+    "definition": "to let someone or something go from a cage or a spell",
+    "pos": "v.",
+    "example": "“You have freed me from the magician’s spell.”",
+    "synonyms": "release",
+    "antonyms": "trap, catch",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 42,
+    "part": 2,
+    "word": "mission",
+    "definition": "an important job that someone is sent to do",
+    "pos": "n.",
+    "example": "“On all our missions?”",
+    "synonyms": "task, goal",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 43,
+    "part": 2,
+    "word": "wise",
+    "definition": "having or showing experience, knowledge, and good judgment",
+    "pos": "adj.",
+    "example": "“Certain wise ones understand the language of little creatures.”",
+    "synonyms": "smart, clever",
+    "antonyms": "foolish, silly",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 44,
+    "part": 2,
+    "word": "great",
+    "definition": "very good; large in amount or size; famous",
+    "pos": "adj.",
+    "example": "“The greatest magician who ever lived.”",
+    "synonyms": "wonderful, grand",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 45,
+    "part": 2,
+    "word": "belief",
+    "definition": "a feeling of being sure that something is true or exists",
+    "pos": "n.",
+    "example": "“And thank you, Annie, for your belief in the impossible.”",
+    "synonyms": "trust, faith",
+    "antonyms": "doubt",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 46,
+    "part": 2,
+    "word": "rustle",
+    "definition": "to make a soft, crackling sound (like leaves moving)",
+    "pos": "v.",
+    "example": "A breeze rustled the leaves.",
+    "synonyms": "",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 47,
+    "part": 2,
+    "word": "moist",
+    "definition": "slightly wet; damp",
+    "pos": "adj.",
+    "example": "The midnight air felt cool and moist.",
+    "synonyms": "damp, humid",
+    "antonyms": "dry",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 48,
+    "part": 2,
+    "word": "proof",
+    "definition": "something that shows that something else is true",
+    "pos": "n.",
+    "example": "“There’s no proof that aliens exist.”",
+    "synonyms": "evidence, fact",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 49,
+    "part": 2,
+    "word": "exist",
+    "definition": "to be real; to be present in the world",
+    "pos": "v.",
+    "example": "“There’s no proof that aliens exist.”",
+    "synonyms": "live, occur",
+    "antonyms": "die, vanish",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 8,
+    "number": 50,
+    "part": 2,
+    "word": "universe",
+    "definition": "all of space and everything in it, including stars and planets",
+    "pos": "n.",
+    "example": "“The universe is filled with wonders.”",
+    "synonyms": "cosmos, world",
+    "antonyms": "",
+    "existing_word_candidates": []
+  }
+]

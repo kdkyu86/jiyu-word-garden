@@ -1,0 +1,642 @@
+[
+  {
+    "book": 24,
+    "number": 1,
+    "part": 1,
+    "word": "Camelot",
+    "definition": "the legendary kingdom ruled by King Arthur",
+    "pos": "n.",
+    "example": "Camelot is in trouble.",
+    "synonyms": "legendary realm",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 2,
+    "part": 1,
+    "word": "kingdom",
+    "definition": "a country or land ruled by a king or queen",
+    "pos": "n.",
+    "example": "To save the kingdom, please find these four special kinds of writing for my library:",
+    "synonyms": "realm, nation",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 3,
+    "part": 1,
+    "word": "whisper",
+    "definition": "to speak in a very quiet and soft voice",
+    "pos": "v.",
+    "example": "“It’s almost time,” he whispered to himself.",
+    "synonyms": "murmur, mumble",
+    "antonyms": "shout, scream",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-1"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 4,
+    "part": 1,
+    "word": "grab",
+    "definition": "to take hold of something quickly with your hand",
+    "pos": "v.",
+    "example": "Then he grabbed his backpack and crept out into the hall.",
+    "synonyms": "snatch, seize",
+    "antonyms": "release, drop",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-7"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 5,
+    "part": 1,
+    "word": "research",
+    "definition": "the study and gathering of information about a topic",
+    "pos": "n.",
+    "example": "“But let’s get going so we can solve the mystery. Where’s our research book?”",
+    "synonyms": "study, examination",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 6,
+    "part": 1,
+    "word": "cobblestone",
+    "definition": "a small, rounded stone used long ago to pave streets",
+    "pos": "n.",
+    "example": "Painted wooden houses and gaslights lined a quiet cobblestone street.",
+    "synonyms": "paving stone",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 7,
+    "part": 1,
+    "word": "trolley car",
+    "definition": "a streetcar powered by electricity that runs on tracks",
+    "pos": "n.",
+    "example": "A trolley car moved along tracks up the street.",
+    "synonyms": "streetcar, tram",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 8,
+    "part": 1,
+    "word": "tower",
+    "definition": "to stand very tall above other things",
+    "pos": "v.",
+    "example": "Tall buildings towered farther off.",
+    "synonyms": "rise, loom",
+    "antonyms": "fall, drop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 9,
+    "part": 1,
+    "word": "rumble",
+    "definition": "to make a continuous deep, heavy sound like thunder",
+    "pos": "v.",
+    "example": "Suddenly, out of the quiet came a deep rumbling noise.",
+    "synonyms": "boom, roar",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-38"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 10,
+    "part": 1,
+    "word": "topple",
+    "definition": "to become unsteady and fall over",
+    "pos": "v.",
+    "example": "Gaslights toppled over!",
+    "synonyms": "fall, collapse",
+    "antonyms": "rise, stand",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 11,
+    "part": 1,
+    "word": "earthquake",
+    "definition": "a sudden, violent shaking of the ground",
+    "pos": "n.",
+    "example": "“That must have been an earthquake!” said Annie.",
+    "synonyms": "quake, tremor",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 12,
+    "part": 1,
+    "word": "rubble",
+    "definition": "broken pieces of brick, stone, or concrete from destroyed buildings",
+    "pos": "n.",
+    "example": "He gazed at the rubble all around them.",
+    "synonyms": "debris, ruins",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 13,
+    "part": 1,
+    "word": "billow",
+    "definition": "to rise and move like large waves of smoke or dust",
+    "pos": "v.",
+    "example": "A cloud of dust billowed around Jack.",
+    "synonyms": "swell, wave",
+    "antonyms": "shrink",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 14,
+    "part": 1,
+    "word": "stumble",
+    "definition": "to trip or walk unsteadily while moving",
+    "pos": "v.",
+    "example": "Through the dust-filled air, families were stumbling out of their crumbling houses.",
+    "synonyms": "trip, stagger",
+    "antonyms": "walk steadily",
+    "existing_word_candidates": [
+      {
+        "book": 3,
+        "id": "mth3-41"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 15,
+    "part": 1,
+    "word": "clog",
+    "definition": "to block or fill up a passage tightly",
+    "pos": "v.",
+    "example": "His throat was clogged with dust.",
+    "synonyms": "block, jam",
+    "antonyms": "clear, open",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 16,
+    "part": 1,
+    "word": "reporter",
+    "definition": "a person who writes news stories for newspapers or TV",
+    "pos": "n.",
+    "example": "“My name’s Betty. I’m a reporter,” said the woman.",
+    "synonyms": "journalist, writer",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 17,
+    "part": 1,
+    "word": "harbor",
+    "definition": "a sheltered area of water where ships and boats park safely",
+    "pos": "n.",
+    "example": "“We’re trying to get these bank bags down to the harbor,” said the wagon driver.",
+    "synonyms": "port, haven",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 18,
+    "part": 1,
+    "word": "frantic",
+    "definition": "wild with fear, worry, or hurried excitement",
+    "pos": "adj.",
+    "example": "She pointed to some men frantically dragging bags out of a building and piling them into a horse-drawn wagon.",
+    "synonyms": "wild, panicked",
+    "antonyms": "calm, peaceful",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 19,
+    "part": 1,
+    "word": "haul",
+    "definition": "to pull or drag something heavy with effort",
+    "pos": "v.",
+    "example": "They saw houses leaning to one side and people hauling their things out to the street.",
+    "synonyms": "drag, pull",
+    "antonyms": "push, drop",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 20,
+    "part": 1,
+    "word": "invent",
+    "definition": "to create or design something new for the first time",
+    "pos": "v.",
+    "example": "TV hasn’t been invented yet.",
+    "synonyms": "create, design",
+    "antonyms": "destroy",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 21,
+    "part": 1,
+    "word": "librarian",
+    "definition": "a person in charge of a library who takes care of books",
+    "pos": "n.",
+    "example": "“I bet he was the librarian,” said Jack.",
+    "synonyms": "bookkeeper, library manager",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 4,
+        "id": "mth4-46"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 22,
+    "part": 1,
+    "word": "pavilion",
+    "definition": "a large building or open structure used for shelter or shows",
+    "pos": "n.",
+    "example": "“I’m moving all the rare books to the Pavilion,” the man said.",
+    "synonyms": "hall, auditorium",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 23,
+    "part": 1,
+    "word": "ancient",
+    "definition": "belonging to a time long ago in history; very old",
+    "pos": "adj.",
+    "example": "“Careful, please!” said the man. “All these books are treasures—ancient Bibles and hand-painted books.”",
+    "synonyms": "antique, historic",
+    "antonyms": "modern, new",
+    "existing_word_candidates": [
+      {
+        "book": 1,
+        "id": "mth1-14"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 24,
+    "part": 1,
+    "word": "succeed",
+    "definition": "to achieve a desired goal or result",
+    "pos": "v.",
+    "example": "People tried to save special things. But they did not always succeed.",
+    "synonyms": "achieve, win",
+    "antonyms": "fail, lose",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 25,
+    "part": 1,
+    "word": "halt",
+    "definition": "a sudden stop or pause in movement",
+    "pos": "n.",
+    "example": "Near the top, the driver finally heard them. He brought his wagon to a halt.",
+    "synonyms": "stop, pause",
+    "antonyms": "start, go",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 26,
+    "part": 2,
+    "word": "bathrobe",
+    "definition": "a loose, comfortable coat worn over sleepwear",
+    "pos": "n.",
+    "example": "A woman in a blue bathrobe was sitting on a crumbling stone wall.",
+    "synonyms": "robe, housecoat",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 27,
+    "part": 2,
+    "word": "pajamas",
+    "definition": "soft clothes worn for sleeping",
+    "pos": "n.",
+    "example": "The boys wore dusty, torn pajamas. They were both barefoot.",
+    "synonyms": "sleepwear, nightclothes",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-47"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 28,
+    "part": 2,
+    "word": "sob",
+    "definition": "to cry noisily with gasping breaths",
+    "pos": "v.",
+    "example": "She was sobbing into her handkerchief.",
+    "synonyms": "weep, cry",
+    "antonyms": "laugh, smile",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 29,
+    "part": 2,
+    "word": "lend",
+    "definition": "to give something to someone for a short time",
+    "pos": "v.",
+    "example": "“Then we’ll lend them to you,” said Jack. He and Annie handed their boots to the two boys.",
+    "synonyms": "loan, give",
+    "antonyms": "borrow, take",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 30,
+    "part": 2,
+    "word": "hope",
+    "definition": "a feeling of wanting something good to happen in the future",
+    "pos": "n.",
+    "example": "“It’s a great gift,” said Jack. “We needed some hope.”",
+    "synonyms": "wish, trust",
+    "antonyms": "despair, doubt",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 31,
+    "part": 2,
+    "word": "dynamite",
+    "definition": "a powerful explosive used to destroy big structures",
+    "pos": "n.",
+    "example": "“Get off the street! We’re setting off dynamite!” he shouted.",
+    "synonyms": "explosive, bomb",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 32,
+    "part": 2,
+    "word": "firestorm",
+    "definition": "a very large and intense fire that burns wildly",
+    "pos": "n.",
+    "example": "The firestorm raged from building to building, from street to street.",
+    "synonyms": "inferno, blaze",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 33,
+    "part": 2,
+    "word": "stretcher",
+    "definition": "a frame covered with canvas used for carrying sick or injured people",
+    "pos": "n.",
+    "example": "On their way, they passed policemen carrying stretchers with injured people on them.",
+    "synonyms": "litter, gurney",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 34,
+    "part": 2,
+    "word": "alley",
+    "definition": "a narrow passageway between buildings",
+    "pos": "n.",
+    "example": "Jack saw an alley. “There!” he said.",
+    "synonyms": "lane, passageway",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 35,
+    "part": 2,
+    "word": "recognize",
+    "definition": "to know or identify someone or something seen before",
+    "pos": "v.",
+    "example": "“I don’t think Betty and Fred recognized us,” said Annie.",
+    "synonyms": "identify, know",
+    "antonyms": "forget, ignore",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 36,
+    "part": 2,
+    "word": "flame",
+    "definition": "a hot, glowing stream of burning gas from a fire",
+    "pos": "n.",
+    "example": "Flames shot across the roofs, traveling from one house to another.",
+    "synonyms": "blaze, fire",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 37,
+    "part": 2,
+    "word": "smother",
+    "definition": "to cover thickly so that air or light cannot pass",
+    "pos": "v.",
+    "example": "Black smoke seemed to be smothering the city.",
+    "synonyms": "choke, cove",
+    "antonyms": "open, free",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 38,
+    "part": 2,
+    "word": "sting",
+    "definition": "to cause a sharp, burning pain",
+    "pos": "v.",
+    "example": "His eyes were stinging. Annie grabbed their Pennsylvania book.",
+    "synonyms": "hurt, burn",
+    "antonyms": "soothe, heal",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 39,
+    "part": 2,
+    "word": "scarcely",
+    "definition": "hardly or barely; almost not at all",
+    "pos": "adv.",
+    "example": "Jack could scarcely breathe. His throat burned.",
+    "synonyms": "hardly, barely",
+    "antonyms": "fully, easily",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 40,
+    "part": 2,
+    "word": "relief",
+    "definition": "a pleasant feeling when worry or pain stops",
+    "pos": "n.",
+    "example": "“It’s still here!” Jack said with relief.",
+    "synonyms": "comfort, ease",
+    "antonyms": "worry, pain",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 41,
+    "part": 2,
+    "word": "messenger",
+    "definition": "a person who carries a message or information to someone",
+    "pos": "n.",
+    "example": "“I told him that two special messengers would soon arrive.”",
+    "synonyms": "carrier, runner",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 42,
+    "part": 2,
+    "word": "knight",
+    "definition": "a soldier of high rank in the Middle Ages who wore armor",
+    "pos": "n.",
+    "example": "“Yes, he and his knights have been defeated,” Morgan said quietly.",
+    "synonyms": "warrior, champion",
+    "antonyms": "",
+    "existing_word_candidates": [
+      {
+        "book": 2,
+        "id": "mth2-49"
+      }
+    ]
+  },
+  {
+    "book": 24,
+    "number": 43,
+    "part": 2,
+    "word": "hearth",
+    "definition": "the floor of a fireplace where a fire burns",
+    "pos": "n.",
+    "example": "Flames crackled in a huge stone hearth.",
+    "synonyms": "fireplace, fireside",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 44,
+    "part": 2,
+    "word": "defeat",
+    "definition": "to win a victory over someone in a battle or contest",
+    "pos": "v.",
+    "example": "“Yes, he and his knights have been defeated,” Morgan said quietly.",
+    "synonyms": "beat, conquer",
+    "antonyms": "lose, surrender",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 45,
+    "part": 2,
+    "word": "wisdom",
+    "definition": "knowledge and good judgment gained through experience",
+    "pos": "n.",
+    "example": "“I will share the wisdom you have brought me.”",
+    "synonyms": "knowledge, understanding",
+    "antonyms": "foolishness",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 46,
+    "part": 2,
+    "word": "caption",
+    "definition": "a short explanation printed under a photograph or picture",
+    "pos": "n.",
+    "example": "Annie read the caption aloud: \"After the earthquake, ..., two brave children tried to give hope to others.\"",
+    "synonyms": "title, heading",
+    "antonyms": "",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 47,
+    "part": 2,
+    "word": "incredible",
+    "definition": "impossible or difficult to believe; amazing",
+    "pos": "adj.",
+    "example": "“It was incredible, wasn’t it?” said Annie.",
+    "synonyms": "amazing, wonderful",
+    "antonyms": "ordinary, believable",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 48,
+    "part": 2,
+    "word": "amazement",
+    "definition": "a feeling of great surprise and wonder",
+    "pos": "n.",
+    "example": "Jack laughed and shook his head with amazement.",
+    "synonyms": "wonder, surprise",
+    "antonyms": "boredom",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 49,
+    "part": 2,
+    "word": "ordinary",
+    "definition": "normal or usual; not special in any way",
+    "pos": "adj.",
+    "example": "“But King Arthur’s not an ordinary king,” said Jack.",
+    "synonyms": "common, normal",
+    "antonyms": "special, extraordinary",
+    "existing_word_candidates": []
+  },
+  {
+    "book": 24,
+    "number": 50,
+    "part": 2,
+    "word": "breeze",
+    "definition": "a gentle and light wind",
+    "pos": "n.",
+    "example": "A strong breeze gusted through the tree house window.",
+    "synonyms": "wind, draft",
+    "antonyms": "",
+    "existing_word_candidates": []
+  }
+]
