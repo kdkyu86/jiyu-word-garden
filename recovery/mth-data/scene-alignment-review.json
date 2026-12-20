@@ -1,0 +1,577 @@
+[
+  {
+    "backupSheet": 20,
+    "words": [
+      "piranha",
+      "shore",
+      "expect",
+      "screech",
+      "hurl",
+      "thump",
+      "bratty",
+      "bank",
+      "beckon",
+      "hemisphere"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 21,
+    "words": [
+      "canopy",
+      "understory",
+      "spooky",
+      "vine",
+      "moss",
+      "blend",
+      "camouflage",
+      "flesh",
+      "contain",
+      "canoe"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 22,
+    "words": [
+      "predator",
+      "jaguar",
+      "freeze",
+      "vampire",
+      "victim",
+      "suck",
+      "faint",
+      "opposite",
+      "nowhere",
+      "grin"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 23,
+    "words": [
+      "throw",
+      "lip",
+      "laughter",
+      "relief",
+      "mango",
+      "halfway",
+      "proof",
+      "march",
+      "appear",
+      "discover"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 25,
+    "words": [
+      "gather",
+      "dart",
+      "wrap",
+      "mission",
+      "caption",
+      "trap",
+      "snore",
+      "shatter",
+      "jagged",
+      "braid"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 35,
+    "words": [
+      "yawn",
+      "endangered",
+      "whine",
+      "law",
+      "spring",
+      "majestic",
+      "curl",
+      "fierce",
+      "blind",
+      "hermit"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 36,
+    "words": [
+      "sharpen",
+      "stamp",
+      "slither",
+      "wind",
+      "stomach",
+      "snap",
+      "munch",
+      "shift",
+      "relax",
+      "rock"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 37,
+    "words": [
+      "blossom",
+      "savage",
+      "secret",
+      "tame",
+      "drought",
+      "scrawny",
+      "nestle",
+      "cackle",
+      "weird"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 39,
+    "words": [
+      "lesson",
+      "freckle",
+      "sheepish",
+      "accidental",
+      "library",
+      "dim",
+      "scratchy",
+      "rag",
+      "weary",
+      "volunteer"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 41,
+    "words": [
+      "bead",
+      "ladle",
+      "sorrow",
+      "stuffy",
+      "moan",
+      "elderly",
+      "slave",
+      "principal",
+      "ambulance",
+      "stretcher"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 42,
+    "words": [
+      "graceful",
+      "darkness",
+      "handprint",
+      "pour",
+      "char",
+      "disturb",
+      "muddy",
+      "drizzle",
+      "ceremony",
+      "precious"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 43,
+    "words": [
+      "full",
+      "scare",
+      "journey",
+      "puzzle",
+      "loosen",
+      "skim",
+      "unhitch",
+      "fuel",
+      "chase",
+      "slide"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 44,
+    "words": [
+      "rein",
+      "cannon",
+      "musket",
+      "ditch",
+      "canteen",
+      "enemy",
+      "fever",
+      "dampen",
+      "alike",
+      "nightmare"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 45,
+    "words": [
+      "horizon",
+      "misery",
+      "homesick",
+      "cease",
+      "comfortable",
+      "whoop",
+      "frown",
+      "independence",
+      "sneak",
+      "tattered"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 48,
+    "words": [
+      "embarrass",
+      "miserable",
+      "grateful",
+      "hurry",
+      "churn",
+      "confident",
+      "spill",
+      "comfort",
+      "place",
+      "roll"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 50,
+    "words": [
+      "billow",
+      "stick",
+      "dig",
+      "modestly",
+      "hand",
+      "clear",
+      "hover",
+      "bite",
+      "heed",
+      "slate"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 59,
+    "words": [
+      "tap",
+      "nut",
+      "glisten",
+      "voyage",
+      "scrape",
+      "signal",
+      "trace",
+      "glossy",
+      "slosh",
+      "emergency"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 60,
+    "words": [
+      "extra",
+      "pocket",
+      "brush",
+      "soothe",
+      "troop",
+      "streak",
+      "solid",
+      "danger",
+      "toss",
+      "even"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 62,
+    "words": [
+      "thrill",
+      "awake",
+      "sunrise",
+      "waste",
+      "similar",
+      "column",
+      "festival",
+      "nudge",
+      "philosopher",
+      "wisdom"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 63,
+    "words": [
+      "center",
+      "hide",
+      "mane",
+      "admire",
+      "alarm",
+      "swerve",
+      "veer",
+      "medicine",
+      "amazement",
+      "spirit"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 68,
+    "words": [
+      "pit",
+      "haunting",
+      "rise",
+      "socket",
+      "giant",
+      "curve",
+      "herd",
+      "prance",
+      "escort",
+      "horror"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 69,
+    "words": [
+      "dapple",
+      "warrior",
+      "scatter",
+      "jiggle",
+      "trespass",
+      "unwrap",
+      "dignified",
+      "pride",
+      "flick",
+      "pierce"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 70,
+    "words": [
+      "period",
+      "chamber",
+      "surface",
+      "protect",
+      "bulky",
+      "radio",
+      "powder",
+      "naturally",
+      "gravity",
+      "gracefully"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 71,
+    "words": [
+      "jet pack",
+      "carefully",
+      "map",
+      "burst",
+      "clumsy",
+      "definitely",
+      "connect",
+      "constellation",
+      "free",
+      "wise"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 72,
+    "words": [
+      "tower",
+      "topple",
+      "earthquake",
+      "rubble",
+      "clog",
+      "reporter",
+      "harbor",
+      "haul",
+      "pavilion",
+      "bathrobe"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 73,
+    "words": [
+      "sob",
+      "lend",
+      "hope",
+      "dynamite",
+      "firestorm",
+      "alley",
+      "recognize",
+      "flame",
+      "smother",
+      "sting"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 74,
+    "words": [
+      "hiss",
+      "dignity",
+      "triumph",
+      "shove",
+      "relieve",
+      "stern",
+      "farewell",
+      "jolt",
+      "survive",
+      "furious"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 77,
+    "words": [
+      "entertainment",
+      "arena",
+      "slump",
+      "theater",
+      "audience",
+      "gallery",
+      "fright",
+      "player",
+      "disappoint",
+      "memorize"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 79,
+    "words": [
+      "sonnet",
+      "autograph",
+      "prove",
+      "enchanted",
+      "flashlight",
+      "rhyme",
+      "rain forest",
+      "mist",
+      "mountain",
+      "leopard"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 80,
+    "words": [
+      "costume",
+      "tunic",
+      "groundling",
+      "perform",
+      "blush",
+      "vision",
+      "presence",
+      "veil",
+      "thief",
+      "stable"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 81,
+    "words": [
+      "shrub",
+      "gorilla",
+      "mischief",
+      "finger",
+      "spiderweb",
+      "silverback",
+      "gentle",
+      "knuckle",
+      "bash",
+      "clearing"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 82,
+    "words": [
+      "bamboo",
+      "fern",
+      "ramble",
+      "jealous",
+      "sign language",
+      "groom",
+      "tackle",
+      "glimpse",
+      "modest",
+      "primate"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 84,
+    "words": [
+      "seed",
+      "soil",
+      "hymn",
+      "cousin",
+      "thankful",
+      "national",
+      "sunset",
+      "volcano",
+      "wreath",
+      "chant"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 85,
+    "words": [
+      "harvest",
+      "chief",
+      "fowling",
+      "eel",
+      "index",
+      "quahog",
+      "squish",
+      "pudding",
+      "herb",
+      "sickness"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 86,
+    "words": [
+      "relieved",
+      "exercise",
+      "spit",
+      "platter",
+      "confess",
+      "community",
+      "blessing",
+      "napkin",
+      "mumble",
+      "stalk"
+    ],
+    "status": "scene_description_alignment_candidate"
+  },
+  {
+    "backupSheet": 87,
+    "words": [
+      "barefoot",
+      "gooey",
+      "hut",
+      "tapa",
+      "taro",
+      "chore",
+      "whack",
+      "paradise",
+      "surfboard",
+      "paddle"
+    ],
+    "status": "confirmed_reference"
+  }
+]
