@@ -1,0 +1,596 @@
+[
+  {
+    "backupSheet": 24,
+    "sourceWordCandidates": [
+      "clue",
+      "shadow",
+      "rainforest",
+      "creepy",
+      "unknown"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 26,
+    "sourceWordCandidates": [
+      "breeze",
+      "lap",
+      "plain",
+      "skeleton",
+      "hatch",
+      "light",
+      "world",
+      "planet",
+      "peep",
+      "species"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 27,
+    "sourceWordCandidates": [
+      "snarl",
+      "lumber",
+      "prehistoric",
+      "positive",
+      "starve",
+      "shimmer",
+      "impossible",
+      "structure",
+      "silent",
+      "forward"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 28,
+    "sourceWordCandidates": [
+      "blank",
+      "calm",
+      "sink",
+      "slippery",
+      "cling",
+      "nuzzle",
+      "resist",
+      "soak",
+      "irritate",
+      "fade"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 29,
+    "sourceWordCandidates": [
+      "great",
+      "belief",
+      "rustle",
+      "moist",
+      "exist",
+      "universe",
+      "stare",
+      "exclaim",
+      "race",
+      "research"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 30,
+    "sourceWordCandidates": [
+      "flip",
+      "log",
+      "defective",
+      "octopus",
+      "sucker",
+      "curious",
+      "strength",
+      "spurt",
+      "bob",
+      "ankle"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 31,
+    "sourceWordCandidates": [
+      "head",
+      "solve",
+      "hop",
+      "coil",
+      "tiptoe",
+      "sneeze",
+      "hobble",
+      "limp",
+      "gallop",
+      "reckon"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 32,
+    "sourceWordCandidates": [
+      "peaceful",
+      "delicate",
+      "imagine",
+      "migrate",
+      "rush",
+      "unroll",
+      "avoid",
+      "dizzy",
+      "depend",
+      "jog"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 33,
+    "sourceWordCandidates": [
+      "rescue",
+      "nickname",
+      "explain",
+      "yonder",
+      "camp",
+      "guard",
+      "clutch",
+      "escape",
+      "corral"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 34,
+    "sourceWordCandidates": [
+      "lonesome",
+      "stir",
+      "bitter",
+      "grazing",
+      "echo",
+      "settle",
+      "visit",
+      "wink",
+      "courage",
+      "wiggle",
+      "dedicate"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 38,
+    "sourceWordCandidates": [
+      "relate",
+      "summon",
+      "load",
+      "follow",
+      "own",
+      "wag",
+      "touch",
+      "paw"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 40,
+    "sourceWordCandidates": [
+      "pant",
+      "crack",
+      "whimper",
+      "retreat",
+      "stretch",
+      "romp",
+      "awe",
+      "explode",
+      "familiar",
+      "arrive"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 46,
+    "sourceWordCandidates": [
+      "shout",
+      "event",
+      "serious",
+      "wild",
+      "notice",
+      "angry",
+      "murmur",
+      "wistful",
+      "addition",
+      "thinker"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 47,
+    "sourceWordCandidates": [
+      "pave",
+      "raspy",
+      "stream",
+      "rule",
+      "carry",
+      "chain",
+      "force",
+      "cheer",
+      "shake",
+      "trail"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 49,
+    "sourceWordCandidates": [
+      "slip",
+      "wail",
+      "concentrate",
+      "lunge",
+      "trample",
+      "coward",
+      "scurry",
+      "sidetrack",
+      "grunt",
+      "flutter"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 51,
+    "sourceWordCandidates": [
+      "blizzard",
+      "unscramble",
+      "succeed",
+      "quest",
+      "ordinary",
+      "smooth",
+      "long",
+      "lace",
+      "sparkle"
+    ],
+    "unmatchedTerms": [
+      "dogs sled"
+    ],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 52,
+    "sourceWordCandidates": [
+      "rich",
+      "favor",
+      "weave",
+      "accept",
+      "valuable",
+      "arrest",
+      "dive",
+      "invader",
+      "invent",
+      "confuse"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 53,
+    "sourceWordCandidates": [
+      "cover",
+      "shelf",
+      "section",
+      "match",
+      "erupt",
+      "stutter",
+      "disaster",
+      "knock",
+      "collapse",
+      "crumble"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 54,
+    "sourceWordCandidates": [
+      "flee",
+      "choke",
+      "cave",
+      "drift",
+      "daze",
+      "witness",
+      "adopt",
+      "character",
+      "discovery",
+      "graze"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 55,
+    "sourceWordCandidates": [
+      "desert",
+      "jerk",
+      "store",
+      "nuts",
+      "current",
+      "gush",
+      "press",
+      "rear"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 56,
+    "sourceWordCandidates": [
+      "honor",
+      "order",
+      "respect",
+      "seal",
+      "bunch",
+      "ancestor",
+      "trot",
+      "blaze",
+      "crackle",
+      "snatch"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 57,
+    "sourceWordCandidates": [
+      "puzzled",
+      "coast",
+      "entrance",
+      "quarter",
+      "cobble",
+      "myth",
+      "inspire",
+      "instant",
+      "blanket",
+      "haste",
+      "certain"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 58,
+    "sourceWordCandidates": [
+      "brilliant",
+      "anonymous",
+      "risk",
+      "promise",
+      "democracy",
+      "citizen",
+      "sacred",
+      "victory",
+      "temple",
+      "obey"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 61,
+    "sourceWordCandidates": [
+      "memory",
+      "scruffy",
+      "sniff",
+      "magically",
+      "vast",
+      "tickle",
+      "defeat",
+      "halt",
+      "brave",
+      "design"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 64,
+    "sourceWordCandidates": [
+      "seize",
+      "choice",
+      "wonderful",
+      "famous",
+      "heavenly",
+      "separate",
+      "admit",
+      "raid",
+      "dangle",
+      "scholar",
+      "praise",
+      "twinkle"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 65,
+    "sourceWordCandidates": [
+      "dip",
+      "dodge",
+      "wildly",
+      "crash",
+      "flood",
+      "frantic",
+      "pitch-dark",
+      "tilt",
+      "stroke",
+      "break"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 66,
+    "sourceWordCandidates": [
+      "lurch",
+      "barren",
+      "message",
+      "forever",
+      "friendly",
+      "meteorite",
+      "lucky",
+      "fail",
+      "refrigerator"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 67,
+    "sourceWordCandidates": [
+      "borrow",
+      "beast",
+      "sorcerer",
+      "flicker",
+      "cavern",
+      "track",
+      "fang",
+      "distance"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 75,
+    "sourceWordCandidates": [
+      "scarcely",
+      "messenger",
+      "hearth",
+      "incredible",
+      "adventure",
+      "magician",
+      "apron",
+      "tights",
+      "ferryboat"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 76,
+    "sourceWordCandidates": [
+      "shock",
+      "destruction",
+      "threaten",
+      "lawn",
+      "mystery",
+      "recover",
+      "forget",
+      "Camelot",
+      "kingdom",
+      "cobblestone",
+      "trolley car"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 78,
+    "sourceWordCandidates": [
+      "attack",
+      "replant",
+      "chest",
+      "budge",
+      "drown",
+      "hinge",
+      "whip",
+      "uncover",
+      "barrel"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 83,
+    "sourceWordCandidates": [
+      "herbivore",
+      "gesture",
+      "extra- ordinary",
+      "basket",
+      "trust",
+      "pilgrim",
+      "village",
+      "crunch",
+      "thatched"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 88,
+    "sourceWordCandidates": [
+      "tsunami",
+      "gigantic",
+      "frantically",
+      "swell",
+      "surge",
+      "hula",
+      "friendship",
+      "greet",
+      "clap"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  },
+  {
+    "backupSheet": 89,
+    "sourceWordCandidates": [
+      "encounter",
+      "fantasy",
+      "challenge"
+    ],
+    "unmatchedTerms": [],
+    "status": "unverified_scene_description_candidates",
+    "note": "Not a cell mapping; gaps and order require original image verification."
+  }
+]
