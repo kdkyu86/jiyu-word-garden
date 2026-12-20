@@ -1,0 +1,752 @@
+[
+  {
+    "backupSheet": 80,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "costume",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "tunic",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "groundling",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "perform",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "blush",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "vision",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "presence",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "veil",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "thief",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "stable",
+        "status": "visually_supported_candidate"
+      }
+    ]
+  },
+  {
+    "backupSheet": 81,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "shrub",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "gorilla",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "mischief",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "finger",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "spiderweb",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "silverback",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "gentle",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "knuckle",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "bash",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "clearing",
+        "status": "visually_supported_candidate"
+      }
+    ]
+  },
+  {
+    "backupSheet": 82,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "bamboo",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "fern",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "ramble",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "jealous",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "sign language",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "groom",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "tackle",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "glimpse",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "modest",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "primate",
+        "status": "visually_supported_candidate"
+      }
+    ]
+  },
+  {
+    "backupSheet": 83,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "gesture",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "basket",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "trust",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "pilgrim",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "village",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "crunch",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "thatched",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": null,
+        "status": "unresolved"
+      }
+    ]
+  },
+  {
+    "backupSheet": 84,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "seed",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "soil",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "hymn",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "cousin",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "thankful",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "national",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "sunset",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "volcano",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "wreath",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "chant",
+        "status": "visually_supported_candidate"
+      }
+    ]
+  },
+  {
+    "backupSheet": 85,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "harvest",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "chief",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "fowling",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "eel",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "index",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "quahog",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "squish",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "pudding",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "herb",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "sickness",
+        "status": "visually_supported_candidate"
+      }
+    ]
+  },
+  {
+    "backupSheet": 86,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "relieved",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "exercise",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "spit",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "platter",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "confess",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "community",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "blessing",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "napkin",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "mumble",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "stalk",
+        "status": "visually_supported_candidate"
+      }
+    ]
+  },
+  {
+    "backupSheet": 87,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "barefoot",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "gooey",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "hut",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "tapa",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "taro",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "chore",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "whack",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "paradise",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "surfboard",
+        "status": "confirmed_reference"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "paddle",
+        "status": "confirmed_reference"
+      }
+    ]
+  },
+  {
+    "backupSheet": 88,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "tsunami",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "gigantic",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": "frantically",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": "swell",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": "surge",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": "hula",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": "friendship",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": "greet",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": "clap",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": "encounter",
+        "status": "visually_supported_candidate"
+      }
+    ]
+  },
+  {
+    "backupSheet": 89,
+    "cells": [
+      {
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "word": "fantasy",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "column": 1,
+        "word": "challenge",
+        "status": "visually_supported_candidate"
+      },
+      {
+        "index": 2,
+        "row": 1,
+        "column": 0,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 3,
+        "row": 1,
+        "column": 1,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 4,
+        "row": 2,
+        "column": 0,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 5,
+        "row": 2,
+        "column": 1,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 6,
+        "row": 3,
+        "column": 0,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 7,
+        "row": 3,
+        "column": 1,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 8,
+        "row": 4,
+        "column": 0,
+        "word": null,
+        "status": "unresolved"
+      },
+      {
+        "index": 9,
+        "row": 4,
+        "column": 1,
+        "word": null,
+        "status": "unresolved"
+      }
+    ]
+  }
+]
