@@ -16,6 +16,11 @@ assert.deepEqual(books.map(b=>b.number),Array.from({length:27},(_,i)=>i+2));
 assert.equal(first.length+more.length,1400);
 assert.equal(t.run('groupWords("mth").length'),1400);
 const ids=new Set();
+const replacementPictures=new Map([
+ ['mth11-43','assets/pierce.webp'],
+ ['mth16-48','assets/character.webp'],
+ ['mth19-8','assets/flip.webp'],
+]);
 for(const b of books){
  const words=more.filter(w=>w.bookNumber===b.number);
  assert.equal(words.length,50,'Book '+b.number);
@@ -29,7 +34,17 @@ for(const w of more){
  assert(w.check.prompt.includes('___')&&w.example.includes(w.check.form),w.id);
  if(w.bookNumber>5)assert(!new RegExp('(?<![A-Za-z])'+w.check.form+'(?![A-Za-z])','i').test(w.check.prompt),w.id+' gives its answer away');
  assert(fs.existsSync(new URL(w.pictureAtlas,dist)),w.id+' picture');
- const art=t.run('art(getWord('+JSON.stringify(w.id)+'))');assert(art.includes('class="mth-picture'),w.id);
+ const art=t.run('art(getWord('+JSON.stringify(w.id)+'))');
+ const replacement=replacementPictures.get(w.id);
+ if(replacement){
+  assert.equal(w.image,replacement,w.id);
+  assert(fs.existsSync(new URL(replacement,dist)),w.id+' replacement picture');
+  assert(art.includes('src="'+replacement+'"'),w.id);
+  assert(!art.includes('class="mth-picture'),w.id+' still renders its sheet');
+ }else{
+  assert(!w.image,w.id+' unexpectedly uses a standalone picture');
+  assert(art.includes('class="mth-picture'),w.id);
+ }
 }
 // Every crop is inside its sheet and never overlaps a neighbouring picture.
 for(const [name,s] of Object.entries(scenes)){
@@ -41,6 +56,18 @@ for(const [name,s] of Object.entries(scenes)){
 const at=(sheet,i)=>more.filter(w=>w.pictureAtlas==='mth/scenes-'+sheet+'.webp'&&w.pictureIndex===i).map(w=>w.word);
 ['barefoot','gooey','hut','tapa','taro','chore','whack','paradise','surfboard','paddle'].forEach((w,i)=>assert(at('087',i).includes(w)));
 assert(at('019',9).includes('beside'));
+for(const [id,sheet,index] of [
+ ['mth16-5','041',9],
+ ['mth7-8','025',4],
+ ['mth22-29','025',4],
+ ['mth24-45','025',4],
+ ['mth27-20','084',4],
+]){
+ const w=more.find(w=>w.id===id);
+ assert.equal(w.pictureAtlas,'mth/scenes-'+sheet+'.webp',id);
+ assert.equal(w.pictureIndex,index,id);
+ assert(!w.image,id);
+}
 // Play every part of every new book from the first card to the final check.
 const seed={schema:3,custom:[],edits:{},history:[{id:'old',date:'2026-12-01',ids:['ivy-0'],correct:1,total:1}],progress:Object.fromEntries(['ivy-0','owl3-0','vwp9-0','vwr12-9','mth1-0','mth3-7','mth5-49'].map(id=>[id,{level:3,practices:6,views:20,due:'2027-01-01'}])),settings:{size:35,rate:.8,auto:false},pausedSessions:{}};
 for(const b of books.filter(b=>b.number>5))for(const part of [1,2]){
