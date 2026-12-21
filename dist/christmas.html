@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f2e7">
+  <title>Christmas Cards · Jiyu’s Word Garden</title>
+  <style>
+    :root { color-scheme: light; color: #242a23; background: #f9f2e7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; }
+    main { width: min(100% - 32px, 400px); margin: 0 auto; padding: 22px 0 28px; }
+    a { color: #345c49; font-weight: 650; text-underline-offset: .24em; }
+    a:focus-visible { outline: 3px solid #943935; outline-offset: 4px; }
+    h1 { margin: 13px 0 9px; color: #234737; font: 700 clamp(1.8rem, 6vw, 2.65rem)/1.1 Georgia, serif; letter-spacing: -.025em; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    figure { position: relative; margin: 0; border: 1px solid #e0d1bd; border-radius: 18px; overflow: hidden; background: #fffdf6; }
+    .picture { aspect-ratio: 1; background: radial-gradient(circle, #fffaf0, #f0e1cf); display: grid; place-items: center; }
+    .front-mark { color: #a25451; font-size: clamp(3rem, 16vw, 7rem); }
+    .flip { position: absolute; inset: 0; width: 100%; border: 0; border-radius: inherit; background: transparent; cursor: pointer; }
+    .flip:focus-visible { outline: 3px solid #943935; outline-offset: -4px; }
+    .illustration {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1;
+      background-image: url("christmas-art.webp");
+      background-size: 500% 500%;
+      background-repeat: no-repeat;
+      background-color: #e9dac6;
+    }
+    .carol-notes { position: absolute; inset: 0; pointer-events: none; }
+    .carol-notes span {
+      position: absolute;
+      color: #fff0ab;
+      font: 700 clamp(1rem, 6vw, 1.7rem)/1 Georgia, "DejaVu Sans", serif;
+      text-shadow: 1px 1px 2px #382522, -1px -1px 2px #382522;
+    }
+    .carol-notes span:nth-child(1) { top: 2%; left: 13%; transform: rotate(-15deg); }
+    .carol-notes span:nth-child(2) { top: 1%; left: 45%; transform: rotate(8deg); }
+    .carol-notes span:nth-child(3) { top: 4%; left: 78%; transform: rotate(13deg); }
+    figcaption { padding: 11px 8px 14px; text-align: center; color: #6f2d2f; font: 700 clamp(1.45rem, 5vw, 2rem)/1.15 Georgia, serif; }
+    #counter { margin: 0 0 8px; color: #345c49; font-variant-numeric: tabular-nums; }
+    #hint { margin: 8px 0; text-align: center; color: #345c49; }
+    .controls { display: flex; justify-content: space-between; gap: 12px; }
+    .controls button { padding: 10px 17px; min-height: 44px; border: 1px solid #345c49; border-radius: 10px; background: #fffdf6; color: #234737; font: 650 1rem/1 system-ui, sans-serif; cursor: pointer; }
+    .controls button:disabled { opacity: .55; cursor: default; }
+    .controls #next { background: #345c49; color: #fffdf6; }
+    @media (max-height: 660px) { main { width: min(100% - 32px, 330px); padding-top: 14px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="./">← Word Garden</a>
+    <h1>Christmas Part</h1>
+    <p id="counter" aria-live="polite">1 / 21</p>
+    <ul aria-label="Christmas picture word cards">
+      <li>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-0" role="img" aria-label="A shiny red bauble hanging from a fir branch" style="background-position: 0% 0%" hidden></div>
+          </div>
+          <figcaption>ornament</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-0" aria-label="Show picture for ornament"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-1" role="img" aria-label="A round evergreen wreath on a door" style="background-position: 25% 0%" hidden></div>
+          </div>
+          <figcaption>wreath</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-1" aria-label="Show picture for wreath"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-2" role="img" aria-label="A curved red-and-white striped candy stick" style="background-position: 50% 0%" hidden></div>
+          </div>
+          <figcaption>candy cane</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-2" aria-label="Show picture for candy cane"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-3" role="img" aria-label="A spiced gingerbread cookie shaped like a person" style="background-position: 75% 0%" hidden></div>
+          </div>
+          <figcaption>gingerbread</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-3" aria-label="Show picture for gingerbread"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-4" role="img" aria-label="A pointy-eared helper wrapping a gift" style="background-position: 100% 0%" hidden></div>
+          </div>
+          <figcaption>elf</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-4" aria-label="Show picture for elf"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-5" role="img" aria-label="A brick chimney rising above a snowy roof" style="background-position: 0% 25%" hidden></div>
+          </div>
+          <figcaption>chimney</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-5" aria-label="Show picture for chimney"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-6" role="img" aria-label="A sprig of spiky green leaves and red berries" style="background-position: 25% 25%" hidden></div>
+          </div>
+          <figcaption>holly</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-6" aria-label="Show picture for holly"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-7" role="img" aria-label="A snowman with a carrot nose, hat and scarf" style="background-position: 50% 25%" hidden></div>
+          </div>
+          <figcaption>snowman</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-7" aria-label="Show picture for snowman"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-8" role="img" aria-label="Two brass jingle bells with a red ribbon" style="background-position: 75% 25%" hidden></div>
+          </div>
+          <figcaption>jingle bells</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-8" aria-label="Show picture for jingle bells"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-9" role="img" aria-label="A red sleigh with curved runners on snow" style="background-position: 100% 25%" hidden></div>
+          </div>
+          <figcaption>sleigh</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-9" aria-label="Show picture for sleigh"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-10" role="img" aria-label="A red Christmas stocking filled with gifts" style="background-position: 0% 50%" hidden></div>
+          </div>
+          <figcaption>stocking</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-10" aria-label="Show picture for stocking"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-11" role="img" aria-label="A reindeer with branching antlers" style="background-position: 25% 50%" hidden></div>
+          </div>
+          <figcaption>reindeer</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-11" aria-label="Show picture for reindeer"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-12" role="img" aria-label="Santa looking over a long checklist" style="background-position: 50% 50%" hidden></div>
+          </div>
+          <figcaption>Santa’s list</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-12" aria-label="Show picture for Santa’s list"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-13" role="img" aria-label="Ice crystals on a window beside Jiyu’s hand" style="background-position: 75% 50%" hidden></div>
+          </div>
+          <figcaption>frosty</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-13" aria-label="Show picture for frosty"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-14" role="img" aria-label="Santa and Jiyu laughing merrily together" style="background-position: 100% 50%" hidden></div>
+          </div>
+          <figcaption>jolly</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-14" aria-label="Show picture for jolly"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-15" role="img" aria-label="Jiyu and friends laughing by a basket full of party ribbons" style="background-position: 0% 75%" hidden></div>
+          </div>
+          <figcaption>bushels of fun</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-15" aria-label="Show picture for bushels of fun"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-16" role="img" aria-label="Jiyu decorating a doorway with a garland" style="background-position: 25% 75%" hidden></div>
+          </div>
+          <figcaption>deck</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-16" aria-label="Show picture for deck"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-17" role="img" aria-label="A thick tree branch where Jiyu hangs a bell" style="background-position: 50% 75%" hidden></div>
+          </div>
+          <figcaption>bough</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-17" aria-label="Show picture for bough"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-18" role="img" aria-label="Jiyu and two friends singing a Christmas song" style="background-position: 75% 75%" hidden><span class="carol-notes" aria-hidden="true"><span>♪</span><span>♫</span><span>♪</span></span></div>
+          </div>
+          <figcaption>carol</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-18" aria-label="Show picture for carol"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-19" role="img" aria-label="Jiyu plucking the strings of a golden harp" style="background-position: 100% 75%" hidden></div>
+          </div>
+          <figcaption>harp</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-19" aria-label="Show picture for harp"></button>
+        </figure>
+      </li>
+      <li hidden>
+        <figure>
+          <div class="picture">
+            <span class="front-mark" aria-hidden="true">❄</span>
+            <div class="illustration" id="picture-20" role="img" aria-label="Logs burning in the hearth indoors" style="background-position: 0% 100%" hidden></div>
+          </div>
+          <figcaption>fireplace</figcaption>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-20" aria-label="Show picture for fireplace"></button>
+        </figure>
+      </li>
+    </ul>
+    <p id="hint">Tap the card to see the picture</p>
+    <div class="controls">
+      <button type="button" id="previous" disabled>Previous</button>
+      <button type="button" id="next">Next</button>
+    </div>
+  </main>
+  <script src="christmas.js" defer></script>
+</body>
+</html>
