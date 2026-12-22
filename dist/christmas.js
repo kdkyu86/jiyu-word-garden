@@ -30,17 +30,63 @@ const next = document.querySelector('#next');
 const listen = document.querySelector('#listen');
 const speechStatus = document.querySelector('#speech-status');
 const player = new Audio();
+const speech = window.speechSynthesis;
+speech?.getVoices();
+let activeUtterance = null;
 let current = 0;
 
+function stopPronunciation() {
+  if (activeUtterance) {
+    activeUtterance = null;
+    speech.cancel();
+  }
+  player.pause();
+}
+
+function wordGardenRate() {
+  try {
+    const saved = JSON.parse(window.localStorage.getItem('jiyu-word-garden-v1'));
+    const rate = saved?.settings?.rate;
+    return Number.isFinite(rate) && rate > 0 ? rate : 0.8;
+  } catch {
+    return 0.8;
+  }
+}
+
 function pronounce() {
+  stopPronunciation();
   speechStatus.textContent = '';
   const word = cards[current].querySelector('figcaption').textContent;
+  const voices = speech?.getVoices() ?? [];
+  if (!voices.length || !window.SpeechSynthesisUtterance) {
+    playPronunciationClip(word);
+    return;
+  }
+  const utterance = new window.SpeechSynthesisUtterance(word);
+  utterance.lang = 'en-US';
+  utterance.rate = wordGardenRate();
+  utterance.voice = voices.find(voice => voice.lang === 'en-US' && /Samantha|Google US|Jenny|Aria/.test(voice.name))
+    || voices.find(voice => voice.lang === 'en-US') || null;
+  activeUtterance = utterance;
+  utterance.onend = () => {
+    if (activeUtterance === utterance) activeUtterance = null;
+  };
+  utterance.onerror = event => {
+    if (activeUtterance !== utterance) return;
+    activeUtterance = null;
+    if (event.error !== 'interrupted' && event.error !== 'canceled') playPronunciationClip(word);
+  };
+  speech.speak(utterance);
+}
+
+function playPronunciationClip(word) {
   const source = 'data:audio/mpeg;base64,' + pronunciations[word];
   if (player.src === source) {
     player.currentTime = 0;
   } else {
     player.src = source;
   }
+  player.playbackRate = 1.12;
   player.play().catch(error => {
     if (error.name !== 'AbortError' && player.src === source) {
       speechStatus.textContent = 'Tap Listen to try again.';
@@ -52,14 +98,13 @@ function showPicture(card, visible) {
   const flip = card.querySelector('.flip');
   const word = card.querySelector('figcaption').textContent;
   card.querySelector('.illustration').hidden = !visible;
-  card.querySelector('.front-mark').hidden = visible;
   flip.setAttribute('aria-expanded', String(visible));
   flip.setAttribute('aria-label', (visible ? 'Hide picture for ' : 'Show picture for ') + word);
   hint.textContent = visible ? 'Tap the card to see the word' : 'Tap the card to see the picture';
 }
 
 function moveTo(index) {
-  player.pause();
+  stopPronunciation();
   speechStatus.textContent = '';
   cards[current].hidden = true;
   current = index;
@@ -81,7 +126,7 @@ previous.addEventListener('click', () => moveTo(current - 1));
 listen.addEventListener('click', pronounce);
 next.addEventListener('click', () => {
   if (current === cards.length - 1) {
-    player.pause();
+    stopPronunciation();
     window.location.assign(document.querySelector('main > a').href);
   } else {
     moveTo(current + 1);
