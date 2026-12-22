@@ -39,7 +39,7 @@
     figure:has(.illustration:not([hidden])) :is(.illustration, .flip) { grid-column: 1 / -1; }
     .illustration {
       position: relative;
-      width: min(100%, max(148px, 52svh), 440px);
+      width: min(100%, max(118px, 100svh - 375px), 440px);
       aspect-ratio: 1;
       border-radius: 13px;
       overflow: hidden;
@@ -68,7 +68,6 @@
     }
     @media (max-height: 580px) {
       figure { padding-block: 12px; }
-      .illustration { width: min(100%, max(125px, 42svh)); }
     }
   </style>
 </head>
