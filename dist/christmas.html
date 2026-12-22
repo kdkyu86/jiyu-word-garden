@@ -6,27 +6,43 @@
   <meta name="theme-color" content="#f9f2e7">
   <title>Christmas Cards · Jiyu’s Word Garden</title>
   <style>
-    :root { color-scheme: light; color: #242a23; background: #f9f2e7; }
+    @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+    :root { color-scheme: light; background: #f9f5ed; color: #254337; --pine: #235c47; --berry: #873e46; --muted: #5e675f; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, sans-serif; }
-    main { width: min(100% - 32px, 400px); margin: 0 auto; padding: 22px 0 28px; }
-    a { color: #345c49; font-weight: 650; text-underline-offset: .24em; }
-    a:focus-visible { outline: 3px solid #943935; outline-offset: 4px; }
-    h1 { margin: 13px 0 9px; color: #234737; font: 700 clamp(1.8rem, 6vw, 2.65rem)/1.1 Georgia, serif; letter-spacing: -.025em; }
+    body { margin: 0; font: 17px Nunito, system-ui, sans-serif; }
+    main { width: min(100% - 28px, 1120px); margin: 0 auto; padding: 14px 0 max(20px, env(safe-area-inset-bottom)); }
+    a { color: var(--pine); font-size: .85rem; font-weight: 800; text-underline-offset: .2em; }
+    :is(a, button):focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+    .heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 7px 0; }
+    h1 { margin: 0; color: var(--pine); font-size: clamp(1.15rem, 3.5vw, 1.65rem); font-weight: 900; }
+    #counter { margin: 0; padding: 4px 10px; border: 1px solid #e3d8cd; border-radius: 999px; background: #fffdf9; color: var(--pine); white-space: nowrap; font-size: .85rem; font-weight: 800; }
+    progress { display: block; appearance: none; width: 100%; height: 8px; margin: 0 0 14px; overflow: hidden; border: 0; border-radius: 999px; color: var(--pine); background: #ecdfd3; }
+    progress::-webkit-progress-bar { background: #ecdfd3; }
+    progress::-webkit-progress-value { background: var(--pine); }
+    progress::-moz-progress-bar { background: var(--pine); }
     ul { list-style: none; margin: 0; padding: 0; }
-    li { position: relative; padding-bottom: 53px; }
-    figure { position: relative; display: grid; grid-template-rows: auto 58px; margin: 0; border: 1px solid #e0d1bd; border-radius: 18px; overflow: hidden; background: #fffdf6; }
-    .picture { aspect-ratio: 1; grid-row: 1; }
-    figure:has(.illustration[hidden]) { background: radial-gradient(circle, #fffaf0, #f0e1cf); }
-    figure:has(.illustration[hidden]) figcaption { position: absolute; top: 50%; inset-inline: 10px; transform: translateY(-50%); font-size: clamp(2rem, 8vw, 3.4rem); }
-    .flip { position: absolute; inset: 0; width: 100%; border: 0; border-radius: 18px 18px 10px 10px; background: transparent; cursor: pointer; }
-    .flip:focus-visible { outline: 3px solid #943935; outline-offset: 2px; }
-    .flip-label { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); min-height: 44px; padding: 12px 18px; white-space: nowrap; border-radius: 10px; background: #345c49; color: #fffdf6; font: 650 1rem/1.25 system-ui, sans-serif; }
-    .flip[aria-expanded="false"] .flip-label:last-child, .flip[aria-expanded="true"] .flip-label:first-child { display: none; }
+    figure { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(8px, 2svh, 18px); min-height: min(54svh, 470px); margin: 0; padding: clamp(13px, 3.4svh, 32px) clamp(13px, 5vw, 42px); border: 1px solid #e1d5c8; border-radius: 26px; background: #fffdf9; text-align: center; }
+    .eyebrow { order: -1; margin: 0; color: var(--berry); text-transform: uppercase; letter-spacing: .12em; font-size: clamp(.72rem, 2vw, .9rem); font-weight: 900; }
+    figcaption { max-width: 100%; padding: 0; margin: clamp(2px, 1.7svh, 18px) 0; color: #263f35; font-size: clamp(2.25rem, min(8.6vw, 10.5svh), 6.75rem); font-weight: 900; letter-spacing: -.035em; line-height: 1.08; overflow-wrap: anywhere; }
+    button { min-height: 44px; border: 0; border-radius: 12px; font: 900 1rem Nunito, system-ui, sans-serif; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: default; }
+    .listen { width: clamp(44px, 8svh, 60px); aspect-ratio: 1; padding: 0; border-radius: 50%; color: var(--berry); background: #f6e7e5; font-size: 1.6rem; }
+    .prompt, #hint { margin: 0; color: var(--muted); font-size: .92rem; }
+    .flip, #next { padding: 8px 17px; background: var(--pine); color: #fffdf9; box-shadow: 0 3px 0 #174333; }
+    .flip { min-width: min(100%, 200px); }
+    .flip[aria-expanded="false"] span:last-child, .flip[aria-expanded="true"] span:first-child { display: none; }
+    figure:has(.illustration:not([hidden])) :is(.eyebrow, .prompt) { display: none; }
+    figure:has(.illustration:not([hidden])) figcaption { order: -1; margin: 0; font-size: clamp(1.65rem, min(6vw, 6.5svh), 3rem); }
+    figure:has(.illustration:not([hidden])) { display: grid; grid-template-columns: minmax(0, 1fr) auto; justify-items: center; max-width: 100%; }
+    figure:has(.illustration:not([hidden])) figcaption { position: relative; grid-row: 1; grid-column: 1 / -1; padding-inline: 44px; }
+    figure:has(.illustration:not([hidden])) .listen { grid-row: 1; grid-column: 2; justify-self: end; }
+    figure:has(.illustration:not([hidden])) :is(.illustration, .flip) { grid-column: 1 / -1; }
     .illustration {
       position: relative;
-      width: 100%;
+      width: min(100%, max(148px, 52svh), 440px);
       aspect-ratio: 1;
+      border-radius: 13px;
+      overflow: hidden;
       background-image: url("christmas-art.webp");
       background-size: 500% 500%;
       background-repeat: no-repeat;
@@ -42,222 +58,247 @@
     .carol-notes span:nth-child(1) { top: 2%; left: 13%; transform: rotate(-15deg); }
     .carol-notes span:nth-child(2) { top: 1%; left: 45%; transform: rotate(8deg); }
     .carol-notes span:nth-child(3) { top: 4%; left: 78%; transform: rotate(13deg); }
-    figcaption { grid-row: 2; align-self: center; padding: 0 8px; text-align: center; color: #6f2d2f; font: 700 clamp(1.45rem, 5vw, 2rem)/1.15 Georgia, serif; }
-    #counter { margin: 0 0 8px; color: #345c49; font-variant-numeric: tabular-nums; }
-    #hint { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-    .controls { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; }
-    .controls button { padding: 10px clamp(8px, 3vw, 17px); min-height: 44px; border: 1px solid #345c49; border-radius: 10px; background: #fffdf6; color: #234737; font: 650 1rem/1 system-ui, sans-serif; cursor: pointer; }
-    .controls button:disabled { opacity: .55; cursor: default; }
-    .controls #next { background: #345c49; color: #fffdf6; }
-    #speech-status { margin: 8px 0 0; color: #6f2d2f; font-size: .875rem; }
+    .controls { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; margin-top: 13px; text-align: center; }
+    #previous { padding: 8px 15px; border: 1px solid #e3d8cd; background: #fffdf9; color: var(--pine); }
+    #speech-status { margin: 8px 0 0; color: var(--berry); font-size: .85rem; }
     #speech-status:empty { margin: 0; }
-    @media (max-height: 760px) { main { width: min(100% - 32px, max(240px, 100svh - 300px)); padding-top: 14px; } }
+    @media (max-width: 560px) {
+      .controls { grid-template-columns: auto auto; justify-content: space-between; }
+      #hint { display: none; }
+    }
+    @media (max-height: 580px) {
+      figure { padding-block: 12px; }
+      .illustration { width: min(100%, max(125px, 42svh)); }
+    }
   </style>
 </head>
 <body>
   <main>
     <a href="./">← Word Garden</a>
-    <h1>Christmas Part</h1>
-    <p id="counter" aria-live="polite">1 / 21</p>
+    <div class="heading">
+      <h1>Christmas Part</h1>
+      <p id="counter" aria-live="polite">Word 1 / 21</p>
+    </div>
+    <progress id="progress" value="1" max="21" aria-label="Card progress"></progress>
     <ul aria-label="Christmas picture word cards">
       <li>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-0" role="img" aria-label="A shiny red bauble hanging from a fir branch" style="background-position: 0% 0%" hidden></div>
-          </div>
           <figcaption>ornament</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-0" role="img" aria-label="A shiny red bauble hanging from a fir branch" style="background-position: 0% 0%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to ornament">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-0"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-0" aria-label="Show picture for ornament"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-1" role="img" aria-label="A round evergreen wreath on a door" style="background-position: 25% 0%" hidden></div>
-          </div>
           <figcaption>wreath</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-1" role="img" aria-label="A round evergreen wreath on a door" style="background-position: 25% 0%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to wreath">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-1"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-1" aria-label="Show picture for wreath"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-2" role="img" aria-label="A curved red-and-white striped candy stick" style="background-position: 50% 0%" hidden></div>
-          </div>
           <figcaption>candy cane</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-2" role="img" aria-label="A curved red-and-white striped candy stick" style="background-position: 50% 0%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to candy cane">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-2"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-2" aria-label="Show picture for candy cane"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-3" role="img" aria-label="A spiced gingerbread cookie shaped like a person" style="background-position: 75% 0%" hidden></div>
-          </div>
           <figcaption>gingerbread</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-3" role="img" aria-label="A spiced gingerbread cookie shaped like a person" style="background-position: 75% 0%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to gingerbread">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-3"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-3" aria-label="Show picture for gingerbread"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-4" role="img" aria-label="A pointy-eared helper wrapping a gift" style="background-position: 100% 0%" hidden></div>
-          </div>
           <figcaption>elf</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-4" role="img" aria-label="A pointy-eared helper wrapping a gift" style="background-position: 100% 0%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to elf">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-4"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-4" aria-label="Show picture for elf"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-5" role="img" aria-label="A brick chimney rising above a snowy roof" style="background-position: 0% 25%" hidden></div>
-          </div>
           <figcaption>chimney</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-5" role="img" aria-label="A brick chimney rising above a snowy roof" style="background-position: 0% 25%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to chimney">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-5"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-5" aria-label="Show picture for chimney"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-6" role="img" aria-label="A sprig of spiky green leaves and red berries" style="background-position: 25% 25%" hidden></div>
-          </div>
           <figcaption>holly</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-6" role="img" aria-label="A sprig of spiky green leaves and red berries" style="background-position: 25% 25%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to holly">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-6"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-6" aria-label="Show picture for holly"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-7" role="img" aria-label="A snowman with a carrot nose, hat and scarf" style="background-position: 50% 25%" hidden></div>
-          </div>
           <figcaption>snowman</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-7" role="img" aria-label="A snowman with a carrot nose, hat and scarf" style="background-position: 50% 25%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to snowman">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-7"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-7" aria-label="Show picture for snowman"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-8" role="img" aria-label="Two brass jingle bells with a red ribbon" style="background-position: 75% 25%" hidden></div>
-          </div>
           <figcaption>jingle bells</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-8" role="img" aria-label="Two brass jingle bells with a red ribbon" style="background-position: 75% 25%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to jingle bells">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-8"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-8" aria-label="Show picture for jingle bells"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-9" role="img" aria-label="A red sleigh with curved runners on snow" style="background-position: 100% 25%" hidden></div>
-          </div>
           <figcaption>sleigh</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-9" role="img" aria-label="A red sleigh with curved runners on snow" style="background-position: 100% 25%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to sleigh">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-9"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-9" aria-label="Show picture for sleigh"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-10" role="img" aria-label="A red Christmas stocking filled with gifts" style="background-position: 0% 50%" hidden></div>
-          </div>
           <figcaption>stocking</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-10" role="img" aria-label="A red Christmas stocking filled with gifts" style="background-position: 0% 50%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to stocking">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-10"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-10" aria-label="Show picture for stocking"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-11" role="img" aria-label="A reindeer with branching antlers" style="background-position: 25% 50%" hidden></div>
-          </div>
           <figcaption>reindeer</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-11" role="img" aria-label="A reindeer with branching antlers" style="background-position: 25% 50%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to reindeer">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-11"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-11" aria-label="Show picture for reindeer"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-12" role="img" aria-label="Santa looking over a long checklist" style="background-position: 50% 50%" hidden></div>
-          </div>
           <figcaption>Santa’s list</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-12" role="img" aria-label="Santa looking over a long checklist" style="background-position: 50% 50%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to Santa’s list">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-12"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-12" aria-label="Show picture for Santa’s list"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-13" role="img" aria-label="Ice crystals on a window beside Jiyu’s hand" style="background-position: 75% 50%" hidden></div>
-          </div>
           <figcaption>frosty</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-13" role="img" aria-label="Ice crystals on a window beside Jiyu’s hand" style="background-position: 75% 50%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to frosty">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-13"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-13" aria-label="Show picture for frosty"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-14" role="img" aria-label="Santa and Jiyu laughing merrily together" style="background-position: 100% 50%" hidden></div>
-          </div>
           <figcaption>jolly</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-14" role="img" aria-label="Santa and Jiyu laughing merrily together" style="background-position: 100% 50%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to jolly">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-14"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-14" aria-label="Show picture for jolly"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-15" role="img" aria-label="Jiyu and friends laughing by a basket full of party ribbons" style="background-position: 0% 75%" hidden></div>
-          </div>
           <figcaption>bushels of fun</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-15" role="img" aria-label="Jiyu and friends laughing by a basket full of party ribbons" style="background-position: 0% 75%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to bushels of fun">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-15"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-15" aria-label="Show picture for bushels of fun"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-16" role="img" aria-label="Jiyu decorating a doorway with a garland" style="background-position: 25% 75%" hidden></div>
-          </div>
           <figcaption>deck</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-16" role="img" aria-label="Jiyu decorating a doorway with a garland" style="background-position: 25% 75%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to deck">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-16"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-16" aria-label="Show picture for deck"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-17" role="img" aria-label="A thick tree branch where Jiyu hangs a bell" style="background-position: 50% 75%" hidden></div>
-          </div>
           <figcaption>bough</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-17" role="img" aria-label="A thick tree branch where Jiyu hangs a bell" style="background-position: 50% 75%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to bough">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-17"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-17" aria-label="Show picture for bough"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-18" role="img" aria-label="Jiyu and two friends singing a Christmas song" style="background-position: 75% 75%" hidden><span class="carol-notes" aria-hidden="true"><span>♪</span><span>♫</span><span>♪</span></span></div>
-          </div>
           <figcaption>carol</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-18" role="img" aria-label="Jiyu and two friends singing a Christmas song" style="background-position: 75% 75%" hidden><span class="carol-notes" aria-hidden="true"><span>♪</span><span>♫</span><span>♪</span></span></div>
+          <button class="listen" type="button" aria-label="Listen to carol">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-18"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-18" aria-label="Show picture for carol"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-19" role="img" aria-label="Jiyu plucking the strings of a golden harp" style="background-position: 100% 75%" hidden></div>
-          </div>
           <figcaption>harp</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-19" role="img" aria-label="Jiyu plucking the strings of a golden harp" style="background-position: 100% 75%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to harp">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-19"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-19" aria-label="Show picture for harp"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
       <li hidden>
         <figure>
-          <div class="picture">
-            <div class="illustration" id="picture-20" role="img" aria-label="Logs burning in the hearth indoors" style="background-position: 0% 100%" hidden></div>
-          </div>
           <figcaption>fireplace</figcaption>
+          <p class="eyebrow">What does this word mean?</p>
+          <div class="illustration" id="picture-20" role="img" aria-label="Logs burning in the hearth indoors" style="background-position: 0% 100%" hidden></div>
+          <button class="listen" type="button" aria-label="Listen to fireplace">♪</button>
+          <p class="prompt">Say it. Think it. Then flip.</p>
+          <button class="flip" type="button" aria-expanded="false" aria-controls="picture-20"><span>Flip the card</span><span>Show word only</span></button>
         </figure>
-        <button class="flip" type="button" aria-expanded="false" aria-controls="picture-20" aria-label="Show picture for fireplace"><span class="flip-label" aria-hidden="true">Show picture</span><span class="flip-label" aria-hidden="true">Show word</span></button>
       </li>
     </ul>
-    <p id="hint">Tap the card to see the picture</p>
     <div class="controls">
       <button type="button" id="previous" disabled>Previous</button>
-      <button type="button" id="listen" aria-label="Listen to ornament"><span aria-hidden="true">🔊</span> Listen</button>
-      <button type="button" id="next">Next</button>
+      <p id="hint">Only the word. Let your mind imagine.</p>
+      <button type="button" id="next">Next word</button>
     </div>
     <p id="speech-status" role="status"></p>
   </main>
-  <script src="christmas.js?v=20261222-word-garden-voice" defer></script>
+  <script src="christmas.js?v=20261222-wide-cards" defer></script>
 </body>
 </html>

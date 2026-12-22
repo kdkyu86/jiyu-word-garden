@@ -27,7 +27,7 @@ const counter = document.querySelector('#counter');
 const hint = document.querySelector('#hint');
 const previous = document.querySelector('#previous');
 const next = document.querySelector('#next');
-const listen = document.querySelector('#listen');
+const progress = document.querySelector('#progress');
 const speechStatus = document.querySelector('#speech-status');
 const player = new Audio();
 const speech = window.speechSynthesis;
@@ -100,7 +100,7 @@ function showPicture(card, visible) {
   card.querySelector('.illustration').hidden = !visible;
   flip.setAttribute('aria-expanded', String(visible));
   flip.setAttribute('aria-label', (visible ? 'Hide picture for ' : 'Show picture for ') + word);
-  hint.textContent = visible ? 'Tap the card to see the word' : 'Tap the card to see the picture';
+  hint.textContent = visible ? 'Look at the picture. Say the word.' : 'Only the word. Let your mind imagine.';
 }
 
 function moveTo(index) {
@@ -110,20 +110,20 @@ function moveTo(index) {
   current = index;
   showPicture(cards[current], false);
   cards[current].hidden = false;
-  counter.textContent = (current + 1) + ' / ' + cards.length;
+  counter.textContent = 'Word ' + (current + 1) + ' / ' + cards.length;
+  progress.value = current + 1;
   previous.disabled = current === 0;
-  next.textContent = current === cards.length - 1 ? 'Done' : 'Next';
-  listen.setAttribute('aria-label', 'Listen to ' + cards[current].querySelector('figcaption').textContent);
+  next.textContent = current === cards.length - 1 ? 'Done' : 'Next word';
 }
 
 for (const card of cards) {
+  card.querySelector('.listen').addEventListener('click', pronounce);
   card.querySelector('.flip').addEventListener('click', () => {
     showPicture(card, card.querySelector('.illustration').hidden);
   });
 }
 
 previous.addEventListener('click', () => moveTo(current - 1));
-listen.addEventListener('click', pronounce);
 next.addEventListener('click', () => {
   if (current === cards.length - 1) {
     stopPronunciation();
