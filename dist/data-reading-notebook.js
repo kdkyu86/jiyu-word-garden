@@ -1133,6 +1133,30 @@ READING_WORDS.push(...[
     }
   },
   {
+    "id": "reading-3-review-stick",
+    "collection": "reading-part3",
+    "word": "stick",
+    "meaning": "to attach to something and stay there",
+    "example": "The star sticker will stick to the notebook.",
+    "synonyms": [
+      "attach",
+      "cling"
+    ],
+    "antonyms": [
+      "come off"
+    ],
+    "image": "reading/notebook-stick.webp",
+    "imageAlt": "Jiyu presses a star sticker onto a notebook",
+    "book": "Word From Reading · Part 3",
+    "cardRounds": 3,
+    "source": "Family reading notebook review",
+    "check": {
+      "prompt": "The star sticker will ___ to the notebook.",
+      "form": "stick"
+    },
+    "usage": "The star sticks to the notebook. Stick with a friend means stay with them."
+  },
+  {
     "id": "reading-3-17",
     "collection": "reading-part3",
     "word": "stick with",
@@ -1155,7 +1179,36 @@ READING_WORDS.push(...[
     "check": {
       "prompt": "On the trail, ___ your buddy.",
       "form": "stick with"
-    }
+    },
+    "usage": "Stick with a friend means stay together. Stick with a plan means keep following it."
+  },
+  {
+    "id": "reading-3-review-stick-out",
+    "collection": "reading-part3",
+    "bookNumber": 23,
+    "part": 1,
+    "word": "stick out",
+    "meaning": "to reach out past the edge or surface",
+    "example": "A twig can stick out of a pile of leaves.",
+    "synonyms": [
+      "poke out",
+      "project"
+    ],
+    "antonyms": [
+      "be tucked in"
+    ],
+    "cardRounds": 3,
+    "book": "Word From Reading · Part 3",
+    "source": "Family reading notebook review",
+    "sourceIndex": 9,
+    "imageAlt": "Jiyu vocabulary scene: stick",
+    "check": {
+      "prompt": "A twig can ___ of a pile of leaves.",
+      "form": "stick out"
+    },
+    "pictureAtlas": "mth/scenes-072.webp",
+    "pictureIndex": 1,
+    "usage": "Stick out can also mean be easy to notice."
   },
   {
     "id": "reading-3-18",
@@ -1454,5 +1507,163 @@ READING_WORDS.push(...[
       "prompt": "The two ribbons are the ___ same length.",
       "form": "exact"
     }
+  },
+  {
+    "id": "reading-3-review-survive",
+    "collection": "reading-part3",
+    "bookNumber": 22,
+    "part": 2,
+    "word": "survive",
+    "meaning": "to stay alive during a dangerous time",
+    "example": "Some plants can survive a very cold winter.",
+    "synonyms": [
+      "live",
+      "escape"
+    ],
+    "antonyms": [
+      "die",
+      "perish"
+    ],
+    "cardRounds": 3,
+    "book": "Word From Reading · Part 3",
+    "source": "Family reading notebook review",
+    "sourceIndex": 27,
+    "imageAlt": "Jiyu vocabulary scene: survive",
+    "check": {
+      "prompt": "Some plants can ___ a very cold winter.",
+      "form": "survive"
+    },
+    "pictureAtlas": "mth/scenes-070.webp",
+    "pictureIndex": 8
+  },
+  {
+    "id": "reading-3-review-remove",
+    "collection": "reading-part3",
+    "unit": 12,
+    "word": "remove",
+    "partOfSpeech": "verb",
+    "meaning": "to take or move away from a place or position",
+    "example": "Please remove your muddy shoes before you come inside.",
+    "synonyms": [],
+    "antonyms": [],
+    "book": "Word From Reading · Part 3",
+    "source": "Family reading notebook review",
+    "sourceFile": "red_1_12 (2).pdf",
+    "sourcePage": 103,
+    "sourceNote": "Adapted from the family-supplied workbook; parts of speech, wording and sense labels clarified where needed.",
+    "pictureAtlas": "red/unit12.webp",
+    "pictureIndex": 4,
+    "pictureColumns": 5,
+    "pictureRows": 2,
+    "imageAlt": "Workbook illustration of remove",
+    "cardRounds": 3,
+    "check": {
+      "prompt": "Please ___ your muddy shoes before you come inside.",
+      "form": "remove"
+    }
+  },
+  {
+    "id": "reading-3-review-relieve",
+    "collection": "reading-part3",
+    "bookNumber": 22,
+    "part": 1,
+    "word": "relieve",
+    "meaning": "to make a worry or pain go away",
+    "example": "A cool cloth can relieve the pain.",
+    "synonyms": [
+      "calm",
+      "ease"
+    ],
+    "antonyms": [
+      "worry",
+      "trouble"
+    ],
+    "cardRounds": 3,
+    "book": "Word From Reading · Part 3",
+    "source": "Family reading notebook review",
+    "sourceIndex": 21,
+    "imageAlt": "Jiyu vocabulary scene: relieve",
+    "check": {
+      "prompt": "A cool cloth can ___ the pain.",
+      "form": "relieve"
+    },
+    "pictureAtlas": "mth/scenes-070.webp",
+    "pictureIndex": 4
+  },
+  {
+    "id": "reading-3-review-argue",
+    "collection": "reading-part3",
+    "word": "argue",
+    "meaning": "to disagree with someone using words",
+    "example": "The sisters began to argue about whose turn it was.",
+    "scene": "argue",
+    "note": "",
+    "source": "Family reading notebook review",
+    "book": "Word From Reading · Part 3",
+    "cardRounds": 3,
+    "synonyms": [
+      "disagree"
+    ],
+    "antonyms": [
+      "agree"
+    ],
+    "atlasIndex": 57,
+    "check": {
+      "prompt": "The sisters began to ___ about whose turn it was.",
+      "form": "argue"
+    }
+  },
+  {
+    "id": "reading-3-review-audience",
+    "collection": "reading-part3",
+    "bookNumber": 25,
+    "part": 1,
+    "word": "audience",
+    "meaning": "a group of people who gather to watch or listen to a show",
+    "example": "The audience clapped when the play ended.",
+    "synonyms": [
+      "crowd",
+      "spectators"
+    ],
+    "antonyms": [],
+    "cardRounds": 3,
+    "book": "Word From Reading · Part 3",
+    "source": "Family reading notebook review",
+    "sourceIndex": 17,
+    "imageAlt": "Jiyu vocabulary scene: audience",
+    "check": {
+      "prompt": "The ___ clapped when the play ended.",
+      "form": "audience"
+    },
+    "pictureAtlas": "mth/scenes-078.webp",
+    "pictureIndex": 4
+  },
+  {
+    "id": "reading-3-review-own",
+    "collection": "reading-part3",
+    "bookNumber": 18,
+    "part": 2,
+    "word": "own",
+    "meaning": "to have something that belongs to you",
+    "example": "Does your family own a bicycle?",
+    "synonyms": [
+      "have",
+      "possess"
+    ],
+    "antonyms": [
+      "lose",
+      "give up"
+    ],
+    "cardRounds": 3,
+    "book": "Word From Reading · Part 3",
+    "source": "Family reading notebook review",
+    "sourceIndex": 42,
+    "imageAlt": "Jiyu vocabulary scene: own",
+    "check": {
+      "prompt": "Does your family ___ a bicycle?",
+      "form": "own"
+    },
+    "pictureAtlas": "mth/scenes-061.webp",
+    "pictureIndex": 5
   }
 ]);

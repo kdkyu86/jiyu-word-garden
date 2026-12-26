@@ -24,7 +24,7 @@ const Learning = {
       }
       if(/^reading-part[23]$/.test(collection)){
         const title='Part '+collection.slice(-1);
-        sets.push({key:'deck-'+collection+'-0',collection,title,label:title,ids:items.map(w=>w.id)});
+        sets.push({key:'deck-'+collection+(collection==='reading-part3'?'-1':'-0'),collection,title,label:title,ids:items.map(w=>w.id)});
         continue;
       }
       if(/^mth\d+$/.test(collection)){const size=Math.ceil(items.length/2);for(let i=0;i<items.length;i+=size){const part=Math.floor(i/size)+1,title='Part '+part;sets.push({key:'deck-'+collection+'-part'+part,collection,title,label:title,ids:items.slice(i,i+size).map(w=>w.id)});}continue;}
