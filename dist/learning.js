@@ -22,6 +22,11 @@ const Learning = {
         sets.push({key:'deck-reading-part1-1',collection,title:'Part 1',label:'Part 1',ids:items.map(w=>w.id)});
         continue;
       }
+      if(/^reading-part[23]$/.test(collection)){
+        const title='Part '+collection.slice(-1);
+        sets.push({key:'deck-'+collection+'-0',collection,title,label:title,ids:items.map(w=>w.id)});
+        continue;
+      }
       if(/^mth\d+$/.test(collection)){const size=Math.ceil(items.length/2);for(let i=0;i<items.length;i+=size){const part=Math.floor(i/size)+1,title='Part '+part;sets.push({key:'deck-'+collection+'-part'+part,collection,title,label:title,ids:items.slice(i,i+size).map(w=>w.id)});}continue;}
       if(/^(?:vwp-unit(?:[1-9]|1[0-4])|vwr-unit(?:[1-9]|1[0-2]))$/.test(collection)){const title='Unit '+collection.split('-unit')[1];sets.push({key:'deck-'+collection+'-0',collection,title,label:title,ids:items.map(w=>w.id)});continue;}
       const count=Math.max(Math.ceil(items.length/40),Math.min(Math.max(1,Math.floor(items.length/30)),Math.round(items.length/35)||1));
