@@ -20,7 +20,29 @@ const READING_WORDS = [
     "check": {
       "prompt": "We followed a ___ through the woods.",
       "form": "creek"
-    }
+    },
+    "usage": "Creek sounds like creak. A creek is a small stream."
+  },
+  {
+    "id": "reading-1-creak",
+    "collection": "reading-part1",
+    "word": "creak",
+    "meaning": "to make a long squeaky sound, like an old door moving",
+    "example": "The old door began to creak as Jiyu pushed it open.",
+    "synonyms": [
+      "make a squeaky sound"
+    ],
+    "antonyms": [],
+    "cardRounds": 3,
+    "book": "Word From Reading · Part 1",
+    "source": "Added for practice with creek",
+    "image": "reading/part1-creak.webp",
+    "imageAlt": "Jiyu opening an old door that creaks at the hinge",
+    "check": {
+      "prompt": "The rusty hinge made a long, low sound. The door began to ___.",
+      "form": "creak"
+    },
+    "usage": "Creak sounds like creek. An old door can creak when it opens."
   },
   {
     "id": "reading-1-02",

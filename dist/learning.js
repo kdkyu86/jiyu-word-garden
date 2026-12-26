@@ -19,7 +19,7 @@ const Learning = {
     for(const [collection,items] of collections){
       if(typeof LOOK_COLLECTIONS!=='undefined'&&LOOK_COLLECTIONS[collection]){const topic=LOOK_COLLECTIONS[collection];sets.push({key:'deck-'+collection+'-0',collection,title:topic.title,label:topic.title,topic:true,subtitle:topic.subtitle,section:topic.section,ids:items.map(w=>w.id)});continue;}
       if(collection==='reading-part1'){
-        sets.push({key:'deck-reading-part1-0',collection,title:'Part 1',label:'Part 1',ids:items.map(w=>w.id)});
+        sets.push({key:'deck-reading-part1-1',collection,title:'Part 1',label:'Part 1',ids:items.map(w=>w.id)});
         continue;
       }
       if(/^mth\d+$/.test(collection)){const size=Math.ceil(items.length/2);for(let i=0;i<items.length;i+=size){const part=Math.floor(i/size)+1,title='Part '+part;sets.push({key:'deck-'+collection+'-part'+part,collection,title,label:title,ids:items.slice(i,i+size).map(w=>w.id)});}continue;}
